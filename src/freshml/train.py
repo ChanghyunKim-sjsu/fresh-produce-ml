@@ -98,8 +98,12 @@ def train(config: dict, run_dir: Path) -> dict:
 
     train_loader, val_loader = make_loader(config, "train"), make_loader(config, "val")
     model = build_model(config["model"], config["pretrained"], config["dropout"]).to(device)
+    if config.get("freeze_backbone", False):
+        model.freeze_backbone()
     optimizer = torch.optim.AdamW(
-        model.parameters(), lr=config["learning_rate"], weight_decay=config["weight_decay"]
+        [p for p in model.parameters() if p.requires_grad],
+        lr=config["learning_rate"],
+        weight_decay=config["weight_decay"],
     )
     scheduler = torch.optim.lr_scheduler.OneCycleLR(
         optimizer,

@@ -45,6 +45,14 @@ Findings: [crisp-dm/02_data_understanding.md](crisp-dm/02_data_understanding.md)
 | 20 | Pretrained models: full fine-tuning, peak learning rate 0.0003 | Ten times lower than from scratch, so pretrained weights are not overwritten quickly | Same rate as the baseline; frozen backbone (left for an ablation) |
 | 21 | Batch size 32 for pretrained models | EfficientNet-B0 at 64 ran out of memory on the 16 GB Mac; both use 32 to compare fairly | Batch 64 |
 
+## 2026-12-02 — Ablations
+
+| # | Decision | Why | Alternative considered |
+|---|---|---|---|
+| 22 | Reference model for ablations: MobileNetV3-Large | Tied with EfficientNet-B0 on validation F1, faster to train, half the GPU memory | EfficientNet-B0 |
+| 23 | The from-scratch and frozen-backbone variants use learning rate 0.003 (scratch also 40 epochs, patience 10) | At 0.0003 they would under-train, which would make the comparison unfair | Change only the one factor |
+| 24 | Run each ablation once; repeat with 3 seeds only where a conclusion depends on it | Time limit; epoch-to-epoch noise is about 0.05, so small gaps are not meaningful | 3 seeds for everything |
+
 ## Open
-- Reference backbone for the ablations: MobileNetV3-Large proposed (tied score, faster, less memory)
-- Class weighting: decide after the baseline
+- Class weighting: not yet tried
+- No ablation clearly beats the reference; repeat the close ones with 3 seeds before choosing the final recipe

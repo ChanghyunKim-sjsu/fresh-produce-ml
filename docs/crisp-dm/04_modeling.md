@@ -1,6 +1,6 @@
 # 4. Modeling
 
-**Status:** baseline and two pretrained backbones trained (2026-12-02). Ablations and tuning not started.
+**Status:** backbone comparison and eight ablations done (2026-12-03). Hyperparameter tuning not started.
 
 ```bash
 python -m freshml.train configs/baseline.yaml
@@ -50,3 +50,38 @@ Observations
 - Most of the gain is on semi-fresh and rotten recall. Semi-fresh is still the weakest stage.
 - Both overfit: train F1 at the best epoch was 0.90 (MobileNetV3) and 0.98 (EfficientNet-B0).
 - Training cost in a synthetic-input test on the M3 at batch 32: MobileNetV3 117 images/s with 2.4 GB GPU memory; EfficientNet-B0 64 images/s with 4.6 GB. This is not inference latency.
+
+## Ablations (validation split only)
+
+Reference: MobileNetV3-Large, ImageNet pretrained, full fine-tuning, basic augmentation, 224 px, cross-entropy, two heads. Configs: `configs/ablation/`.
+
+```bash
+for f in configs/ablation/*.yaml; do python -m freshml.train "$f"; done
+python -m freshml.ablations
+```
+
+| Variant | Freshness macro-F1 | Change | Recall fresh / semi / rotten | Produce macro-F1 | Best epoch | Minutes |
+|---|---|---|---|---|---|---|
+| Reference (pretrained, basic aug, 224 px) | 0.711 | – | 0.782 / 0.576 / 0.781 | 0.970 | 3 of 11 | 7.6 |
+| No augmentation | 0.724 | +0.013 | 0.831 / 0.586 / 0.756 | 0.948 | 3 of 11 | 6.4 |
+| 160 px input | 0.719 | +0.008 | 0.874 / 0.550 / 0.731 | 0.905 | 4 of 12 | 4.2 |
+| Single task (freshness only) | 0.709 | -0.002 | 0.782 / 0.579 / 0.770 | n/a | 3 of 11 | 6.4 |
+| Label smoothing 0.1 | 0.702 | -0.009 | 0.782 / 0.597 / 0.714 | 0.965 | 4 of 12 | 7.4 |
+| Strong augmentation (RandAugment) | 0.701 | -0.010 | 0.825 / 0.547 / 0.728 | 0.971 | 11 of 19 | 11.9 |
+| Frozen backbone * | 0.675 | -0.036 | 0.713 / 0.590 / 0.721 | 0.994 | 6 of 14 | 2.1 |
+| No pretraining * | 0.612 | -0.099 | 0.613 / 0.576 / 0.650 | 0.809 | 21 of 31 | 42.2 |
+| Random file split (leaky) | 0.995 | +0.284 | 0.999 / 0.990 / 0.996 | 1.000 | 26 of 30 | 50.1 |
+
+\* Learning rate 0.003 instead of 0.0003 (the scratch run also had 40 epochs and patience 10).
+
+![Ablation scores](../../reports/figures/ablations.png)
+
+### What we can and cannot say
+- **Leakage inflates the score a lot.** A random file split scores 0.995; the session split scores 0.711. The two are measured on different validation sets, and the random split changes two things at once (augmented copies included, no session grouping), so we cannot say how much each contributes.
+- **Pretraining helps:** without it the score drops to 0.612 (-0.099), more than the epoch-to-epoch noise of about 0.05. One seed, and the learning rate differs.
+- **No clear effect** for augmentation (none or strong), 160 px input, label smoothing, or single task: all within 0.013 of the reference.
+- **Frozen backbone** is lower (-0.036), which is still within the noise.
+- Each score is the best epoch of one seed, so every number is somewhat optimistic.
+
+### Not run
+Class-weighted loss, ConvNeXt-Tiny, hyperparameter grid, repeated seeds.

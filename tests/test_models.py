@@ -19,3 +19,12 @@ def test_model_has_two_heads_with_the_right_shapes(name):
 def test_transform_returns_a_square_tensor(augmentation):
     transform = build_transform(160, augmentation)
     assert transform(Image.new("RGB", (512, 512))).shape == (3, 160, 160)
+
+
+def test_frozen_backbone_stays_fixed_in_training_mode():
+    model = build_model("small_cnn")
+    model.freeze_backbone()
+    model.train()
+    assert not model.backbone.training and model.freshness_head.training
+    assert not any(p.requires_grad for p in model.backbone.parameters())
+    assert all(p.requires_grad for p in model.freshness_head.parameters())

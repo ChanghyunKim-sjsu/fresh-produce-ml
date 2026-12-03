@@ -2,7 +2,13 @@
 
 Classify a photo of a fruit or vegetable as **Fresh / Semi-Fresh / Rotten**, estimate its remaining shelf-life range, and show a Grad-CAM explanation.
 
-**Status:** in development. Three models compared on the validation split ([results](docs/crisp-dm/04_modeling.md)); the test split has not been used.
+**Status:** in development. Model comparison and ablations done on the validation split ([results](docs/crisp-dm/04_modeling.md)); the test split has not been used. No web app or deployment yet.
+
+## Main finding so far
+
+The same model scores **0.995** macro-F1 with a random file split and **0.711** when photos from one capture session are kept in one split. The dataset ships with augmented copies and burst photos, so a random split lets the model see near-copies of its test images.
+
+![Ablation scores](reports/figures/ablations.png)
 
 - Plan: [PROJECT_PLAN.md](PROJECT_PLAN.md)
 - Decisions and their reasons: [docs/decisions.md](docs/decisions.md)

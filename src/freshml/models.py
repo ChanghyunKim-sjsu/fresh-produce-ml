@@ -37,6 +37,18 @@ class FreshnessModel(nn.Module):
         self.dropout = nn.Dropout(dropout)
         self.freshness_head = nn.Linear(backbone.num_features, len(FRESHNESS))
         self.produce_head = nn.Linear(backbone.num_features, len(PRODUCE))
+        self.backbone_frozen = False
+
+    def freeze_backbone(self) -> None:
+        """Train the heads only; batch-norm statistics stay fixed too."""
+        self.backbone_frozen = True
+        self.backbone.requires_grad_(False)
+
+    def train(self, mode: bool = True) -> "FreshnessModel":
+        super().train(mode)
+        if self.backbone_frozen:
+            self.backbone.eval()
+        return self
 
     def forward(self, images: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor]:
         features = self.dropout(self.backbone(images))

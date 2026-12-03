@@ -1,0 +1,16 @@
+split_file: data/splits/session.csv
+image_root: data/raw/agrifreshnet/extracted/Processed Data
+model: mobilenetv3_large_100
+pretrained: false
+dropout: 0.2
+image_size: 224
+augmentation: basic
+batch_size: 32
+num_workers: 2
+epochs: 40
+patience: 10
+learning_rate: 0.003
+weight_decay: 0.01
+label_smoothing: 0.0
+produce_loss_weight: 1.0
+seed: 42
