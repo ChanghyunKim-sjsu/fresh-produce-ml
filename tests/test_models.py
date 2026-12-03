@@ -1,0 +1,21 @@
+import pytest
+import torch
+from PIL import Image
+
+from freshml.models import build_model
+from freshml.transforms import build_transform
+
+
+@pytest.mark.parametrize("name", ["small_cnn", "mobilenetv3_large_100", "efficientnet_b0"])
+def test_model_has_two_heads_with_the_right_shapes(name):
+    model = build_model(name, pretrained=False).eval()
+    with torch.no_grad():
+        freshness, produce = model(torch.zeros(2, 3, 160, 160))
+    assert freshness.shape == (2, 3)
+    assert produce.shape == (2, 8)
+
+
+@pytest.mark.parametrize("augmentation", ["none", "basic", "strong"])
+def test_transform_returns_a_square_tensor(augmentation):
+    transform = build_transform(160, augmentation)
+    assert transform(Image.new("RGB", (512, 512))).shape == (3, 160, 160)

@@ -29,5 +29,14 @@ Findings: [crisp-dm/02_data_understanding.md](crisp-dm/02_data_understanding.md)
 | 14 | Shelf-life from a lookup table on (produce, freshness); days remaining shown as an estimate = first rotten day minus the current range | The day range is fixed per class, so a learned head adds nothing | Multi-task shelf-life head |
 | 15 | Add an experiment: random file split vs session split | Measures how much leakage inflates the score | Report the session split only |
 
+## 2026-12-02 — Split and baseline
+
+| # | Decision | Why | Alternative considered |
+|---|---|---|---|
+| 16 | Session = same produce, less than 30 minutes apart | Also groups an object re-shot a few minutes later; few gaps fall between 5 minutes and several hours | 60 s gap, one group per day |
+| 17 | Two heads (freshness, produce), losses added with equal weight | The shelf-life lookup needs both | One 24-class head; freshness only |
+| 18 | No hue augmentation, mild saturation | Colour signals freshness | Standard strong colour jitter |
+| 19 | Baseline: 5 conv blocks, AdamW, one-cycle schedule, early stopping on val freshness macro-F1 | Simple reference that trains in minutes | Fixed learning rate; early stopping on loss |
+
 ## Open
 - Class weighting: decide after the baseline

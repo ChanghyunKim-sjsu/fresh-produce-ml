@@ -1,0 +1,21 @@
+# Baseline: small CNN trained from scratch.
+split_file: data/splits/session.csv
+image_root: data/raw/agrifreshnet/extracted/Processed Data
+
+model: small_cnn
+pretrained: false
+dropout: 0.2
+
+image_size: 224
+augmentation: basic       # none | basic | strong
+batch_size: 64
+num_workers: 4
+
+epochs: 40
+patience: 10              # early stopping on val freshness macro-F1
+learning_rate: 0.003      # peak of the one-cycle schedule
+weight_decay: 0.01
+label_smoothing: 0.0
+produce_loss_weight: 1.0
+
+seed: 42
