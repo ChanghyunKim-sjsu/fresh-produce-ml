@@ -1,0 +1,22 @@
+# Job execution
+metadata:
+  name: freshness-train-r27nn
+spec:
+  taskCount: 1
+status:
+  completionTime: '2026-12-03T19:44:31.349114Z'
+  startTime: '2026-12-03T19:37:06.867976Z'
+  succeededCount: 1
+
+# Job resources
+spec:
+  template:
+    spec:
+      template:
+        spec:
+          containers:
+          - resources:
+              limits:
+                cpu: '4'
+                memory: 8Gi
+          timeoutSeconds: '10800'

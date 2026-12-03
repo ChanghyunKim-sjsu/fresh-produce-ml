@@ -1,0 +1,21 @@
+# The retraining job (see train_job.py). Build from the repository root:
+#   docker build -f infra/Dockerfile.train -t freshness-train .
+#   docker run -v /path/to/bucket-folder:/mnt/bucket freshness-train
+
+FROM python:3.11-slim
+WORKDIR /app
+ENV PIP_NO_CACHE_DIR=1 PYTHONUNBUFFERED=1 MPLCONFIGDIR=/tmp/matplotlib FRESHML_WORKERS=0
+COPY infra/requirements.txt ./
+RUN pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu \
+ && pip install -r requirements.txt tensorboard==2.22.0
+COPY pyproject.toml ./
+COPY src ./src
+RUN pip install --no-deps .
+# Store the pretrained weights in the image, so a job does not depend on a download.
+ENV HF_HOME=/app/.cache/huggingface
+RUN python -c "import timm; timm.create_model('mobilenetv3_large_100', pretrained=True)"
+ENV HF_HUB_OFFLINE=1
+COPY configs ./configs
+COPY data/splits ./data/splits
+COPY infra/train_job.py ./infra/
+ENTRYPOINT ["python", "infra/train_job.py", "--bucket", "/mnt/bucket"]

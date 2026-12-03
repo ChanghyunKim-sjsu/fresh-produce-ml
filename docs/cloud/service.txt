@@ -1,0 +1,15 @@
+spec:
+  template:
+    metadata:
+      annotations:
+        autoscaling.knative.dev/maxScale: '2'
+    spec:
+      containerConcurrency: 8
+      containers:
+      - resources:
+          limits:
+            cpu: '2'
+            memory: 2Gi
+status:
+  latestReadyRevisionName: freshness-web-00001-mzn
+  url: https://freshness-web-j3pp4iemza-uw.a.run.app

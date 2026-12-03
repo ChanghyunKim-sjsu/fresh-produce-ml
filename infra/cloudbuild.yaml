@@ -1,0 +1,14 @@
+# Builds both images in Cloud Build and stores them in Artifact Registry.
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args: [build, -f, infra/Dockerfile, -t, '${_REPO}/web:latest', .]
+  - name: gcr.io/cloud-builders/docker
+    args: [build, -f, infra/Dockerfile.train, -t, '${_REPO}/train:latest', .]
+images:
+  - '${_REPO}/web:latest'
+  - '${_REPO}/train:latest'
+substitutions:
+  _REPO: set-by-gcp.sh
+options:
+  logging: CLOUD_LOGGING_ONLY
+timeout: 3600s

@@ -1,0 +1,23 @@
+# Cloud retraining on CPU: the pretrained backbone stays frozen and only the two
+# heads are trained (about 0.04 below full fine-tuning on validation, decision #23).
+split_file: data/splits/session.csv
+image_root: data/raw/agrifreshnet/extracted/Processed Data
+
+model: mobilenetv3_large_100
+pretrained: true
+freeze_backbone: true
+dropout: 0.2
+
+image_size: 224
+augmentation: basic
+batch_size: 32
+num_workers: 0     # containers have little shared memory
+
+epochs: 10
+patience: 4
+learning_rate: 0.003
+weight_decay: 0.01
+label_smoothing: 0.0
+produce_loss_weight: 1.0
+
+seed: 42

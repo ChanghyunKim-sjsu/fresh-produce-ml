@@ -1,0 +1,52 @@
+{
+  "version": "20261203-193723",
+  "created": "2026-12-03T19:44:22+00:00",
+  "run": "20261203-193723",
+  "weights_sha256": "b48b0fdb936e763b507f70fed4540c4dcc3b4a33192c3a24f3a0567e3f3f1e4e",
+  "classes": {
+    "freshness": [
+      "fresh",
+      "semi_fresh",
+      "rotten"
+    ],
+    "produce": [
+      "banana",
+      "bittermelon",
+      "cucumber",
+      "eggplant",
+      "orange",
+      "papaya",
+      "pineapple",
+      "tomato"
+    ]
+  },
+  "model": "mobilenetv3_large_100",
+  "image_size": 224,
+  "temperature": 1.365427309096557,
+  "uncertain_threshold": 0.71,
+  "validation": {
+    "images": 910,
+    "macro_f1": 0.6688097214805352,
+    "accuracy": 0.6868131868131868
+  },
+  "track_record": null,
+  "config": {
+    "split_file": "data/splits/session.csv",
+    "image_root": "data/raw/agrifreshnet/extracted/Processed Data",
+    "model": "mobilenetv3_large_100",
+    "pretrained": true,
+    "freeze_backbone": true,
+    "dropout": 0.2,
+    "image_size": 224,
+    "augmentation": "basic",
+    "batch_size": 32,
+    "num_workers": 0,
+    "epochs": 10,
+    "patience": 4,
+    "learning_rate": 0.003,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.0,
+    "produce_loss_weight": 1.0,
+    "seed": 42
+  }
+}

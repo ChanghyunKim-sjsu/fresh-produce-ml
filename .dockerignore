@@ -1,0 +1,15 @@
+# What stays out of container builds. models/ and reports/ are needed.
+.git
+.venv
+**/node_modules
+web/dist
+data/raw
+data/processed
+runs
+**/__pycache__
+**/*.egg-info
+.pytest_cache
+.env
+.env.*
+*-key.json
+.DS_Store

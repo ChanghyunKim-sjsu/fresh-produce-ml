@@ -1,0 +1,15 @@
+2026-12-03T19:37:23Z	[1/5] fetching data (run 20261203-193723)
+2026-12-03T19:37:31Z	[2/5] training
+2026-12-03T19:38:41Z	epoch   1   70.3s  train loss 1.434  val loss 0.923  val freshness F1 0.669  val produce F1 0.959
+2026-12-03T19:39:51Z	epoch   2   69.4s  train loss 0.451  val loss 0.923  val freshness F1 0.649  val produce F1 0.978
+2026-12-03T19:41:01Z	epoch   3   70.0s  train loss 0.348  val loss 0.922  val freshness F1 0.650  val produce F1 0.983
+2026-12-03T19:42:11Z	epoch   4   69.9s  train loss 0.305  val loss 0.944  val freshness F1 0.659  val produce F1 0.986
+2026-12-03T19:43:20Z	epoch   5   69.6s  train loss 0.278  val loss 0.962  val freshness F1 0.651  val produce F1 0.987
+2026-12-03T19:43:20Z	early stop: no improvement for 4 epochs
+2026-12-03T19:43:20Z	[3/5] evaluating on the validation split
+2026-12-03T19:43:51Z	val: macro-F1 0.669 [0.530, 0.772] accuracy 0.687 | seeds [0.669] mean 0.669 | ECE 0.088 -> 0.070 | at threshold: {'threshold': 0.71, 'coverage': 0.3758241758241758, 'accuracy': 0.804093567251462}
+2026-12-03T19:43:51Z	temperature 1.365, threshold 0.71
+2026-12-03T19:44:01Z	wrote 8 figures (main split: val)
+2026-12-03T19:44:02Z	[4/5] packaging the model
+2026-12-03T19:44:22Z	[5/5] storing results
+2026-12-03T19:44:25Z	done: run 20261203-193723, val freshness macro-F1 0.669

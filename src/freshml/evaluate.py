@@ -11,6 +11,7 @@ The first run is the primary model (detailed metrics, figures, deployment).
 
 import argparse
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -41,7 +42,10 @@ def predict(model, dataset: ProduceDataset, batch_size: int = 64) -> dict:
     device = next(model.parameters()).device
     outputs = {key: [] for key in ("freshness_logits", "produce_logits", "embeddings",
                                    "freshness", "produce")}
-    for images, freshness, produce in DataLoader(dataset, batch_size=batch_size, num_workers=2):
+    # Containers with little shared memory set FRESHML_WORKERS=0.
+    workers = int(os.environ.get("FRESHML_WORKERS", "2"))
+    loader = DataLoader(dataset, batch_size=batch_size, num_workers=workers)
+    for images, freshness, produce in loader:
         embeddings = model.backbone(images.to(device))
         outputs["embeddings"].append(embeddings.cpu().numpy())
         outputs["freshness_logits"].append(model.freshness_head(embeddings).cpu().numpy())
