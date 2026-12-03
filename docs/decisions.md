@@ -1,0 +1,24 @@
+# Decision log
+
+One entry per decision: what we chose, why, and what else we considered.
+This feeds the "Why these parameters?" page and the Methods section of the report.
+
+## 2026-12-02 — Project setup
+
+| # | Decision | Why | Alternative considered |
+|---|---|---|---|
+| 1 | Central question: does the clean test score hold up in real-world conditions? | Gives the report and video one storyline | A feature list with no single question |
+| 2 | Evaluation writes `metrics.json` and figures; everything else reads them | Numbers cannot drift between app, README, report, and slides | Copying numbers by hand |
+| 3 | Compare a small CNN, MobileNetV3-Large, EfficientNet-B0; ConvNeXt-Tiny only if time allows | Fits the timeline and still covers scratch vs pretrained | All four backbones from the start |
+| 4 | Ablations change one factor at a time from a reference config | A full grid is too many runs | Full factorial grid |
+| 5 | Small grid for hyperparameters | Simple to run and explain | Optuna |
+| 6 | ONNX export is low priority; no quantization | Limited effect on the grade | ONNX + quantized comparison |
+| 7 | Retraining through a CLI and a Cloud Run Job; no public retrain endpoint | A public endpoint lets anyone spend cloud money | Open `POST /retrain` (a token-protected one stays optional) |
+| 8 | Web app has 3 pages and ships as one container | Less to build, deploy, and document | 5 pages, separate api and web containers |
+| 9 | Group near-duplicates before splitting | Prevents the same object from appearing in train and test | Plain stratified random split |
+| 10 | Commit split files in `data/splits/`; keep images out of git | Anyone can reproduce the exact split | Gitignore all of `data/` |
+
+## Open (decide after EDA)
+- Shelf-life: learned head or lookup table from (produce type, freshness)
+- Shelf-life metric: bins or days
+- Class weighting: only if the classes are imbalanced

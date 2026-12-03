@@ -1,0 +1,27 @@
+# data: images stay out of git, split files are committed
+/data/raw/
+/data/processed/
+
+# training outputs
+/runs/
+/models/
+*.pt
+*.pth
+*.onnx
+
+# python
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# web
+node_modules/
+web/dist/
+
+# secrets and local files
+.env
+.env.*
+*-key.json
+.DS_Store
