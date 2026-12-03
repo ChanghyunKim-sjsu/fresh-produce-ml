@@ -1,0 +1,21 @@
+# MobileNetV3-Large, ImageNet pretrained, full fine-tuning.
+split_file: data/splits/session.csv
+image_root: data/raw/agrifreshnet/extracted/Processed Data
+
+model: mobilenetv3_large_100
+pretrained: true
+dropout: 0.2
+
+image_size: 224
+augmentation: basic       # none | basic | strong
+batch_size: 32            # 64 needs about 8 GB for EfficientNet-B0 on a 16 GB Mac
+num_workers: 2
+
+epochs: 30
+patience: 8
+learning_rate: 0.0003    # peak of the one-cycle schedule; lower for pretrained weights
+weight_decay: 0.01
+label_smoothing: 0.0
+produce_loss_weight: 1.0
+
+seed: 42

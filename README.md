@@ -2,7 +2,7 @@
 
 Classify a photo of a fruit or vegetable as **Fresh / Semi-Fresh / Rotten**, estimate its remaining shelf-life range, and show a Grad-CAM explanation.
 
-**Status:** in development. Data split built and baseline trained (validation results in [docs/crisp-dm/04_modeling.md](docs/crisp-dm/04_modeling.md)).
+**Status:** in development. Three models compared on the validation split ([results](docs/crisp-dm/04_modeling.md)); the test split has not been used.
 
 - Plan: [PROJECT_PLAN.md](PROJECT_PLAN.md)
 - Decisions and their reasons: [docs/decisions.md](docs/decisions.md)
@@ -25,7 +25,7 @@ Download `Processed Data.zip` from the dataset page, unzip it into `data/raw/agr
 
 ```bash
 python -m freshml.manifest "data/raw/agrifreshnet/extracted/Processed Data" data/processed/manifest.csv
-python -m freshml.train configs/baseline.yaml
+python -m freshml.train configs/baseline.yaml      # also: mobilenetv3.yaml, efficientnet_b0.yaml
 ```
 
 The split files in `data/splits/` are already committed.

@@ -38,5 +38,13 @@ Findings: [crisp-dm/02_data_understanding.md](crisp-dm/02_data_understanding.md)
 | 18 | No hue augmentation, mild saturation | Colour signals freshness | Standard strong colour jitter |
 | 19 | Baseline: 5 conv blocks, AdamW, one-cycle schedule, early stopping on val freshness macro-F1 | Simple reference that trains in minutes | Fixed learning rate; early stopping on loss |
 
+## 2026-12-02 — Pretrained backbones
+
+| # | Decision | Why | Alternative considered |
+|---|---|---|---|
+| 20 | Pretrained models: full fine-tuning, peak learning rate 0.0003 | Ten times lower than from scratch, so pretrained weights are not overwritten quickly | Same rate as the baseline; frozen backbone (left for an ablation) |
+| 21 | Batch size 32 for pretrained models | EfficientNet-B0 at 64 ran out of memory on the 16 GB Mac; both use 32 to compare fairly | Batch 64 |
+
 ## Open
+- Reference backbone for the ablations: MobileNetV3-Large proposed (tied score, faster, less memory)
 - Class weighting: decide after the baseline
