@@ -9,10 +9,10 @@
 ---
 
 ## 1. Problem Statement
-Classify the freshness stage of fruits and vegetables (Fresh / Semi-Fresh / Rotten) from a smartphone photo, and estimate the remaining shelf-life range. Deliver this as a production web app where users upload a photo and get a prediction with an explanation (Grad-CAM). The app must also support retraining.
+Classify the freshness stage of fruits and vegetables (Fresh / Semi-Fresh / Rotten) from a smartphone photo, and estimate the remaining shelf life (looked up from produce type and stage). Deliver this as a production web app where users upload a photo and get a prediction with an explanation (Grad-CAM). The app must also support retraining.
 
 - **Input:** RGB image of a single fruit or vegetable (JPG/PNG)
-- **Output:** produce type, freshness stage + confidence, shelf-life range, Grad-CAM heatmap
+- **Output:** produce type, freshness stage + confidence, typical days since harvest, estimated days remaining, Grad-CAM heatmap
 - **Low-confidence handling:** return "uncertain" when max confidence is below a threshold
 
 ### Central question (the story of the report and video)
@@ -66,14 +66,7 @@ Leakage-free split → cross-dataset test (FruQ-DB) and own photos → failure a
 - Real-world smartphone photos (markets, supermarkets, households, farms, storage)
 - Files: `Raw Data.zip`, `Processed_Data.zip`
 
-**To verify during EDA (open questions):**
-- [ ] The class list and per-class counts (not listed on the dataset page)
-- [ ] The total count mismatch: "~14,500 images" vs "avg 569/class × 24 ≈ 13,656"
-- [ ] Do the "24 classes" mean produce types, or produce × freshness?
-- [ ] The file format and field names of the shelf-life annotation
-- [ ] **Is shelf-life fully determined by (produce type, freshness)?** (decides the head design)
-- [ ] Do shelf-life ranges differ or overlap across produce types?
-- [ ] Near-duplicate images (leakage risk across splits)
+**Verified during EDA** (details: `docs/crisp-dm/02_data_understanding.md`): 14,160 files, of which 5,217 are originals; 24 classes = 8 produce x 3 stages; day ranges are fixed per class; use originals only.
 
 ### Secondary (cross-dataset generalization test): FruQ-DB
 - Source: Zenodo record 7224690 — https://zenodo.org/records/7224690
@@ -90,8 +83,8 @@ A small real-world test set of my own photos, used for a "real-use" performance 
 ## 4. Methodology: CRISP-DM (artifacts in `docs/crisp-dm/`)
 1. **Business Understanding:** problem, users, success criteria (macro-F1 target, latency target)
 2. **Data Understanding:** EDA, class distribution, image size stats, duplicate check, label sanity
-3. **Data Preparation:** duplicate grouping **before** splitting, then stratified group split (70/15/15, fixed seed), resizing, normalization (ImageNet mean/std), augmentation pipeline
-4. **Modeling:** baseline CNN → transfer-learning backbones → shelf-life design decided after EDA
+3. **Data Preparation:** originals only, capture-session grouping **before** splitting, stratified group split (70/15/15, fixed seed), resizing, normalization (ImageNet mean/std), augmentation pipeline
+4. **Modeling:** baseline CNN → transfer-learning backbones
 5. **Evaluation:** metrics, visualizations, ablations, cross-dataset test, failure modes
 6. **Deployment:** API + web app + Docker + cloud training/inference pipeline
 
@@ -101,7 +94,7 @@ A small real-world test set of my own photos, used for a "real-use" performance 
 - **Framework:** PyTorch + `timm` (pretrained backbones) + TensorBoard
 - **Baseline:** small CNN trained from scratch
 - **Backbones to compare:** MobileNetV3-Large, EfficientNet-B0 (ConvNeXt-Tiny only if time allows)
-- **Heads:** freshness classification, produce type, shelf-life. If shelf-life turns out to be determined by (type, freshness), use a lookup table instead of a learned head.
+- **Heads:** freshness and produce type. Shelf life comes from a lookup table on the two predictions.
 
 ### Ablation / experiment matrix
 Change **one factor at a time** from a single reference configuration (not a full grid).
@@ -115,6 +108,7 @@ Change **one factor at a time** from a single reference configuration (not a ful
 | Loss | cross-entropy / label smoothing / class-weighted (if imbalanced) |
 | Image size | 160 vs 224 |
 | Task setup | single-task vs multi-task |
+| Split | random file split vs session split (leakage effect) |
 | Deployment (low priority) | PyTorch vs ONNX (latency/size) |
 
 ### Hyperparameter tuning
@@ -130,7 +124,7 @@ Learning rate, batch size, weight decay, epochs with early stopping. Small grid.
 - One-vs-rest ROC-AUC and PR-AUC curves
 - Calibration: reliability diagram + ECE
 - Confidence threshold vs accuracy/coverage curve (for the "uncertain" output)
-- Shelf-life: metrics depend on the EDA result. Prefer error in days (range midpoint) if bins differ across produce.
+- Shelf life: share of images whose looked-up range is correct (produce and freshness both right)
 - Training curves (loss/acc/F1) in TensorBoard
 - Ablation comparison table + bar charts
 - Grad-CAM samples (correct vs incorrect predictions)

@@ -2,7 +2,7 @@
 
 Classify a photo of a fruit or vegetable as **Fresh / Semi-Fresh / Rotten**, estimate its remaining shelf-life range, and show a Grad-CAM explanation.
 
-**Status:** in development. No trained model or results yet.
+**Status:** in development. Data understanding done; no trained model or results yet.
 
 - Plan: [PROJECT_PLAN.md](PROJECT_PLAN.md)
 - Decisions and their reasons: [docs/decisions.md](docs/decisions.md)

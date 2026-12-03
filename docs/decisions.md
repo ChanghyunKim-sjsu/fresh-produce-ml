@@ -15,10 +15,19 @@ This feeds the "Why these parameters?" page and the Methods section of the repor
 | 6 | ONNX export is low priority; no quantization | Limited effect on the grade | ONNX + quantized comparison |
 | 7 | Retraining through a CLI and a Cloud Run Job; no public retrain endpoint | A public endpoint lets anyone spend cloud money | Open `POST /retrain` (a token-protected one stays optional) |
 | 8 | Web app has 3 pages and ships as one container | Less to build, deploy, and document | 5 pages, separate api and web containers |
-| 9 | Group near-duplicates before splitting | Prevents the same object from appearing in train and test | Plain stratified random split |
+| 9 | ~~Group near-duplicates before splitting~~ (replaced by #12) | Prevents the same object from appearing in train and test | Plain stratified random split |
 | 10 | Commit split files in `data/splits/`; keep images out of git | Anyone can reproduce the exact split | Gitignore all of `data/` |
 
-## Open (decide after EDA)
-- Shelf-life: learned head or lookup table from (produce type, freshness)
-- Shelf-life metric: bins or days
-- Class weighting: only if the classes are imbalanced
+## 2026-12-02 — After EDA
+Findings: [crisp-dm/02_data_understanding.md](crisp-dm/02_data_understanding.md)
+
+| # | Decision | Why | Alternative considered |
+|---|---|---|---|
+| 11 | Use only the original photos; augment during training | The shipped copies leak across splits and hide the augmentation we want to study | Use all 14,160 files |
+| 12 | Split by capture session | Burst shots of one object must stay together; pHash confuses different objects on plain cloth | pHash grouping, random file split |
+| 13 | Remove images that carry two labels | The correct label is unknown | Keep one of the two labels |
+| 14 | Shelf-life from a lookup table on (produce, freshness); days remaining shown as an estimate = first rotten day minus the current range | The day range is fixed per class, so a learned head adds nothing | Multi-task shelf-life head |
+| 15 | Add an experiment: random file split vs session split | Measures how much leakage inflates the score | Report the session split only |
+
+## Open
+- Class weighting: decide after the baseline

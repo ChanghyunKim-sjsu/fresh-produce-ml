@@ -1,0 +1,32 @@
+{
+  "files": 14160,
+  "originals": 5217,
+  "augmented": 8943,
+  "classes": 24,
+  "produce_types": [
+    "banana",
+    "bittermelon",
+    "cucumber",
+    "eggplant",
+    "orange",
+    "papaya",
+    "pineapple",
+    "tomato"
+  ],
+  "originals_per_stage": {
+    "fresh": 1934,
+    "semi_fresh": 1660,
+    "rotten": 1623
+  },
+  "originals_per_class_min": 47,
+  "originals_per_class_max": 590,
+  "image_sizes": [
+    "512x512"
+  ],
+  "day_range_fixed_per_class": true,
+  "random_split_leakage": 0.8264,
+  "identical_images_with_conflicting_labels": 17,
+  "originals_with_capture_time": 4286,
+  "median_seconds_between_shots": 7.0,
+  "sessions_at_60s_gap": 293
+}
