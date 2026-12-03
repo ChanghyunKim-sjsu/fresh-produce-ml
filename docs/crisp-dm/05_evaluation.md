@@ -95,14 +95,14 @@ Preprocessing was fixed before scoring: the 1280x720 frames are padded to a squa
 |---|---|---|
 | Images | 457 | 4,106 |
 | Freshness macro-F1, primary seed | 0.706 | **0.500** |
-| Freshness macro-F1, three seeds | – | 0.500 / 0.369 / 0.362 (mean 0.410) |
+| Freshness macro-F1, three seeds | – | 0.500 / 0.369 / 0.362 (mean 0.411) |
 | Same, frames squashed instead | – | 0.489 / 0.344 / 0.415 |
 | Freshness accuracy, primary seed | 0.742 | 0.621 (largest class: 0.442) |
 
 ![Cross-dataset comparison](../../reports/figures/fruq_comparison.png)
 ![FruQ-DB confusion](../../reports/figures/fruq_confusion.png)
 
-- **The score drops sharply.** The primary seed is the best of the three here, so the mean (0.410) is the fairer figure.
+- **The score drops sharply.** The primary seed is the best of the three here, so the mean (0.411) is the fairer figure.
 - **Semi-fresh almost disappears:** recall 0.031; 85% of "mild" frames are called fresh.
 - **Produce type also fails:** FruQ papaya is never recognised (mostly read as cucumber), and banana is recognised 33% of the time (mostly read as pineapple). Produce accuracy over all frames is 0.625.
 - **"Uncertain" does not protect against this.** Only 25% of frames pass the threshold, and those answers are 51% accurate, far from the 80% target.

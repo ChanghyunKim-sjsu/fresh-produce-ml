@@ -1,6 +1,6 @@
 # 4. Modeling
 
-**Status:** backbone comparison and eight ablations done (2026-12-03). Hyperparameter tuning not started.
+**Status:** backbone comparison, eight ablations and a one-at-a-time hyperparameter check done (2026-12-03).
 
 ```bash
 python -m freshml.train configs/baseline.yaml
@@ -83,5 +83,33 @@ python -m freshml.ablations
 - **Frozen backbone** is lower (-0.036), which is still within the noise.
 - Each score is the best epoch of one seed, so every number is somewhat optimistic.
 
-### Not run
-Class-weighted loss, ConvNeXt-Tiny, hyperparameter grid, repeated seeds.
+## Hyperparameter check (validation split only)
+
+Same reference. One setting changes per run, one seed each. Configs: `configs/tuning/`.
+
+```bash
+for f in configs/tuning/*.yaml; do python -m freshml.train "$f"; done
+python -m freshml.ablations --study tuning
+```
+
+| Variant | Freshness macro-F1 | Change | Recall fresh / semi / rotten | Produce macro-F1 | Best epoch | Minutes |
+|---|---|---|---|---|---|---|
+| Reference (lr 0.0003, wd 0.01, dropout 0.2, batch 32) | 0.711 | – | 0.782 / 0.576 / 0.781 | 0.970 | 3 of 11 | 7.6 |
+| Weight decay 0.001 | 0.716 | +0.005 | 0.799 / 0.565 / 0.792 | 0.970 | 3 of 11 | 8.1 |
+| Weight decay 0.05 | 0.715 | +0.004 | 0.782 / 0.572 / 0.799 | 0.971 | 3 of 11 | 8.5 |
+| Batch size 16 | 0.711 | +0.000 | 0.774 / 0.590 / 0.770 | 0.963 | 6 of 14 | 11.4 |
+| Dropout 0.5 | 0.710 | -0.001 | 0.817 / 0.579 / 0.735 | 0.954 | 3 of 11 | 9.9 |
+| Class-weighted freshness loss | 0.706 | -0.005 | 0.777 / 0.554 / 0.795 | 0.965 | 3 of 11 | 9.2 |
+| Learning rate 0.0001 | 0.706 | -0.005 | 0.774 / 0.586 / 0.749 | 0.951 | 4 of 12 | 11.1 |
+| Learning rate 0.001 | 0.684 | -0.027 | 0.739 / 0.536 / 0.788 | 0.966 | 3 of 11 | 10.3 |
+
+![Hyperparameter runs](../../reports/figures/tuning.png)
+
+- **No setting moved the score beyond the noise.** The largest change is learning rate 0.001 (-0.027), below the epoch-to-epoch noise of about 0.05.
+- Class weighting did not help: semi-fresh recall was 0.554 against 0.576. The three stages are fairly balanced to begin with.
+- Weight decay 0.001 and 0.05 score slightly higher (+0.005, +0.004). That is far too small to call an improvement.
+- These runs were made after the test split had been read. By a rule written beforehand ([decision 38](../decisions.md)), the served model stays the reference and the test split was not evaluated for them.
+- Settings were changed one at a time, so interactions between them were not tested.
+
+## Not run
+ConvNeXt-Tiny, a full hyperparameter grid, and repeated seeds for the comparison runs (only the final recipe was repeated, see [05](05_evaluation.md)).

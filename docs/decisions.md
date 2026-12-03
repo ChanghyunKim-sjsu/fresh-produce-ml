@@ -11,7 +11,7 @@ This feeds the "Why these parameters?" page and the Methods section of the repor
 | 2 | Evaluation writes `metrics.json` and figures; everything else reads them | Numbers cannot drift between app, README, report, and slides | Copying numbers by hand |
 | 3 | Compare a small CNN, MobileNetV3-Large, EfficientNet-B0; ConvNeXt-Tiny only if time allows | Fits the timeline and still covers scratch vs pretrained | All four backbones from the start |
 | 4 | Ablations change one factor at a time from a reference config | A full grid is too many runs | Full factorial grid |
-| 5 | Small grid for hyperparameters | Simple to run and explain | Optuna |
+| 5 | ~~Small grid for hyperparameters~~ (replaced by #37) | Simple to run and explain | Optuna |
 | 6 | ONNX export is low priority; no quantization | Limited effect on the grade | ONNX + quantized comparison |
 | 7 | Retraining through a CLI and a Cloud Run Job; no public retrain endpoint | A public endpoint lets anyone spend cloud money | Open `POST /retrain` (a token-protected one stays optional) |
 | 8 | Web app has 3 pages and ships as one container | Less to build, deploy, and document | 5 pages, separate api and web containers |
@@ -66,5 +66,22 @@ Findings: [crisp-dm/02_data_understanding.md](crisp-dm/02_data_understanding.md)
 | 30 | Non-square photos are padded to a square (edge colour), not cropped; decided after looking at FruQ-DB frames and before scoring them | The produce spans the wide frame, so a centre crop cuts it off | Centre crop; squashing (reported as a check) |
 | 31 | The "uncertain" target is 80% accuracy among answered validation images | A clear, explainable rule | Fixed threshold such as 0.5 |
 
+## 2026-12-03 — Web app
+
+| # | Decision | Why | Alternative considered |
+|---|---|---|---|
+| 32 | A model package holds weights, temperature and threshold; the two values are fitted while packaging | A retrained model can never run with another model's threshold | Read them from `reports/metrics.json` |
+| 33 | Serve on CPU, one photo at a time | Matches the planned Cloud Run service; Grad-CAM hooks into the shared model | Parallel requests on one model |
+| 34 | React with address-based routing and hand-written charts; libraries are only React and a Markdown renderer | Three pages and a few simple charts; easy to explain | Router and chart libraries |
+| 35 | The server accepts JPEG, PNG and WebP, applies the phone rotation tag and keeps no photo | Covers common phone and desktop files without storing user data | HEIC support (not added) |
+| 36 | When "uncertain", show no shelf life and no per-produce track record | There is no answer to act on, and the guessed produce type may be wrong | Show everything |
+
+## 2026-12-03 — Hyperparameter check (written before these runs)
+
+| # | Decision | Why | Alternative considered |
+|---|---|---|---|
+| 37 | Vary one setting at a time from the reference: learning rate, weight decay, dropout, batch size, class weighting; compare on validation only | Shows how sensitive the result is, within the time available | Full grid or Optuna |
+| 38 | The served model stays the reference whatever these runs show; the test split is not evaluated for them | The test split was already read, so choosing a new model now and testing it would make the test score optimistic | Switch to the best configuration and test again |
+
 ## Open
-- Class weighting: not tried
+- ConvNeXt-Tiny: not run

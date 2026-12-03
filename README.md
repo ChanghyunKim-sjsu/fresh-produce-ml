@@ -2,7 +2,18 @@
 
 Classify a photo of a fruit or vegetable as **Fresh / Semi-Fresh / Rotten**, estimate its remaining shelf-life range, and show a Grad-CAM explanation.
 
-**Status:** in development. Modeling ([results](docs/crisp-dm/04_modeling.md)) and evaluation ([results](docs/crisp-dm/05_evaluation.md)) are done. No web app or deployment yet.
+**Status:** modeling ([results](docs/crisp-dm/04_modeling.md)), evaluation ([results](docs/crisp-dm/05_evaluation.md)) and the [web app](#run-the-web-app) are done, and it is deployed on Google Cloud.
+
+**Live app:** https://freshness-web-500935390613.us-west1.run.app (the first visit after a quiet period is slower)
+
+| Deliverable | Where |
+|---|---|
+| Report and supplement | [docs/report/](docs/report/) |
+| Slides | [docs/slides/](docs/slides/) |
+| Demo video script | [docs/video/script.md](docs/video/script.md) |
+| CRISP-DM documents | [docs/crisp-dm/](docs/crisp-dm/) |
+| Decisions and parameters | [docs/decisions.md](docs/decisions.md), [docs/why_these_parameters.md](docs/why_these_parameters.md) |
+| Containers and cloud | [infra/](infra/README.md), run records in [docs/cloud/](docs/cloud/) |
 
 ## Main finding so far
 
@@ -12,15 +23,33 @@ How good the model looks depends on how it is tested:
 |---|---|
 | Random file split (leaky; validation) | 0.995 |
 | Photos of one capture session kept together (test) | 0.713 |
-| Another dataset, FruQ-DB, same produce types (mean of 3 seeds) | 0.410 |
+| Another dataset, FruQ-DB, same produce types (mean of 3 seeds) | 0.411 |
 
 The dataset ships with augmented copies and burst photos, so a random split lets the model see near-copies of the images it is tested on. The model also does not transfer well to another source of photos. It should not be relied on for real food-safety decisions.
 
 ![Ablation scores](reports/figures/ablations.png)
 
+![The Predict page](docs/screenshots/predict.png)
+
+*Photo: AgriFreshNET, CC BY 4.0.*
+
+## How it fits together
+
+![Pipeline](docs/report/images/pipeline.png)
+
+| Folder | Contents |
+|---|---|
+| `src/freshml/` | Data, models, training, evaluation, Grad-CAM, inference, packaging |
+| `api/`, `web/` | FastAPI server and React pages |
+| `configs/` | One file per experiment |
+| `data/splits/` | Committed split files |
+| `reports/` | Metrics, predictions and figures written by the code |
+| `infra/` | Dockerfiles, cloud job and scripts |
+| `tests/` | Tests that run without data or weights |
+
 ## Setup
 
-Requires Python 3.11.
+Requires Python 3.11. The web pages also need Node.js (developed with 23).
 
 ```bash
 python3.11 -m venv .venv
@@ -48,6 +77,76 @@ python -m freshml.plots                              # figures in reports/figure
 python -m freshml.gallery runs/mobilenetv3           # Grad-CAM galleries
 tensorboard --logdir runs
 ```
+
+## Inputs, outputs and metrics
+
+**Input:** one photo of one fruit or vegetable. Supported: banana, bittermelon, cucumber, eggplant, orange, papaya, pineapple, tomato.
+
+**Output:** produce type; freshness stage (fresh, semi-fresh, rotten) with confidence, or "uncertain"; typical days since harvest and estimated days left; Grad-CAM heatmap.
+
+| Metric | Meaning |
+|---|---|
+| Macro-F1 | Average of the F1 scores of the three stages; each stage counts equally. Main score. |
+| ECE | How far confidence is from the actual share of correct answers; 0 is perfect |
+| Coverage | Share of photos the app answers instead of saying "uncertain" |
+| ROC-AUC, PR-AUC | How well a stage's probability ranks it above the other stages |
+
+## Run the web app
+
+Weights are not stored in this repository, so train first (see above). Then package the model, build the pages and start the server:
+
+```bash
+python -m freshml.registry runs/mobilenetv3 --version v1   # writes models/v1/
+cd web && npm ci && npm run build && cd ..
+uvicorn api.main:create_app --factory --port 8000          # open http://localhost:8000
+```
+
+| Page | What it shows |
+|---|---|
+| Predict | Upload a photo: stage and confidence, produce type, shelf life, Grad-CAM, or "uncertain" |
+| Results | Scores by split, confusion matrices, threshold explorer, model comparison, ablations, figures |
+| About | Method, limits, data credits and [why these parameters](docs/why_these_parameters.md) |
+
+| Endpoint | Purpose |
+|---|---|
+| `POST /predict` | Form field `file`: JPEG, PNG or WebP up to 10 MB (HEIC is not supported). Photos are not stored. |
+| `GET /metrics` | Evaluation results from `reports/` |
+| `GET /models` | Model packages; marks the one being served |
+| `GET /health` | Status and served version |
+
+Interactive API documentation is at `/docs`. The server reads `MODELS_DIR`, `MODEL_VERSION` (default: newest package), `REPORTS_DIR` and `WEB_DIR` from the environment.
+
+While changing the pages, run the server and `npm run dev` in `web/` side by side.
+
+### Predict from the command line
+
+```bash
+python -m freshml.inference photo.jpg --model models/v1 --gradcam heat.jpg
+```
+
+## Retrain
+
+```bash
+python -m freshml.train configs/mobilenetv3.yaml --run-dir runs/retrain
+python -m freshml.registry runs/retrain --version v2
+```
+
+Restart the server and it serves the newest package. For the same job in a container or on Google Cloud, see [infra/](infra/README.md).
+
+ Temperature and the "uncertain" threshold are fitted on validation during packaging, so they always match the weights. There is no public retraining endpoint, on purpose.
+
+## Hyperparameter check and documents
+
+```bash
+for f in configs/tuning/*.yaml; do python -m freshml.train "$f"; done
+python -m freshml.ablations --study tuning
+pip install -e ".[docs]"
+python docs/report/build_report.py
+python docs/report/build_supplement.py
+python docs/slides/build_slides.py
+```
+
+Changing learning rate, weight decay, dropout, batch size or class weighting one at a time moved validation macro-F1 by at most 0.027, which is within the noise ([details](docs/crisp-dm/04_modeling.md)).
 
 ## Data
 
