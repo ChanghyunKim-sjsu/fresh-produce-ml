@@ -1,0 +1,24 @@
+{
+  "machine": "arm",
+  "threads": 2,
+  "models": {
+    "Small CNN": {
+      "median_ms": 8.072229567915201,
+      "p95_ms": 8.56951386667788,
+      "weights_mb": 3.945597,
+      "parameters_millions": 0.982059
+    },
+    "MobileNetV3-Large": {
+      "median_ms": 34.013666678220034,
+      "p95_ms": 34.521668404340744,
+      "weights_mb": 17.070603,
+      "parameters_millions": 4.216123
+    },
+    "EfficientNet-B0": {
+      "median_ms": 69.54524992033839,
+      "p95_ms": 71.34927730076015,
+      "weights_mb": 16.382507,
+      "parameters_millions": 4.021639
+    }
+  }
+}

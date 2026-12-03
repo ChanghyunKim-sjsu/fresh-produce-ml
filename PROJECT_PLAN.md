@@ -73,7 +73,7 @@ Leakage-free split → cross-dataset test (FruQ-DB) and own photos → failure a
 - 5,647 images (224×224), 11 fruit types, frames taken from time-lapse videos
 - Labels: Fresh / Mild / Rotten → map Mild ≈ Semi-Fresh
 - Test only. Label definitions and produce types may not match, so interpret with care.
-- [ ] Verify license before use
+- [x] License verified: CC BY 4.0 (2026-12-03). Per-type folders are in `FruQ-multi.zip`; four types overlap with ours.
 
 ### Extra: own smartphone photos
 A small real-world test set of my own photos, used for a "real-use" performance report. Include a few non-produce photos to check the "uncertain" output.

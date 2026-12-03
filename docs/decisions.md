@@ -53,6 +53,18 @@ Findings: [crisp-dm/02_data_understanding.md](crisp-dm/02_data_understanding.md)
 | 23 | The from-scratch and frozen-backbone variants use learning rate 0.003 (scratch also 40 epochs, patience 10) | At 0.0003 they would under-train, which would make the comparison unfair | Change only the one factor |
 | 24 | Run each ablation once; repeat with 3 seeds only where a conclusion depends on it | Time limit; epoch-to-epoch noise is about 0.05, so small gaps are not meaningful | 3 seeds for everything |
 
+## 2026-12-03 — Evaluation protocol (written before the test split was read)
+
+| # | Decision | Why | Alternative considered |
+|---|---|---|---|
+| 25 | Final recipe = the reference (MobileNetV3-Large, basic augmentation, 224 px, two heads) | No ablation beats it by more than the noise | Pick the top validation score (no augmentation, +0.013) |
+| 26 | Run the reference with seeds 42, 1 and 2; report test mean and spread over the three | Shows run-to-run noise without repeating every ablation | 3 seeds for every close ablation |
+| 27 | Seed 42 is the model for detailed figures and deployment, fixed in advance | Avoids picking the luckiest seed | Best of three |
+| 28 | Temperature and the "uncertain" threshold are fitted on validation only | The test split stays untouched by tuning | Fit on test |
+| 29 | 95% intervals by resampling whole capture sessions | Photos within a session are not independent | Resampling single photos |
+
+| 30 | Non-square photos are padded to a square (edge colour), not cropped; decided after looking at FruQ-DB frames and before scoring them | The produce spans the wide frame, so a centre crop cuts it off | Centre crop; squashing (reported as a check) |
+| 31 | The "uncertain" target is 80% accuracy among answered validation images | A clear, explainable rule | Fixed threshold such as 0.5 |
+
 ## Open
-- Class weighting: not yet tried
-- No ablation clearly beats the reference; repeat the close ones with 3 seeds before choosing the final recipe
+- Class weighting: not tried

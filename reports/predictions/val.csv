@@ -1,0 +1,911 @@
+path,produce,freshness,group,predicted_freshness,confidence,predicted_produce,p_fresh,p_semi_fresh,p_rotten
+Fresh Banana(1-4)/IMG_20251121_143835911_HDR_AE.jpg,banana,fresh,6,fresh,0.8236,banana,0.82359,0.13307,0.04334
+Fresh Banana(1-4)/IMG_20251121_143901589_HDR_AE.jpg,banana,fresh,6,fresh,0.7185,banana,0.71851,0.24907,0.03242
+Fresh Banana(1-4)/IMG_20251121_143919361_HDR_AE.jpg,banana,fresh,6,fresh,0.5646,banana,0.56458,0.37611,0.05931
+Fresh Banana(1-4)/IMG_20251121_143926483_HDR_AE.jpg,banana,fresh,6,fresh,0.5363,banana,0.53625,0.39203,0.07172
+Fresh Banana(1-4)/IMG_20251121_143932789_HDR_AE.jpg,banana,fresh,6,semi_fresh,0.5775,banana,0.32994,0.57746,0.0926
+Fresh Banana(1-4)/IMG_20251121_143938420_HDR_AE.jpg,banana,fresh,6,fresh,0.4486,banana,0.44861,0.42086,0.13053
+Fresh Banana(1-4)/IMG_20251121_143955341_HDR_AE.jpg,banana,fresh,6,fresh,0.5491,banana,0.54913,0.35781,0.09306
+Fresh Banana(1-4)/IMG_20251121_144009632_HDR_AE.jpg,banana,fresh,6,fresh,0.7977,banana,0.79766,0.1595,0.04284
+Fresh Banana(1-4)/IMG_20251121_144019650_HDR_AE.jpg,banana,fresh,6,fresh,0.5713,banana,0.5713,0.30883,0.11987
+Fresh Banana(1-4)/IMG_20251121_144032307_HDR_AE.jpg,banana,fresh,6,fresh,0.5509,banana,0.55088,0.40956,0.03956
+Fresh Banana(1-4)/IMG_20251121_144039842_HDR_AE.jpg,banana,fresh,6,fresh,0.7182,banana,0.71824,0.24048,0.04127
+Fresh Banana(1-4)/IMG_20251121_144103499_HDR_AE.jpg,banana,fresh,6,fresh,0.6244,banana,0.6244,0.29673,0.07888
+Fresh Banana(1-4)/IMG_20251121_144111875_HDR_AE.jpg,banana,fresh,6,fresh,0.6292,banana,0.62919,0.31027,0.06054
+Fresh Banana(1-4)/IMG_20251121_144118729_HDR_AE.jpg,banana,fresh,6,semi_fresh,0.5816,banana,0.22566,0.58159,0.19275
+Fresh Banana(1-4)/IMG_20251121_144142244_HDR_AE.jpg,banana,fresh,6,fresh,0.5433,banana,0.54334,0.37269,0.08398
+Fresh Banana(1-4)/IMG_20251121_144149316_HDR_AE.jpg,banana,fresh,6,fresh,0.4946,banana,0.49461,0.41202,0.09337
+Fresh Banana(1-4)/IMG_20251121_144156971_HDR_AE.jpg,banana,fresh,6,fresh,0.4887,banana,0.48872,0.436,0.07528
+Fresh Banana(1-4)/IMG_20251121_144207358_HDR_AE.jpg,banana,fresh,6,fresh,0.592,banana,0.592,0.32968,0.07832
+Fresh Banana(1-4)/IMG_20251121_144216482_HDR_AE.jpg,banana,fresh,6,fresh,0.618,banana,0.61798,0.32736,0.05466
+Fresh Banana(1-4)/IMG_20251121_144232837_HDR_AE.jpg,banana,fresh,6,fresh,0.6728,banana,0.67282,0.26185,0.06533
+Fresh Banana(1-4)/IMG_20251121_144244535_HDR_AE.jpg,banana,fresh,6,semi_fresh,0.7061,banana,0.14703,0.70607,0.1469
+Fresh Banana(1-4)/IMG_20251121_144250166_HDR_AE.jpg,banana,fresh,6,semi_fresh,0.4289,banana,0.39974,0.42888,0.17138
+Fresh Banana(1-4)/IMG_20251121_144310484_HDR_AE.jpg,banana,fresh,6,fresh,0.7122,banana,0.71221,0.22363,0.06416
+Fresh Banana(1-4)/IMG_20251121_144323831_HDR_AE.jpg,banana,fresh,6,fresh,0.4625,banana,0.46249,0.44489,0.09261
+Fresh Banana(1-4)/IMG_20251121_144334834_HDR_AE.jpg,banana,fresh,6,semi_fresh,0.7751,banana,0.13379,0.7751,0.09111
+Fresh Banana(1-4)/IMG_20251121_144345548_HDR_AE.jpg,banana,fresh,6,semi_fresh,0.4911,banana,0.44401,0.4911,0.06489
+Fresh Banana(1-4)/IMG_20251121_144354102_HDR_AE.jpg,banana,fresh,6,semi_fresh,0.4924,banana,0.4403,0.4924,0.0673
+Fresh Banana(1-4)/IMG_20251121_144404567_HDR_AE.jpg,banana,fresh,6,semi_fresh,0.7143,banana,0.14574,0.71427,0.13999
+Fresh Banana(1-4)/IMG_20251121_144411249_HDR_AE.jpg,banana,fresh,6,semi_fresh,0.5715,banana,0.31838,0.57145,0.11017
+Fresh Bittermelon(1-3)/IMG_20251118_160756.jpg,bittermelon,fresh,13,fresh,0.9332,bittermelon,0.93319,0.06129,0.00552
+Fresh Bittermelon(1-3)/IMG_20251118_160800.jpg,bittermelon,fresh,13,fresh,0.8949,bittermelon,0.8949,0.09614,0.00896
+Fresh Bittermelon(1-3)/IMG_20251118_160806.jpg,bittermelon,fresh,13,fresh,0.8895,bittermelon,0.88949,0.09749,0.01302
+Fresh Bittermelon(1-3)/IMG_20251118_160810.jpg,bittermelon,fresh,13,fresh,0.8383,bittermelon,0.83834,0.15585,0.00581
+Fresh Bittermelon(1-3)/IMG_20251118_160813.jpg,bittermelon,fresh,13,fresh,0.8245,bittermelon,0.82451,0.16435,0.01113
+Fresh Bittermelon(1-3)/IMG_20251118_160819.jpg,bittermelon,fresh,13,fresh,0.7952,bittermelon,0.79517,0.17892,0.02591
+Fresh Bittermelon(1-3)/IMG_20251118_161015.jpg,bittermelon,fresh,13,fresh,0.9282,bittermelon,0.92825,0.06387,0.00789
+Fresh Bittermelon(1-3)/IMG_20251118_161020.jpg,bittermelon,fresh,13,fresh,0.8937,bittermelon,0.89374,0.09527,0.011
+Fresh Bittermelon(1-3)/IMG_20251118_161024.jpg,bittermelon,fresh,13,fresh,0.851,bittermelon,0.85097,0.13755,0.01148
+Fresh Bittermelon(1-3)/IMG_20251118_161034.jpg,bittermelon,fresh,13,fresh,0.8657,bittermelon,0.8657,0.12095,0.01335
+Fresh Bittermelon(1-3)/IMG_20251118_161038.jpg,bittermelon,fresh,13,fresh,0.921,bittermelon,0.92098,0.06931,0.00971
+Fresh Bittermelon(1-3)/IMG_20251118_161043.jpg,bittermelon,fresh,13,fresh,0.8805,bittermelon,0.88046,0.10832,0.01121
+Fresh Bittermelon(1-3)/IMG_20251118_161050.jpg,bittermelon,fresh,13,fresh,0.9548,bittermelon,0.95477,0.0408,0.00443
+Fresh Bittermelon(1-3)/IMG_20251118_161054.jpg,bittermelon,fresh,13,fresh,0.9449,bittermelon,0.94491,0.04911,0.00597
+Fresh Bittermelon(1-3)/IMG_20251118_161057.jpg,bittermelon,fresh,13,fresh,0.8963,bittermelon,0.89628,0.09073,0.01299
+Fresh Bittermelon(1-3)/IMG_20251118_161100.jpg,bittermelon,fresh,13,fresh,0.8952,bittermelon,0.89519,0.09277,0.01204
+Fresh Bittermelon(1-3)/IMG_20251118_161103.jpg,bittermelon,fresh,13,fresh,0.839,bittermelon,0.83895,0.14315,0.0179
+Fresh Bittermelon(1-3)/IMG_20251118_161107.jpg,bittermelon,fresh,13,fresh,0.9013,bittermelon,0.90126,0.08674,0.012
+Fresh Bittermelon(1-3)/IMG_20251118_161114.jpg,bittermelon,fresh,13,fresh,0.7489,bittermelon,0.74891,0.22496,0.02614
+Fresh Bittermelon(1-3)/IMG_20251118_161117.jpg,bittermelon,fresh,13,fresh,0.8626,bittermelon,0.86256,0.1079,0.02953
+Fresh Bittermelon(1-3)/IMG_20251118_161123.jpg,bittermelon,fresh,13,fresh,0.887,bittermelon,0.88697,0.09983,0.0132
+Fresh Bittermelon(1-3)/IMG_20251118_161126.jpg,bittermelon,fresh,13,fresh,0.8829,bittermelon,0.88289,0.10262,0.01449
+Fresh Bittermelon(1-3)/IMG_20251118_161129.jpg,bittermelon,fresh,13,fresh,0.8851,bittermelon,0.88509,0.10539,0.00952
+Fresh Bittermelon(1-3)/IMG_20251118_161134.jpg,bittermelon,fresh,13,fresh,0.8873,bittermelon,0.88729,0.10483,0.00789
+Fresh Bittermelon(1-3)/IMG_20251118_161139.jpg,bittermelon,fresh,13,fresh,0.9198,bittermelon,0.91976,0.07636,0.00387
+Fresh Bittermelon(1-3)/IMG_20260120_004822.jpg,bittermelon,fresh,17,fresh,0.4476,bittermelon,0.44762,0.33896,0.21342
+Fresh Bittermelon(1-3)/IMG_20260120_004826.jpg,bittermelon,fresh,17,fresh,0.3981,bittermelon,0.3981,0.37077,0.23114
+Fresh Bittermelon(1-3)/IMG_20260120_004828.jpg,bittermelon,fresh,17,semi_fresh,0.4476,bittermelon,0.38802,0.44758,0.1644
+Fresh Bittermelon(1-3)/IMG_20260120_004831.jpg,bittermelon,fresh,17,fresh,0.3887,bittermelon,0.38872,0.37782,0.23347
+Fresh Bittermelon(1-3)/IMG_20260120_004833.jpg,bittermelon,fresh,17,fresh,0.7597,bittermelon,0.7597,0.1994,0.0409
+Fresh Bittermelon(1-3)/IMG_20260120_004835.jpg,bittermelon,fresh,17,fresh,0.774,bittermelon,0.77404,0.19364,0.03231
+Fresh Bittermelon(1-3)/IMG_20260120_004840.jpg,bittermelon,fresh,17,fresh,0.6168,bittermelon,0.61681,0.29316,0.09003
+Fresh Bittermelon(1-3)/IMG_20260120_004842.jpg,bittermelon,fresh,17,semi_fresh,0.4666,bittermelon,0.33796,0.46655,0.19549
+Fresh Bittermelon(1-3)/IMG_20260120_004844.jpg,bittermelon,fresh,17,semi_fresh,0.4164,bittermelon,0.26267,0.41644,0.3209
+Fresh Bittermelon(1-3)/IMG_20260120_004846.jpg,bittermelon,fresh,17,semi_fresh,0.4774,bittermelon,0.43644,0.47743,0.08614
+Fresh Bittermelon(1-3)/IMG_20260120_004853.jpg,bittermelon,fresh,17,semi_fresh,0.4953,bittermelon,0.39137,0.49525,0.11338
+Fresh Bittermelon(1-3)/IMG_20260120_004855.jpg,bittermelon,fresh,17,fresh,0.6789,bittermelon,0.67891,0.26799,0.0531
+Fresh Bittermelon(1-3)/IMG_20260120_004858.jpg,bittermelon,fresh,17,fresh,0.4471,bittermelon,0.4471,0.38706,0.16584
+Fresh Cucumber(1-6)/IMG_20260116_030039.jpg,cucumber,fresh,24,rotten,0.369,cucumber,0.33279,0.29818,0.36903
+Fresh Cucumber(1-6)/IMG_20260116_030041.jpg,cucumber,fresh,24,rotten,0.6198,cucumber,0.08244,0.29778,0.61978
+Fresh Cucumber(1-6)/IMG_20260116_030043.jpg,cucumber,fresh,24,semi_fresh,0.531,cucumber,0.1592,0.53096,0.30984
+Fresh Cucumber(1-6)/IMG_20260116_030044.jpg,cucumber,fresh,24,semi_fresh,0.3985,cucumber,0.30941,0.39849,0.2921
+Fresh Cucumber(1-6)/IMG_20260116_030047.jpg,cucumber,fresh,24,rotten,0.4679,cucumber,0.23952,0.29261,0.46787
+Fresh Cucumber(1-6)/IMG_20260116_030049.jpg,cucumber,fresh,24,rotten,0.427,cucumber,0.20628,0.36675,0.42697
+Fresh Cucumber(1-6)/IMG_20260116_030051.jpg,cucumber,fresh,24,rotten,0.4789,cucumber,0.14336,0.3777,0.47894
+Fresh Cucumber(1-6)/IMG_20260116_030053.jpg,cucumber,fresh,24,rotten,0.5884,cucumber,0.08598,0.32558,0.58844
+Fresh Cucumber(1-6)/IMG_20260116_030056.jpg,cucumber,fresh,24,rotten,0.5352,cucumber,0.21685,0.24798,0.53518
+Fresh Cucumber(1-6)/IMG_20260116_030058.jpg,cucumber,fresh,24,rotten,0.6042,cucumber,0.16226,0.23357,0.60417
+Fresh Cucumber(1-6)/IMG_20260116_030059.jpg,cucumber,fresh,24,semi_fresh,0.4868,cucumber,0.23102,0.48682,0.28215
+Fresh Cucumber(1-6)/IMG_20260116_030101.jpg,cucumber,fresh,24,rotten,0.4788,cucumber,0.28521,0.23602,0.47877
+Fresh Cucumber(1-6)/IMG_20260116_030104.jpg,cucumber,fresh,24,rotten,0.6274,cucumber,0.12086,0.25172,0.62742
+Fresh Cucumber(1-6)/IMG_20260116_030107.jpg,cucumber,fresh,24,rotten,0.4351,cucumber,0.13115,0.43374,0.43512
+Fresh Cucumber(1-6)/IMG_20260116_030113.jpg,cucumber,fresh,24,fresh,0.4336,cucumber,0.43359,0.38753,0.17888
+Fresh Cucumber(1-6)/IMG_20260116_030115.jpg,cucumber,fresh,24,semi_fresh,0.4325,cucumber,0.13806,0.43255,0.42939
+Fresh Cucumber(1-6)/IMG_20260116_030117.jpg,cucumber,fresh,24,semi_fresh,0.5777,cucumber,0.24642,0.57769,0.1759
+Fresh Cucumber(1-6)/IMG_20260116_030118.jpg,cucumber,fresh,24,semi_fresh,0.5146,cucumber,0.37385,0.51462,0.11154
+Fresh Cucumber(1-6)/IMG_20260116_030120.jpg,cucumber,fresh,24,fresh,0.5742,cucumber,0.5742,0.30668,0.11912
+Fresh Cucumber(1-6)/IMG_20260116_030124.jpg,cucumber,fresh,24,semi_fresh,0.4177,cucumber,0.36892,0.41771,0.21337
+Fresh Cucumber(1-6)/IMG_20260116_030125.jpg,cucumber,fresh,24,semi_fresh,0.4124,cucumber,0.24272,0.4124,0.34488
+Fresh Cucumber(1-6)/IMG_20260116_030127.jpg,cucumber,fresh,24,semi_fresh,0.4469,cucumber,0.28455,0.44686,0.26859
+Fresh Cucumber(1-6)/IMG_20260116_030128.jpg,cucumber,fresh,24,semi_fresh,0.467,cucumber,0.29681,0.467,0.23619
+Fresh Cucumber(1-6)/IMG_20260116_030131.jpg,cucumber,fresh,24,fresh,0.4652,cucumber,0.46519,0.33411,0.2007
+Fresh Cucumber(1-6)/IMG_20260116_030136.jpg,cucumber,fresh,24,semi_fresh,0.4802,cucumber,0.22317,0.48021,0.29663
+Fresh Cucumber(1-6)/IMG_20260116_030138.jpg,cucumber,fresh,24,semi_fresh,0.5925,cucumber,0.19626,0.59246,0.21127
+Fresh Cucumber(1-6)/IMG_20260116_030141.jpg,cucumber,fresh,24,semi_fresh,0.7542,cucumber,0.09621,0.75416,0.14963
+Fresh Cucumber(1-6)/IMG_20260116_030145.jpg,cucumber,fresh,24,semi_fresh,0.5553,cucumber,0.14469,0.55526,0.30005
+Fresh Cucumber(1-6)/IMG_20260116_030149.jpg,cucumber,fresh,24,semi_fresh,0.4719,cucumber,0.40828,0.47194,0.11978
+Fresh Cucumber(1-6)/IMG_20260116_030150.jpg,cucumber,fresh,24,semi_fresh,0.4355,cucumber,0.24108,0.43547,0.32346
+Fresh Cucumber(1-6)/IMG_20260116_030153.jpg,cucumber,fresh,24,semi_fresh,0.503,cucumber,0.36104,0.50302,0.13594
+Fresh Cucumber(1-6)/IMG_20260116_030154.jpg,cucumber,fresh,24,semi_fresh,0.5356,cucumber,0.25498,0.53561,0.20941
+Fresh Cucumber(1-6)/IMG_20260116_030156.jpg,cucumber,fresh,24,semi_fresh,0.4663,cucumber,0.39811,0.46634,0.13555
+Fresh Cucumber(1-6)/IMG_20260116_030202.jpg,cucumber,fresh,24,semi_fresh,0.6963,cucumber,0.08704,0.6963,0.21666
+Fresh Cucumber(1-6)/IMG_20260116_030204.jpg,cucumber,fresh,24,semi_fresh,0.5274,cucumber,0.32625,0.52745,0.1463
+Fresh Cucumber(1-6)/IMG_20260116_030205.jpg,cucumber,fresh,24,semi_fresh,0.4298,cucumber,0.2562,0.4298,0.31401
+Fresh Cucumber(1-6)/IMG_20260116_030208.jpg,cucumber,fresh,24,semi_fresh,0.616,cucumber,0.12103,0.61599,0.26298
+Fresh Orange(1-9)/IMG-20251121-WA0000.jpg,orange,fresh,32,fresh,0.836,orange,0.83597,0.12294,0.04109
+Fresh Orange(1-9)/IMG-20251121-WA0001.jpg,orange,fresh,32,fresh,0.8611,orange,0.86108,0.11585,0.02307
+Fresh Orange(1-9)/IMG-20251121-WA0002.jpg,orange,fresh,32,fresh,0.813,orange,0.81297,0.15061,0.03642
+Fresh Orange(1-9)/IMG-20251121-WA0003.jpg,orange,fresh,32,fresh,0.9271,orange,0.9271,0.06733,0.00557
+Fresh Orange(1-9)/IMG-20251121-WA0004.jpg,orange,fresh,32,fresh,0.9362,orange,0.93615,0.05524,0.00861
+Fresh Orange(1-9)/IMG-20251121-WA0005.jpg,orange,fresh,32,fresh,0.9649,orange,0.96487,0.03012,0.00501
+Fresh Orange(1-9)/IMG-20251121-WA0006.jpg,orange,fresh,32,fresh,0.8922,orange,0.89224,0.08605,0.02171
+Fresh Orange(1-9)/IMG-20251121-WA0007.jpg,orange,fresh,32,fresh,0.7628,orange,0.76284,0.20393,0.03323
+Fresh Orange(1-9)/IMG-20251121-WA0008.jpg,orange,fresh,32,fresh,0.7655,orange,0.76546,0.20558,0.02897
+Fresh Orange(1-9)/IMG-20251121-WA0009.jpg,orange,fresh,32,fresh,0.8923,orange,0.89226,0.09298,0.01475
+Fresh Orange(1-9)/IMG-20251121-WA0010.jpg,orange,fresh,32,fresh,0.8578,orange,0.8578,0.12188,0.02032
+Fresh Orange(1-9)/IMG-20251121-WA0011.jpg,orange,fresh,32,semi_fresh,0.5167,orange,0.43202,0.5167,0.05128
+Fresh Orange(1-9)/IMG-20251121-WA0012.jpg,orange,fresh,32,fresh,0.7718,orange,0.77185,0.20644,0.02171
+Fresh Orange(1-9)/IMG-20251121-WA0013.jpg,orange,fresh,32,fresh,0.7354,orange,0.73539,0.21317,0.05144
+Fresh Orange(1-9)/IMG-20251121-WA0014.jpg,orange,fresh,32,fresh,0.8778,orange,0.8778,0.0983,0.02391
+Fresh Orange(1-9)/IMG-20251121-WA0015.jpg,orange,fresh,32,fresh,0.7515,orange,0.75155,0.20005,0.0484
+Fresh Orange(1-9)/IMG-20251121-WA0017.jpg,orange,fresh,32,semi_fresh,0.5582,orange,0.37049,0.55817,0.07134
+Fresh Orange(1-9)/IMG-20251121-WA0018.jpg,orange,fresh,32,fresh,0.8271,orange,0.82713,0.14977,0.0231
+Fresh Orange(1-9)/IMG-20251121-WA0019.jpg,orange,fresh,32,fresh,0.8076,orange,0.80761,0.16872,0.02367
+Fresh Orange(1-9)/IMG-20251121-WA0020.jpg,orange,fresh,32,fresh,0.8711,orange,0.87114,0.10379,0.02507
+Fresh Orange(1-9)/IMG-20251121-WA0021.jpg,orange,fresh,32,fresh,0.78,orange,0.78002,0.17475,0.04523
+Fresh Orange(1-9)/IMG-20251121-WA0022.jpg,orange,fresh,32,fresh,0.5285,orange,0.52852,0.42564,0.04584
+Fresh Orange(1-9)/IMG-20251121-WA0023.jpg,orange,fresh,32,fresh,0.5467,orange,0.54667,0.38974,0.06358
+Fresh Orange(1-9)/IMG-20251121-WA0024.jpg,orange,fresh,32,fresh,0.5256,orange,0.52561,0.39972,0.07467
+Fresh Orange(1-9)/IMG-20251121-WA0025.jpg,orange,fresh,32,fresh,0.6944,orange,0.69442,0.24852,0.05707
+Fresh Orange(1-9)/IMG-20251121-WA0026.jpg,orange,fresh,32,fresh,0.6532,orange,0.65316,0.30878,0.03806
+Fresh Orange(1-9)/IMG-20251121-WA0027.jpg,orange,fresh,32,fresh,0.7703,orange,0.7703,0.20236,0.02734
+Fresh Orange(1-9)/IMG-20251121-WA0028.jpg,orange,fresh,32,fresh,0.9147,orange,0.9147,0.07859,0.00671
+Fresh Orange(1-9)/IMG-20251121-WA0029.jpg,orange,fresh,32,semi_fresh,0.5411,orange,0.42367,0.54108,0.03525
+Fresh Orange(1-9)/IMG-20251121-WA0030.jpg,orange,fresh,32,fresh,0.4764,orange,0.47644,0.44883,0.07473
+Fresh Orange(1-9)/IMG_20251105_102228871_HDR_AE.jpg,orange,fresh,35,fresh,0.8441,orange,0.8441,0.14044,0.01546
+Fresh Orange(1-9)/IMG_20251105_102238963_HDR_AE.jpg,orange,fresh,35,fresh,0.9218,orange,0.92177,0.06892,0.00932
+Fresh Orange(1-9)/IMG_20251105_102315907_HDR_AE.jpg,orange,fresh,35,fresh,0.8676,orange,0.8676,0.11344,0.01897
+Fresh Orange(1-9)/IMG_20251105_102323343_HDR_AE.jpg,orange,fresh,35,fresh,0.9148,orange,0.91483,0.07736,0.00781
+Fresh Orange(1-9)/IMG_20251105_102330290_HDR_AE.jpg,orange,fresh,35,fresh,0.8446,orange,0.8446,0.13916,0.01623
+Fresh Orange(1-9)/IMG_20251105_102342529_HDR_AE.jpg,orange,fresh,35,fresh,0.8751,orange,0.87511,0.11584,0.00906
+Fresh Orange(1-9)/IMG_20251105_102440349_HDR_AE.jpg,orange,fresh,35,fresh,0.9563,orange,0.95626,0.03634,0.0074
+Fresh Orange(1-9)/IMG_20251105_102454944_HDR_AE.jpg,orange,fresh,35,fresh,0.9627,orange,0.96273,0.03454,0.00272
+Fresh Orange(1-9)/IMG_20251105_102508846_HDR_AE.jpg,orange,fresh,35,fresh,0.9758,orange,0.97579,0.02128,0.00293
+Fresh Orange(1-9)/IMG_20251105_102517086_HDR_AE.jpg,orange,fresh,35,fresh,0.9675,orange,0.96746,0.02946,0.00308
+Fresh Orange(1-9)/IMG_20251105_102524879_HDR_AE.jpg,orange,fresh,35,fresh,0.8718,orange,0.87175,0.10846,0.01979
+Fresh Orange(1-9)/IMG_20251105_102536089_HDR_AE.jpg,orange,fresh,35,fresh,0.9459,orange,0.94588,0.04929,0.00483
+Fresh Papaya(1-4)/IMG_20260114_004337.jpg,papaya,fresh,47,fresh,0.9454,papaya,0.94542,0.03738,0.01719
+Fresh Papaya(1-4)/IMG_20260114_004356.jpg,papaya,fresh,47,fresh,0.7218,papaya,0.72178,0.14277,0.13545
+Fresh Papaya(1-4)/IMG_20260114_004402.jpg,papaya,fresh,47,fresh,0.9055,papaya,0.90546,0.06098,0.03356
+Fresh Papaya(1-4)/IMG_20260114_004409.jpg,papaya,fresh,47,fresh,0.7651,papaya,0.76513,0.16474,0.07012
+Fresh Papaya(1-4)/IMG_20260114_004412.jpg,papaya,fresh,47,fresh,0.885,papaya,0.88498,0.08217,0.03285
+Fresh Papaya(1-4)/IMG_20260114_004501.jpg,papaya,fresh,47,fresh,0.8315,papaya,0.83152,0.09236,0.07612
+Fresh Papaya(1-4)/IMG_20260114_004504.jpg,papaya,fresh,47,fresh,0.8625,papaya,0.86254,0.095,0.04246
+Fresh Papaya(1-4)/IMG_20260114_004508.jpg,papaya,fresh,47,fresh,0.7871,papaya,0.78712,0.12746,0.08542
+Fresh Papaya(1-4)/IMG_20260114_004531.jpg,papaya,fresh,47,fresh,0.8278,papaya,0.82776,0.10909,0.06314
+Fresh Papaya(1-4)/IMG_20260114_004533.jpg,papaya,fresh,47,fresh,0.7652,papaya,0.76516,0.14678,0.08806
+Fresh Papaya(1-4)/IMG_20260114_004547.jpg,papaya,fresh,47,fresh,0.7761,papaya,0.77612,0.13334,0.09053
+Fresh Papaya(1-4)/IMG_20260114_004551.jpg,papaya,fresh,47,fresh,0.7925,papaya,0.79251,0.12957,0.07793
+Fresh Papaya(1-4)/IMG_20260114_004647.jpg,papaya,fresh,47,fresh,0.6218,papaya,0.62175,0.13728,0.24097
+Fresh Papaya(1-4)/IMG_20260114_004650.jpg,papaya,fresh,47,fresh,0.6039,papaya,0.60393,0.07715,0.31892
+Fresh Papaya(1-4)/IMG_20260114_004653.jpg,papaya,fresh,47,fresh,0.4967,papaya,0.49666,0.11683,0.38651
+Fresh Papaya(1-4)/IMG_20260114_004658.jpg,papaya,fresh,47,fresh,0.4957,papaya,0.4957,0.10117,0.40314
+Fresh Papaya(1-4)/IMG_20260114_004717.jpg,papaya,fresh,47,fresh,0.4772,papaya,0.47717,0.22905,0.29379
+Fresh Papaya(1-4)/IMG_20260114_004723.jpg,papaya,fresh,47,fresh,0.5577,papaya,0.55766,0.18559,0.25675
+Fresh Papaya(1-4)/IMG_20260114_004727.jpg,papaya,fresh,47,fresh,0.5118,papaya,0.51183,0.25638,0.2318
+Fresh Papaya(1-4)/IMG_20260114_004738.jpg,papaya,fresh,47,fresh,0.8717,papaya,0.8717,0.05782,0.07048
+Fresh Papaya(1-4)/IMG_20260114_004739.jpg,papaya,fresh,47,fresh,0.8844,papaya,0.88437,0.0437,0.07193
+Fresh Papaya(1-4)/IMG_20260114_004742.jpg,papaya,fresh,47,fresh,0.7834,papaya,0.7834,0.08586,0.13073
+Fresh Papaya(1-4)/IMG_20260114_004743.jpg,papaya,fresh,47,fresh,0.6787,papaya,0.67866,0.09383,0.2275
+Fresh Papaya(1-4)/IMG_20260114_004748.jpg,papaya,fresh,47,fresh,0.7968,papaya,0.79683,0.07415,0.12902
+Fresh Papaya(1-4)/IMG_20260114_004829.jpg,papaya,fresh,47,fresh,0.6436,papaya,0.64363,0.16344,0.19294
+Fresh Papaya(1-4)/IMG_20260114_004832.jpg,papaya,fresh,47,fresh,0.5367,papaya,0.53669,0.18492,0.27839
+Fresh Papaya(1-4)/IMG_20260114_004841.jpg,papaya,fresh,47,fresh,0.6228,papaya,0.62281,0.11242,0.26477
+Fresh Papaya(1-4)/IMG_20260114_004846.jpg,papaya,fresh,47,fresh,0.4974,papaya,0.49735,0.20274,0.29991
+Fresh Papaya(1-4)/IMG_20260114_004852.jpg,papaya,fresh,47,fresh,0.4693,papaya,0.46929,0.22663,0.30409
+Fresh Papaya(1-4)/IMG_20260114_004902.jpg,papaya,fresh,47,fresh,0.704,papaya,0.70401,0.17756,0.11843
+Fresh Papaya(1-4)/IMG_20260114_004922.jpg,papaya,fresh,47,fresh,0.8316,papaya,0.83163,0.09053,0.07784
+Fresh Papaya(1-4)/IMG_20260114_004926.jpg,papaya,fresh,47,fresh,0.6744,papaya,0.67443,0.15551,0.17006
+Fresh Papaya(1-4)/IMG_20260114_004929.jpg,papaya,fresh,47,fresh,0.5308,papaya,0.53081,0.22871,0.24048
+Fresh Papaya(1-4)/IMG_20260114_004943.jpg,papaya,fresh,47,rotten,0.4652,papaya,0.30538,0.22942,0.4652
+Fresh Papaya(1-4)/IMG_20260114_004946.jpg,papaya,fresh,47,fresh,0.4123,papaya,0.41233,0.2309,0.35677
+Fresh Tomato(1-10)/IMG_20251119_201801756_HDR.jpg,tomato,fresh,58,fresh,0.6276,tomato,0.62764,0.19984,0.17252
+Fresh Tomato(1-10)/IMG_20251119_201816211_HDR.jpg,tomato,fresh,58,fresh,0.7898,tomato,0.78983,0.13905,0.07112
+Fresh Tomato(1-10)/IMG_20251119_201824869_HDR.jpg,tomato,fresh,58,fresh,0.7326,tomato,0.73256,0.17872,0.08872
+Fresh Tomato(1-10)/IMG_20251119_201831756_HDR.jpg,tomato,fresh,58,fresh,0.7582,tomato,0.75822,0.1451,0.09668
+Fresh Tomato(1-10)/IMG_20251119_201837488_HDR.jpg,tomato,fresh,58,fresh,0.5331,tomato,0.53305,0.30101,0.16593
+Fresh Tomato(1-10)/IMG_20251119_201851437_HDR.jpg,tomato,fresh,58,fresh,0.7902,tomato,0.79017,0.14014,0.06968
+Fresh Tomato(1-10)/IMG_20251119_201858395_HDR.jpg,tomato,fresh,58,fresh,0.7465,tomato,0.74648,0.1408,0.11272
+Fresh Tomato(1-10)/IMG_20251119_201927084_HDR.jpg,tomato,fresh,58,fresh,0.783,tomato,0.78295,0.15221,0.06484
+Fresh Tomato(1-10)/IMG_20251119_201936239_HDR.jpg,tomato,fresh,58,fresh,0.477,tomato,0.47698,0.24581,0.27721
+Fresh Tomato(1-10)/IMG_20251119_201943758_HDR.jpg,tomato,fresh,58,fresh,0.6829,tomato,0.68292,0.20316,0.11391
+Fresh Tomato(1-10)/IMG_20251119_201949741_HDR.jpg,tomato,fresh,58,fresh,0.6467,tomato,0.6467,0.22057,0.13274
+Fresh Tomato(1-10)/IMG_20251119_201957667_HDR.jpg,tomato,fresh,58,fresh,0.7905,tomato,0.7905,0.14921,0.06029
+Fresh Tomato(1-10)/IMG_20251119_202009807_HDR.jpg,tomato,fresh,58,fresh,0.6147,tomato,0.61468,0.2168,0.16852
+Fresh Tomato(1-10)/IMG_20251119_202019559_HDR.jpg,tomato,fresh,58,fresh,0.4276,tomato,0.42757,0.35792,0.21451
+Fresh Tomato(1-10)/IMG_20251119_202048640_HDR.jpg,tomato,fresh,58,fresh,0.8336,tomato,0.83356,0.09863,0.06782
+Fresh Tomato(1-10)/IMG_20251119_202054984_HDR.jpg,tomato,fresh,58,fresh,0.7091,tomato,0.70913,0.17706,0.11381
+Fresh Tomato(1-10)/IMG_20251119_202106293_HDR.jpg,tomato,fresh,58,fresh,0.8176,tomato,0.8176,0.11934,0.06306
+Fresh Tomato(1-10)/IMG_20251119_202123068_HDR.jpg,tomato,fresh,58,fresh,0.8116,tomato,0.81164,0.11949,0.06887
+Fresh Tomato(1-10)/IMG_20251119_202130840_HDR.jpg,tomato,fresh,58,fresh,0.767,tomato,0.76696,0.13763,0.09541
+Fresh Tomato(1-10)/IMG_20251119_202136770_HDR.jpg,tomato,fresh,58,fresh,0.7072,tomato,0.70718,0.16708,0.12574
+Fresh Tomato(1-10)/IMG_20251119_202142556_HDR.jpg,tomato,fresh,58,fresh,0.6805,tomato,0.68054,0.17478,0.14469
+Fresh Tomato(1-10)/IMG_20251119_202149190_HDR.jpg,tomato,fresh,58,fresh,0.8027,tomato,0.80267,0.11927,0.07805
+Fresh Tomato(1-10)/IMG_20251119_202156073_HDR.jpg,tomato,fresh,58,fresh,0.7291,tomato,0.72909,0.16255,0.10837
+Fresh Tomato(1-10)/IMG_20251119_202225422_HDR.jpg,tomato,fresh,58,fresh,0.7786,tomato,0.77858,0.12517,0.09624
+Fresh Tomato(1-10)/IMG_20251119_202233028_HDR.jpg,tomato,fresh,58,fresh,0.6607,tomato,0.66074,0.182,0.15726
+Fresh Tomato(1-10)/IMG_20251119_202243093_HDR.jpg,tomato,fresh,58,fresh,0.7532,tomato,0.75316,0.15366,0.09318
+Fresh Tomato(1-10)/IMG_20251119_202251970_HDR.jpg,tomato,fresh,58,fresh,0.5967,tomato,0.59668,0.24616,0.15715
+Fresh Tomato(1-10)/IMG_20251119_202310167_HDR.jpg,tomato,fresh,58,fresh,0.6855,tomato,0.68551,0.21554,0.09894
+Fresh Tomato(1-10)/IMG_20251119_202316607_HDR.jpg,tomato,fresh,58,fresh,0.6942,tomato,0.69418,0.19173,0.11409
+Fresh Tomato(1-10)/IMG_20251119_202328971_HDR.jpg,tomato,fresh,58,fresh,0.8605,tomato,0.86054,0.08315,0.0563
+Fresh Tomato(1-10)/IMG_20251119_202334796_HDR.jpg,tomato,fresh,58,fresh,0.6946,tomato,0.69458,0.15376,0.15166
+Fresh Tomato(1-10)/IMG_20251201_184311074_HDR.jpg,tomato,fresh,58,fresh,0.8211,tomato,0.82107,0.10621,0.07273
+Fresh Tomato(1-10)/IMG_20251201_184318020_HDR.jpg,tomato,fresh,58,fresh,0.4925,tomato,0.49247,0.26628,0.24125
+Fresh Tomato(1-10)/IMG_20251201_184323919_HDR.jpg,tomato,fresh,58,fresh,0.8154,tomato,0.81539,0.12117,0.06343
+Fresh Tomato(1-10)/IMG_20251201_184334180_HDR.jpg,tomato,fresh,58,fresh,0.5417,tomato,0.54172,0.32754,0.13074
+Fresh Tomato(1-10)/IMG_20251201_184339814_HDR.jpg,tomato,fresh,58,fresh,0.7949,tomato,0.79493,0.13371,0.07137
+Fresh Tomato(1-10)/IMG_20251201_184345612_HDR.jpg,tomato,fresh,58,fresh,0.6797,tomato,0.67966,0.18925,0.13109
+Fresh Tomato(1-10)/IMG_20251201_184351526_HDR.jpg,tomato,fresh,58,fresh,0.6923,tomato,0.6923,0.19985,0.10785
+Fresh Tomato(1-10)/IMG_20251201_184358910_HDR.jpg,tomato,fresh,58,fresh,0.6523,tomato,0.65228,0.24772,0.1
+Fresh Tomato(1-10)/IMG_20251201_184410523_HDR.jpg,tomato,fresh,58,fresh,0.8132,tomato,0.8132,0.12523,0.06157
+Fresh Tomato(1-10)/IMG_20251201_184510266_HDR.jpg,tomato,fresh,58,fresh,0.6403,tomato,0.64035,0.20958,0.15007
+Fresh Tomato(1-10)/IMG_20251201_184515976_HDR.jpg,tomato,fresh,58,fresh,0.7776,tomato,0.77758,0.13378,0.08864
+Fresh Tomato(1-10)/IMG_20251201_184521873_HDR.jpg,tomato,fresh,58,fresh,0.5852,tomato,0.58518,0.25572,0.1591
+Fresh Tomato(1-10)/IMG_20251201_184527740_HDR.jpg,tomato,fresh,58,fresh,0.839,tomato,0.83902,0.1149,0.04608
+Fresh Tomato(1-10)/IMG_20251201_184534148_HDR.jpg,tomato,fresh,58,fresh,0.7828,tomato,0.78278,0.14468,0.07255
+Fresh Tomato(1-10)/IMG_20251201_184539706_HDR.jpg,tomato,fresh,58,fresh,0.7654,tomato,0.7654,0.15825,0.07635
+Fresh Tomato(1-10)/IMG_20251201_184545684_HDR.jpg,tomato,fresh,58,fresh,0.6933,tomato,0.69332,0.17797,0.12871
+Fresh Tomato(1-10)/IMG_20251201_184551376_HDR.jpg,tomato,fresh,58,fresh,0.5919,tomato,0.59188,0.20089,0.20723
+Fresh Tomato(1-10)/IMG_20251201_184619215_HDR.jpg,tomato,fresh,58,fresh,0.7837,tomato,0.78366,0.14375,0.07259
+Fresh Tomato(1-10)/IMG_20251201_184635246_HDR.jpg,tomato,fresh,58,fresh,0.5837,tomato,0.58371,0.21203,0.20426
+Fresh Tomato(1-10)/IMG_20251201_184641283_HDR.jpg,tomato,fresh,58,fresh,0.5028,tomato,0.50279,0.31559,0.18162
+Fresh Tomato(1-10)/IMG_20251201_184647542_HDR.jpg,tomato,fresh,58,fresh,0.572,tomato,0.57201,0.2662,0.16179
+Fresh Tomato(1-10)/IMG_20251201_184654467_HDR.jpg,tomato,fresh,58,fresh,0.6067,tomato,0.60671,0.26788,0.12541
+Fresh Tomato(1-10)/IMG_20251201_184700103_HDR.jpg,tomato,fresh,58,semi_fresh,0.3622,tomato,0.33103,0.36218,0.30679
+Fresh Tomato(1-10)/IMG_20251201_184705732_HDR.jpg,tomato,fresh,58,semi_fresh,0.4283,tomato,0.37343,0.42827,0.1983
+Fresh Tomato(1-10)/IMG_20251201_184714664_HDR.jpg,tomato,fresh,58,fresh,0.5786,tomato,0.57855,0.26678,0.15467
+Fresh Tomato(1-10)/IMG_20251201_184720354_HDR.jpg,tomato,fresh,58,fresh,0.406,tomato,0.40598,0.36219,0.23183
+Fresh Tomato(1-10)/IMG_20251201_184726275_HDR.jpg,tomato,fresh,58,fresh,0.4619,tomato,0.46195,0.29826,0.23979
+Fresh Tomato(1-10)/IMG_20251201_184732677_HDR.jpg,tomato,fresh,58,fresh,0.5512,tomato,0.55124,0.29451,0.15426
+Fresh Tomato(1-10)/IMG_20260120_095611645_HDR_AE.jpg,tomato,fresh,67,fresh,0.3842,tomato,0.38419,0.37146,0.24435
+Fresh Tomato(1-10)/IMG_20260120_095619506_HDR_AE.jpg,tomato,fresh,67,semi_fresh,0.3888,tomato,0.29833,0.3888,0.31287
+Fresh Tomato(1-10)/IMG_20260120_095630402_HDR_AE.jpg,tomato,fresh,67,semi_fresh,0.3878,tomato,0.26218,0.38779,0.35004
+Fresh Tomato(1-10)/IMG_20260120_095645258_HDR_AE.jpg,tomato,fresh,67,semi_fresh,0.379,tomato,0.30091,0.37903,0.32006
+Fresh Tomato(1-10)/IMG_20260120_095652412_HDR_AE.jpg,tomato,fresh,67,fresh,0.586,tomato,0.58602,0.21161,0.20236
+Fresh Tomato(1-10)/IMG_20260120_095657623_HDR_AE.jpg,tomato,fresh,67,rotten,0.3442,tomato,0.31402,0.3418,0.34419
+Fresh Tomato(1-10)/IMG_20260120_095724217_HDR_AE.jpg,tomato,fresh,67,fresh,0.8274,tomato,0.82742,0.115,0.05758
+Fresh Tomato(1-10)/IMG_20260120_095738437_HDR_AE.jpg,tomato,fresh,67,fresh,0.7558,tomato,0.75578,0.15085,0.09336
+Fresh Tomato(1-10)/IMG_20260120_095743787_HDR_AE.jpg,tomato,fresh,67,fresh,0.8287,tomato,0.82871,0.10643,0.06486
+Fresh Tomato(1-10)/IMG_20260120_095749466_HDR_AE.jpg,tomato,fresh,67,fresh,0.8537,tomato,0.85371,0.09723,0.04905
+Fresh Tomato(1-10)/IMG_20260120_095801010_HDR_AE.jpg,tomato,fresh,67,fresh,0.5136,tomato,0.51357,0.27436,0.21207
+Fresh Tomato(1-10)/IMG_20260120_095808483_HDR_AE.jpg,tomato,fresh,67,fresh,0.833,tomato,0.83301,0.10943,0.05756
+Fresh Tomato(1-10)/IMG_20260120_095816793_HDR_AE.jpg,tomato,fresh,67,fresh,0.8404,tomato,0.84038,0.10334,0.05628
+Fresh Tomato(1-10)/IMG_20260120_095846494_HDR_AE.jpg,tomato,fresh,67,fresh,0.7956,tomato,0.7956,0.10362,0.10078
+Fresh Tomato(1-10)/IMG_20260120_095851983_HDR_AE.jpg,tomato,fresh,67,fresh,0.7977,tomato,0.79765,0.11312,0.08923
+Fresh Tomato(1-10)/IMG_20260120_095908811_HDR_AE.jpg,tomato,fresh,67,fresh,0.7667,tomato,0.76674,0.12322,0.11004
+Fresh Tomato(1-10)/IMG_20260120_095915101_HDR_AE.jpg,tomato,fresh,67,fresh,0.7547,tomato,0.75468,0.12602,0.11929
+Fresh Tomato(1-10)/IMG_20260120_095922153_HDR_AE.jpg,tomato,fresh,67,fresh,0.8547,tomato,0.85471,0.07052,0.07477
+Fresh Tomato(1-10)/IMG_20260120_095937291_HDR_AE.jpg,tomato,fresh,67,fresh,0.8585,tomato,0.85852,0.06859,0.07289
+Fresh Tomato(1-10)/IMG_20260120_095947755_HDR_AE.jpg,tomato,fresh,67,fresh,0.8074,tomato,0.80745,0.11205,0.08051
+Fresh Tomato(1-10)/IMG_20260120_095953165_HDR_AE.jpg,tomato,fresh,67,fresh,0.8347,tomato,0.8347,0.09894,0.06637
+Fresh Tomato(1-10)/Tomato (1).jpeg,tomato,fresh,68,fresh,0.6288,tomato,0.62876,0.29025,0.08099
+Fresh Tomato(1-10)/Tomato (10).jpeg,tomato,fresh,68,fresh,0.8987,tomato,0.89865,0.09017,0.01117
+Fresh Tomato(1-10)/Tomato (11).jpeg,tomato,fresh,68,fresh,0.8633,tomato,0.86334,0.10557,0.03109
+Fresh Tomato(1-10)/Tomato (12).jpeg,tomato,fresh,68,fresh,0.9245,tomato,0.92452,0.0553,0.02018
+Fresh Tomato(1-10)/Tomato (13).jpeg,tomato,fresh,68,fresh,0.932,tomato,0.93196,0.05468,0.01336
+Fresh Tomato(1-10)/Tomato (14).jpeg,tomato,fresh,68,fresh,0.8782,tomato,0.87823,0.09628,0.0255
+Fresh Tomato(1-10)/Tomato (2).jpeg,tomato,fresh,68,fresh,0.6726,tomato,0.67262,0.22053,0.10685
+Fresh Tomato(1-10)/Tomato (3).jpeg,tomato,fresh,68,fresh,0.7621,tomato,0.7621,0.18823,0.04966
+Fresh Tomato(1-10)/Tomato (4).jpeg,tomato,fresh,68,fresh,0.7101,tomato,0.71007,0.22106,0.06887
+Fresh Tomato(1-10)/Tomato (5).jpeg,tomato,fresh,68,fresh,0.7673,tomato,0.76725,0.1959,0.03685
+Fresh Tomato(1-10)/Tomato (6).jpeg,tomato,fresh,68,fresh,0.6446,tomato,0.64465,0.28409,0.07126
+Fresh Tomato(1-10)/Tomato (7).jpeg,tomato,fresh,68,fresh,0.8398,tomato,0.83983,0.131,0.02916
+Fresh Tomato(1-10)/Tomato (8).jpeg,tomato,fresh,68,fresh,0.8798,tomato,0.87985,0.09023,0.02992
+Fresh Tomato(1-10)/Tomato (9).jpeg,tomato,fresh,68,fresh,0.7988,tomato,0.79876,0.17118,0.03006
+Fresh eggplant(1-4)/IMG_20251121_143416311_HDR_AE.jpg,eggplant,fresh,75,fresh,0.7665,eggplant,0.76645,0.19314,0.0404
+Fresh eggplant(1-4)/IMG_20251121_143428391_HDR_AE.jpg,eggplant,fresh,75,fresh,0.868,eggplant,0.86799,0.11129,0.02071
+Fresh eggplant(1-4)/IMG_20251121_143434314_HDR_AE.jpg,eggplant,fresh,75,fresh,0.8453,eggplant,0.84528,0.1304,0.02432
+Fresh eggplant(1-4)/IMG_20251121_143439942_HDR_AE.jpg,eggplant,fresh,75,fresh,0.8508,eggplant,0.85076,0.12874,0.0205
+Fresh eggplant(1-4)/IMG_20251121_143448423_HDR_AE.jpg,eggplant,fresh,75,fresh,0.9219,eggplant,0.92193,0.0682,0.00987
+Fresh eggplant(1-4)/IMG_20251121_143454247_HDR_AE.jpg,eggplant,fresh,75,fresh,0.8409,eggplant,0.8409,0.1306,0.0285
+Fresh eggplant(1-4)/IMG_20251121_143504305_HDR_AE.jpg,eggplant,fresh,75,fresh,0.6359,eggplant,0.63594,0.29482,0.06925
+Fresh eggplant(1-4)/IMG_20251121_143511295_HDR_AE.jpg,eggplant,fresh,75,fresh,0.4849,eggplant,0.48495,0.38958,0.12547
+Fresh eggplant(1-4)/IMG_20251121_143524781_HDR_AE.jpg,eggplant,fresh,75,fresh,0.864,eggplant,0.86398,0.1143,0.02171
+Fresh eggplant(1-4)/IMG_20251121_143533742_HDR_AE.jpg,eggplant,fresh,75,fresh,0.904,eggplant,0.90398,0.08377,0.01225
+Fresh eggplant(1-4)/IMG_20251121_143540101_HDR_AE.jpg,eggplant,fresh,75,fresh,0.8428,eggplant,0.84281,0.13301,0.02418
+Fresh eggplant(1-4)/IMG_20251121_143547469_HDR_AE.jpg,eggplant,fresh,75,fresh,0.8315,eggplant,0.83155,0.14826,0.02019
+Fresh eggplant(1-4)/IMG_20251121_143557066_HDR_AE.jpg,eggplant,fresh,75,fresh,0.8389,eggplant,0.83887,0.13721,0.02392
+Fresh eggplant(1-4)/IMG_20251121_143623323_HDR_AE.jpg,eggplant,fresh,75,fresh,0.589,eggplant,0.58896,0.31261,0.09843
+Fresh eggplant(1-4)/IMG_20251121_143629418_HDR_AE.jpg,eggplant,fresh,75,fresh,0.6487,eggplant,0.64874,0.27197,0.07929
+Fresh eggplant(1-4)/IMG_20251121_143635843_HDR_AE.jpg,eggplant,fresh,75,fresh,0.5821,eggplant,0.58212,0.35531,0.06257
+Fresh eggplant(1-4)/IMG_20251121_143647985_HDR_AE.jpg,eggplant,fresh,75,semi_fresh,0.4718,eggplant,0.33672,0.4718,0.19148
+Fresh eggplant(1-4)/IMG_20251121_143704801_HDR_AE.jpg,eggplant,fresh,75,fresh,0.6935,eggplant,0.69346,0.25081,0.05573
+Fresh eggplant(1-4)/IMG_20251121_143712690_HDR_AE.jpg,eggplant,fresh,75,fresh,0.7945,eggplant,0.7945,0.17329,0.03221
+Fresh eggplant(1-4)/IMG_20251121_143719282_HDR_AE.jpg,eggplant,fresh,75,fresh,0.68,eggplant,0.68003,0.26896,0.05101
+Fresh eggplant(1-4)/IMG_20251121_143725124_HDR_AE.jpg,eggplant,fresh,75,fresh,0.8088,eggplant,0.80883,0.16323,0.02794
+Fresh eggplant(1-4)/IMG_20251121_143731710_HDR_AE.jpg,eggplant,fresh,75,fresh,0.7984,eggplant,0.79842,0.1619,0.03967
+Fresh eggplant(1-4)/IMG_20251121_143739571_HDR_AE.jpg,eggplant,fresh,75,fresh,0.6461,eggplant,0.64611,0.29465,0.05924
+Fresh eggplant(1-4)/IMG_20251121_143753748_HDR_AE.jpg,eggplant,fresh,75,fresh,0.5982,eggplant,0.59822,0.33935,0.06243
+Fresh eggplant(1-4)/IMG_20251121_143815869_HDR_AE.jpg,eggplant,fresh,75,fresh,0.5613,eggplant,0.56132,0.31509,0.12359
+Fresh eggplant(1-4)/eggplant(1).jpeg,eggplant,fresh,81,semi_fresh,0.4767,eggplant,0.281,0.47674,0.24226
+Fresh eggplant(1-4)/eggplant(10).jpeg,eggplant,fresh,81,semi_fresh,0.4329,eggplant,0.4069,0.43293,0.16017
+Fresh eggplant(1-4)/eggplant(11).jpeg,eggplant,fresh,81,fresh,0.3739,eggplant,0.37393,0.35913,0.26693
+Fresh eggplant(1-4)/eggplant(2).jpeg,eggplant,fresh,81,semi_fresh,0.4645,eggplant,0.27453,0.46454,0.26093
+Fresh eggplant(1-4)/eggplant(3).jpeg,eggplant,fresh,81,semi_fresh,0.4496,eggplant,0.28611,0.44959,0.2643
+Fresh eggplant(1-4)/eggplant(4).jpeg,eggplant,fresh,81,semi_fresh,0.402,eggplant,0.3045,0.40203,0.29347
+Fresh eggplant(1-4)/eggplant(5).jpeg,eggplant,fresh,81,semi_fresh,0.516,eggplant,0.26187,0.51602,0.22211
+Fresh eggplant(1-4)/eggplant(6).jpeg,eggplant,fresh,81,fresh,0.4076,eggplant,0.40755,0.3987,0.19375
+Fresh eggplant(1-4)/eggplant(7).jpeg,eggplant,fresh,81,semi_fresh,0.42,eggplant,0.40813,0.41997,0.17189
+Fresh eggplant(1-4)/eggplant(8).jpeg,eggplant,fresh,81,semi_fresh,0.4447,eggplant,0.30926,0.44467,0.24606
+Fresh eggplant(1-4)/eggplant(9).jpeg,eggplant,fresh,81,semi_fresh,0.4145,eggplant,0.26002,0.41446,0.32553
+Fresh eggplant(1-4)/eggplant.jpeg,eggplant,fresh,81,semi_fresh,0.5485,eggplant,0.24967,0.54853,0.20181
+Fresh pineapple(1-15)/IMG-20251127-WA0000.jpg,pineapple,fresh,83,fresh,0.5869,pineapple,0.58688,0.18819,0.22493
+Fresh pineapple(1-15)/IMG-20251127-WA0001.jpg,pineapple,fresh,83,fresh,0.4531,pineapple,0.45314,0.26007,0.28679
+Fresh pineapple(1-15)/IMG-20251127-WA0002.jpg,pineapple,fresh,83,fresh,0.6985,pineapple,0.69852,0.17965,0.12184
+Fresh pineapple(1-15)/IMG-20251127-WA0003.jpg,pineapple,fresh,83,fresh,0.6758,pineapple,0.67583,0.16496,0.15921
+Fresh pineapple(1-15)/IMG-20251127-WA0004.jpg,pineapple,fresh,83,fresh,0.3965,pineapple,0.39651,0.24361,0.35988
+Fresh pineapple(1-15)/IMG-20251127-WA0005.jpg,pineapple,fresh,83,fresh,0.4905,pineapple,0.49053,0.19486,0.3146
+Fresh pineapple(1-15)/IMG-20251127-WA0006.jpg,pineapple,fresh,83,fresh,0.612,pineapple,0.61196,0.23782,0.15022
+Fresh pineapple(1-15)/IMG-20251127-WA0007.jpg,pineapple,fresh,83,fresh,0.4786,pineapple,0.47862,0.21223,0.30916
+Fresh pineapple(1-15)/IMG-20251127-WA0008.jpg,pineapple,fresh,83,rotten,0.4296,pineapple,0.36432,0.20609,0.42959
+Fresh pineapple(1-15)/IMG-20251127-WA0009.jpg,pineapple,fresh,83,fresh,0.5242,pineapple,0.52425,0.19414,0.28161
+Fresh pineapple(1-15)/IMG-20251127-WA0010.jpg,pineapple,fresh,83,rotten,0.3805,pineapple,0.36979,0.24974,0.38047
+Fresh pineapple(1-15)/IMG-20251127-WA0011.jpg,pineapple,fresh,83,fresh,0.7181,pineapple,0.71805,0.14393,0.13802
+Fresh pineapple(1-15)/IMG-20251127-WA0012.jpg,pineapple,fresh,83,fresh,0.7011,pineapple,0.70114,0.19136,0.1075
+Fresh pineapple(1-15)/IMG-20251127-WA0013.jpg,pineapple,fresh,83,rotten,0.3965,pineapple,0.32207,0.28146,0.39647
+Fresh pineapple(1-15)/IMG-20251127-WA0014.jpg,pineapple,fresh,83,fresh,0.6952,pineapple,0.69521,0.20099,0.1038
+Fresh pineapple(1-15)/IMG-20251127-WA0015.jpg,pineapple,fresh,83,fresh,0.5983,pineapple,0.59831,0.27577,0.12592
+Fresh pineapple(1-15)/IMG-20251127-WA0016.jpg,pineapple,fresh,83,fresh,0.4863,pineapple,0.48627,0.3539,0.15983
+Fresh pineapple(1-15)/IMG-20251127-WA0017.jpg,pineapple,fresh,83,fresh,0.5037,pineapple,0.50367,0.32404,0.17228
+Fresh pineapple(1-15)/IMG-20251127-WA0018.jpg,pineapple,fresh,83,fresh,0.6869,pineapple,0.68692,0.17299,0.1401
+Fresh pineapple(1-15)/IMG-20251127-WA0019.jpg,pineapple,fresh,83,fresh,0.5129,pineapple,0.5129,0.27079,0.21631
+Fresh pineapple(1-15)/IMG-20251127-WA0020.jpg,pineapple,fresh,83,fresh,0.4497,pineapple,0.4497,0.26169,0.28861
+Fresh pineapple(1-15)/IMG-20251127-WA0021.jpg,pineapple,fresh,83,fresh,0.7506,pineapple,0.75057,0.16017,0.08926
+Fresh pineapple(1-15)/IMG-20251127-WA0022.jpg,pineapple,fresh,83,fresh,0.4119,pineapple,0.41189,0.19562,0.39249
+Fresh pineapple(1-15)/IMG-20251127-WA0023.jpg,pineapple,fresh,83,rotten,0.4574,pineapple,0.3637,0.17891,0.45739
+Fresh pineapple(1-15)/IMG-20251127-WA0024.jpg,pineapple,fresh,83,fresh,0.558,pineapple,0.55797,0.24813,0.1939
+Fresh pineapple(1-15)/IMG-20251127-WA0025.jpg,pineapple,fresh,83,fresh,0.5988,pineapple,0.59884,0.1959,0.20526
+Fresh pineapple(1-15)/IMG-20251127-WA0026.jpg,pineapple,fresh,83,fresh,0.533,pineapple,0.53304,0.24052,0.22643
+Fresh pineapple(1-15)/IMG-20251127-WA0027.jpg,pineapple,fresh,83,fresh,0.4458,pineapple,0.44579,0.20971,0.3445
+Fresh pineapple(1-15)/IMG-20251127-WA0028.jpg,pineapple,fresh,83,fresh,0.5289,pineapple,0.52893,0.27961,0.19146
+Fresh pineapple(1-15)/IMG-20251127-WA0029.jpg,pineapple,fresh,83,fresh,0.4691,pineapple,0.46908,0.25996,0.27096
+Fresh pineapple(1-15)/IMG-20251127-WA0030.jpg,pineapple,fresh,83,fresh,0.6862,pineapple,0.68621,0.19722,0.11656
+Fresh pineapple(1-15)/IMG-20251127-WA0031.jpg,pineapple,fresh,83,fresh,0.6836,pineapple,0.68362,0.16838,0.148
+Fresh pineapple(1-15)/IMG-20251127-WA0032.jpg,pineapple,fresh,83,rotten,0.5861,pineapple,0.26719,0.14674,0.58607
+Fresh pineapple(1-15)/IMG-20251127-WA0033.jpg,pineapple,fresh,83,fresh,0.6866,pineapple,0.68655,0.21595,0.09749
+Fresh pineapple(1-15)/IMG-20251127-WA0034.jpg,pineapple,fresh,83,rotten,0.405,pineapple,0.37358,0.22144,0.40499
+Fresh pineapple(1-15)/IMG-20251127-WA0035.jpg,pineapple,fresh,83,rotten,0.5928,pineapple,0.2121,0.19515,0.59275
+Fresh pineapple(1-15)/IMG-20251127-WA0036.jpg,pineapple,fresh,83,fresh,0.6489,pineapple,0.6489,0.23954,0.11156
+Rotten Bittermelon(5-8)/IMG_20260120_004903.jpg,bittermelon,rotten,17,rotten,0.8189,bittermelon,0.0369,0.14416,0.81895
+Rotten Bittermelon(5-8)/IMG_20260120_004905.jpg,bittermelon,rotten,17,rotten,0.777,bittermelon,0.047,0.176,0.77701
+Rotten Bittermelon(5-8)/IMG_20260120_004907.jpg,bittermelon,rotten,17,rotten,0.7578,bittermelon,0.04078,0.20142,0.7578
+Rotten Bittermelon(5-8)/IMG_20260120_004909.jpg,bittermelon,rotten,17,rotten,0.8972,bittermelon,0.01861,0.08422,0.89717
+Rotten Bittermelon(5-8)/IMG_20260120_004913.jpg,bittermelon,rotten,17,rotten,0.9199,bittermelon,0.01148,0.06862,0.9199
+Rotten Bittermelon(5-8)/IMG_20260120_004915.jpg,bittermelon,rotten,17,rotten,0.835,bittermelon,0.01999,0.14502,0.83499
+Rotten Bittermelon(5-8)/IMG_20260120_004917.jpg,bittermelon,rotten,17,rotten,0.771,bittermelon,0.036,0.19297,0.77103
+Rotten Bittermelon(5-8)/IMG_20260120_004919.jpg,bittermelon,rotten,17,rotten,0.8064,bittermelon,0.01992,0.17367,0.80641
+Rotten Bittermelon(5-8)/IMG_20260120_004921.jpg,bittermelon,rotten,17,rotten,0.7455,bittermelon,0.02944,0.22503,0.74553
+Rotten Bittermelon(5-8)/IMG_20260120_004925.jpg,bittermelon,rotten,17,rotten,0.8337,bittermelon,0.02726,0.13904,0.83371
+Rotten Bittermelon(5-8)/IMG_20260120_004927.jpg,bittermelon,rotten,17,rotten,0.9062,bittermelon,0.0153,0.07849,0.90621
+Rotten Bittermelon(5-8)/IMG_20260120_004929.jpg,bittermelon,rotten,17,rotten,0.7994,bittermelon,0.03514,0.16547,0.79939
+Rotten Bittermelon(5-8)/IMG_20260120_004932.jpg,bittermelon,rotten,17,rotten,0.9118,bittermelon,0.01111,0.07708,0.91181
+Rotten Bittermelon(5-8)/IMG_20260120_004936.jpg,bittermelon,rotten,17,rotten,0.8481,bittermelon,0.02408,0.12785,0.84807
+Rotten Bittermelon(5-8)/IMG_20260120_004939.jpg,bittermelon,rotten,17,rotten,0.9252,bittermelon,0.0103,0.06446,0.92523
+Rotten Bittermelon(5-8)/IMG_20260120_004941.jpg,bittermelon,rotten,17,rotten,0.7741,bittermelon,0.0287,0.19716,0.77415
+Rotten Bittermelon(5-8)/IMG_20260120_004943.jpg,bittermelon,rotten,17,rotten,0.8219,bittermelon,0.02164,0.1565,0.82186
+Rotten Bittermelon(5-8)/IMG_20260120_004947.jpg,bittermelon,rotten,17,rotten,0.8917,bittermelon,0.01627,0.09203,0.8917
+Rotten Bittermelon(5-8)/IMG_20260120_004949.jpg,bittermelon,rotten,17,rotten,0.6775,bittermelon,0.04658,0.27589,0.67754
+Rotten Bittermelon(5-8)/IMG_20260120_004951.jpg,bittermelon,rotten,17,rotten,0.9419,bittermelon,0.00579,0.05235,0.94186
+Rotten Bittermelon(5-8)/IMG_20260120_004955.jpg,bittermelon,rotten,17,rotten,0.955,bittermelon,0.00727,0.03769,0.95504
+Rotten Bittermelon(5-8)/IMG_20260120_005001.jpg,bittermelon,rotten,17,rotten,0.9492,bittermelon,0.00716,0.04367,0.94917
+Rotten Bittermelon(5-8)/IMG_20260120_005004.jpg,bittermelon,rotten,17,rotten,0.9257,bittermelon,0.01431,0.06003,0.92566
+Rotten Bittermelon(5-8)/IMG_20260120_005012.jpg,bittermelon,rotten,17,rotten,0.9331,bittermelon,0.01059,0.0563,0.9331
+Rotten Bittermelon(5-8)/IMG_20260120_005014.jpg,bittermelon,rotten,17,rotten,0.9386,bittermelon,0.00994,0.05151,0.93855
+Rotten Bittermelon(5-8)/IMG_20260120_005020.jpg,bittermelon,rotten,17,rotten,0.9356,bittermelon,0.01025,0.05419,0.93556
+Rotten Bittermelon(5-8)/IMG_20260120_005024.jpg,bittermelon,rotten,17,rotten,0.9248,bittermelon,0.01072,0.06451,0.92477
+Rotten Bittermelon(5-8)/IMG_20260120_005028.jpg,bittermelon,rotten,17,rotten,0.9292,bittermelon,0.01167,0.05917,0.92916
+Rotten Cucumber(12-20)/IMG_20251202_015425.jpg,cucumber,rotten,110,rotten,0.6327,cucumber,0.16194,0.20535,0.63271
+Rotten Cucumber(12-20)/IMG_20251202_015434.jpg,cucumber,rotten,110,rotten,0.6039,cucumber,0.17282,0.22324,0.60393
+Rotten Cucumber(12-20)/IMG_20251202_015439.jpg,cucumber,rotten,110,rotten,0.6325,cucumber,0.15174,0.21572,0.63254
+Rotten Cucumber(12-20)/IMG_20251202_015448.jpg,cucumber,rotten,110,rotten,0.6192,cucumber,0.12378,0.25707,0.61915
+Rotten Cucumber(12-20)/IMG_20251202_015503.jpg,cucumber,rotten,110,rotten,0.6466,cucumber,0.12459,0.22882,0.64659
+Rotten Cucumber(12-20)/IMG_20251202_015507.jpg,cucumber,rotten,110,rotten,0.6322,cucumber,0.14088,0.22687,0.63225
+Rotten Cucumber(12-20)/IMG_20251202_015510.jpg,cucumber,rotten,110,rotten,0.7213,cucumber,0.13147,0.14727,0.72126
+Rotten Cucumber(12-20)/IMG_20251202_015514.jpg,cucumber,rotten,110,rotten,0.66,cucumber,0.13848,0.2015,0.66002
+Rotten Cucumber(12-20)/IMG_20251202_015522.jpg,cucumber,rotten,110,rotten,0.6902,cucumber,0.10118,0.20862,0.69019
+Rotten Cucumber(12-20)/IMG_20251202_015533.jpg,cucumber,rotten,110,rotten,0.7013,cucumber,0.09874,0.19994,0.70131
+Rotten Orange(20-35)/IMG-20251114-WA0000.jpg,orange,rotten,116,rotten,0.54,orange,0.20654,0.25347,0.53999
+Rotten Orange(20-35)/IMG-20251114-WA0001.jpg,orange,rotten,116,rotten,0.6841,orange,0.13381,0.18206,0.68413
+Rotten Orange(20-35)/IMG-20251114-WA0002.jpg,orange,rotten,116,rotten,0.6825,orange,0.1627,0.15485,0.68245
+Rotten Orange(20-35)/IMG-20251114-WA0003.jpg,orange,rotten,116,rotten,0.6592,orange,0.14428,0.19652,0.65919
+Rotten Orange(20-35)/IMG-20251114-WA0004.jpg,orange,rotten,116,rotten,0.7254,orange,0.11696,0.15766,0.72537
+Rotten Orange(20-35)/IMG-20251114-WA0005.jpg,orange,rotten,116,rotten,0.6214,orange,0.12437,0.25422,0.62141
+Rotten Orange(20-35)/IMG-20251114-WA0006.jpg,orange,rotten,116,rotten,0.5361,orange,0.22721,0.23672,0.53607
+Rotten Orange(20-35)/IMG-20251114-WA0007.jpg,orange,rotten,116,rotten,0.7475,orange,0.12364,0.12882,0.74754
+Rotten Orange(20-35)/IMG-20251114-WA0008.jpg,orange,rotten,116,rotten,0.7266,orange,0.12487,0.14848,0.72664
+Rotten Orange(20-35)/IMG-20251114-WA0009.jpg,orange,rotten,116,rotten,0.6625,orange,0.10448,0.23302,0.6625
+Rotten Orange(20-35)/IMG-20251114-WA0010.jpg,orange,rotten,116,rotten,0.6657,orange,0.12895,0.20536,0.66569
+Rotten Orange(20-35)/IMG-20251114-WA0011.jpg,orange,rotten,116,rotten,0.7322,orange,0.11274,0.1551,0.73216
+Rotten Orange(20-35)/IMG-20251114-WA0012.jpg,orange,rotten,116,rotten,0.6868,orange,0.14922,0.16394,0.68684
+Rotten Orange(20-35)/IMG-20251114-WA0013.jpg,orange,rotten,116,rotten,0.7024,orange,0.10933,0.18824,0.70243
+Rotten Orange(20-35)/IMG-20251114-WA0014.jpg,orange,rotten,116,rotten,0.7026,orange,0.11809,0.17932,0.70259
+Rotten Orange(20-35)/IMG-20251114-WA0015.jpg,orange,rotten,116,rotten,0.5808,orange,0.15283,0.26636,0.58081
+Rotten Orange(20-35)/IMG-20251114-WA0016.jpg,orange,rotten,116,rotten,0.7163,orange,0.13017,0.15357,0.71626
+Rotten Orange(20-35)/IMG-20251114-WA0017.jpg,orange,rotten,116,rotten,0.7112,orange,0.12725,0.16154,0.71121
+Rotten Papaya(7-12)/IMG_20260130_163359.jpg,papaya,rotten,128,rotten,0.5783,papaya,0.11673,0.30495,0.57832
+Rotten Papaya(7-12)/IMG_20260130_163400.jpg,papaya,rotten,128,rotten,0.5759,papaya,0.083,0.34105,0.57595
+Rotten Papaya(7-12)/IMG_20260130_163400_1.jpg,papaya,rotten,128,rotten,0.6675,papaya,0.08934,0.24319,0.66746
+Rotten Papaya(7-12)/IMG_20260130_163403.jpg,papaya,rotten,128,rotten,0.7232,papaya,0.07228,0.20448,0.72325
+Rotten Papaya(7-12)/IMG_20260130_163403_1.jpg,papaya,rotten,128,rotten,0.6078,papaya,0.0953,0.29688,0.60782
+Rotten Papaya(7-12)/IMG_20260130_163404.jpg,papaya,rotten,128,rotten,0.5645,papaya,0.12804,0.30743,0.56453
+Rotten Papaya(7-12)/IMG_20260130_163407_1.jpg,papaya,rotten,128,rotten,0.4546,papaya,0.23443,0.31092,0.45465
+Rotten Papaya(7-12)/IMG_20260130_163408.jpg,papaya,rotten,128,semi_fresh,0.4993,cucumber,0.15109,0.49929,0.34962
+Rotten Papaya(7-12)/IMG_20260130_163410.jpg,papaya,rotten,128,semi_fresh,0.3987,papaya,0.38035,0.39873,0.22092
+Rotten Papaya(7-12)/IMG_20260130_163414.jpg,papaya,rotten,128,semi_fresh,0.6261,papaya,0.31013,0.62615,0.06372
+Rotten Papaya(7-12)/IMG_20260130_163415.jpg,papaya,rotten,128,semi_fresh,0.6848,papaya,0.2294,0.68483,0.08577
+Rotten Papaya(7-12)/IMG_20260130_163416.jpg,papaya,rotten,128,semi_fresh,0.575,papaya,0.28006,0.57498,0.14496
+Rotten Papaya(7-12)/IMG_20260130_163417.jpg,papaya,rotten,128,semi_fresh,0.6956,papaya,0.21247,0.69558,0.09195
+Rotten Papaya(7-12)/IMG_20260130_163418.jpg,papaya,rotten,128,semi_fresh,0.5916,papaya,0.29041,0.59165,0.11794
+Rotten Papaya(7-12)/IMG_20260130_163419.jpg,papaya,rotten,128,semi_fresh,0.5148,papaya,0.40571,0.51484,0.07945
+Rotten Papaya(7-12)/IMG_20260130_163420.jpg,papaya,rotten,128,fresh,0.495,papaya,0.49502,0.38872,0.11625
+Rotten Papaya(7-12)/IMG_20260130_163429.jpg,papaya,rotten,128,fresh,0.4694,papaya,0.46941,0.44469,0.0859
+Rotten Papaya(7-12)/IMG_20260130_163429_1.jpg,papaya,rotten,128,fresh,0.5343,papaya,0.53429,0.35912,0.10659
+Rotten Papaya(7-12)/IMG_20260130_163430.jpg,papaya,rotten,128,semi_fresh,0.4751,papaya,0.42688,0.47511,0.09801
+Rotten Papaya(7-12)/IMG_20260130_163432.jpg,papaya,rotten,128,fresh,0.5743,papaya,0.57425,0.35213,0.07362
+Rotten Papaya(7-12)/IMG_20260130_163434.jpg,papaya,rotten,128,semi_fresh,0.4624,papaya,0.40217,0.46238,0.13545
+Rotten Papaya(7-12)/IMG_20260130_163437.jpg,papaya,rotten,128,fresh,0.6638,papaya,0.66377,0.26267,0.07356
+Rotten Papaya(7-12)/IMG_20260130_163438.jpg,papaya,rotten,128,fresh,0.6731,papaya,0.67306,0.25733,0.06962
+Rotten Papaya(7-12)/IMG_20260130_163440.jpg,papaya,rotten,128,semi_fresh,0.4962,papaya,0.41906,0.49622,0.08472
+Rotten Papaya(7-12)/IMG_20260130_163440_1.jpg,papaya,rotten,128,semi_fresh,0.497,papaya,0.37543,0.497,0.12757
+Rotten Papaya(7-12)/IMG_20260130_163442.jpg,papaya,rotten,128,semi_fresh,0.565,papaya,0.29642,0.56503,0.13854
+Rotten Papaya(7-12)/IMG_20260130_163443.jpg,papaya,rotten,128,semi_fresh,0.5952,papaya,0.31731,0.59523,0.08746
+Rotten Papaya(7-12)/IMG_20260130_163443_1.jpg,papaya,rotten,128,semi_fresh,0.6027,papaya,0.34446,0.60274,0.0528
+Rotten Papaya(7-12)/IMG_20260130_163444.jpg,papaya,rotten,128,fresh,0.4582,papaya,0.45823,0.45677,0.085
+Rotten Papaya(7-12)/IMG_20260130_163446.jpg,papaya,rotten,128,semi_fresh,0.5019,papaya,0.41066,0.50185,0.08749
+Rotten Papaya(7-12)/IMG_20260130_163448.jpg,papaya,rotten,128,semi_fresh,0.6057,papaya,0.22844,0.60567,0.16589
+Rotten Papaya(7-12)/IMG_20260130_163454.jpg,papaya,rotten,128,rotten,0.4175,papaya,0.20158,0.3809,0.41752
+Rotten Papaya(7-12)/IMG_20260130_163455.jpg,papaya,rotten,128,rotten,0.5389,papaya,0.19552,0.26556,0.53891
+Rotten Papaya(7-12)/IMG_20260130_163457.jpg,papaya,rotten,128,rotten,0.6068,papaya,0.16424,0.22897,0.60679
+Rotten Papaya(7-12)/IMG_20260130_163458.jpg,papaya,rotten,128,rotten,0.5974,papaya,0.10123,0.30135,0.59742
+Rotten Papaya(7-12)/IMG_20260130_163459.jpg,papaya,rotten,128,rotten,0.693,papaya,0.09678,0.2102,0.69302
+Rotten Papaya(7-12)/IMG_20260130_163459_1.jpg,papaya,rotten,128,rotten,0.8282,papaya,0.04966,0.12214,0.82819
+Rotten Papaya(7-12)/IMG_20260130_163500.jpg,papaya,rotten,128,rotten,0.6569,papaya,0.09979,0.24327,0.65694
+Rotten Papaya(7-12)/IMG_20260130_163501.jpg,papaya,rotten,128,rotten,0.5322,papaya,0.10896,0.35881,0.53224
+Rotten Papaya(7-12)/IMG_20260130_163504.jpg,papaya,rotten,128,rotten,0.4745,papaya,0.16745,0.35808,0.47447
+Rotten Papaya(7-12)/IMG_20260130_163505.jpg,papaya,rotten,128,semi_fresh,0.3968,orange,0.34524,0.39684,0.25792
+Rotten Papaya(7-12)/IMG_20260130_163506.jpg,papaya,rotten,128,rotten,0.6083,orange,0.13304,0.25866,0.6083
+Rotten Papaya(7-12)/IMG_20260130_163508.jpg,papaya,rotten,128,rotten,0.4607,orange,0.17002,0.36931,0.46067
+Rotten Papaya(7-12)/IMG_20260130_163518.jpg,papaya,rotten,128,rotten,0.6936,papaya,0.09471,0.2117,0.69359
+Rotten Papaya(7-12)/IMG_20260130_163519.jpg,papaya,rotten,128,rotten,0.5909,papaya,0.1702,0.23892,0.59088
+Rotten Papaya(7-12)/IMG_20260130_163519_1.jpg,papaya,rotten,128,rotten,0.6347,papaya,0.21404,0.1513,0.63466
+Rotten Papaya(7-12)/IMG_20260130_163520.jpg,papaya,rotten,128,rotten,0.5502,papaya,0.21143,0.23836,0.55021
+Rotten Papaya(7-12)/IMG_20260130_163521.jpg,papaya,rotten,128,rotten,0.4504,papaya,0.23548,0.31409,0.45043
+Rotten Papaya(7-12)/IMG_20260130_163522.jpg,papaya,rotten,128,rotten,0.4172,papaya,0.2196,0.36324,0.41716
+Rotten Papaya(7-12)/IMG_20260130_163523.jpg,papaya,rotten,128,semi_fresh,0.4292,papaya,0.28576,0.42919,0.28505
+Rotten Papaya(7-12)/IMG_20260130_163533.jpg,papaya,rotten,128,rotten,0.4677,papaya,0.19567,0.33666,0.46767
+Rotten Papaya(7-12)/IMG_20260130_163535.jpg,papaya,rotten,128,rotten,0.5836,papaya,0.10585,0.31051,0.58364
+Rotten Papaya(7-12)/IMG_20260130_163536.jpg,papaya,rotten,128,rotten,0.7101,papaya,0.09481,0.19513,0.71006
+Rotten Papaya(7-12)/IMG_20260130_163537.jpg,papaya,rotten,128,rotten,0.5962,papaya,0.10217,0.30167,0.59616
+Rotten Papaya(7-12)/IMG_20260130_163538.jpg,papaya,rotten,128,rotten,0.5603,papaya,0.11947,0.32024,0.56029
+Rotten Papaya(7-12)/IMG_20260130_163539.jpg,papaya,rotten,128,rotten,0.6178,papaya,0.09891,0.28326,0.61783
+Rotten Papaya(7-12)/IMG_20260130_163540.jpg,papaya,rotten,128,rotten,0.5557,papaya,0.13694,0.30738,0.55568
+Rotten Papaya(7-12)/IMG_20260130_163540_1.jpg,papaya,rotten,128,rotten,0.4696,papaya,0.13475,0.39569,0.46955
+Rotten Papaya(7-12)/IMG_20260130_163545.jpg,papaya,rotten,128,semi_fresh,0.6868,papaya,0.11139,0.68677,0.20184
+Rotten Papaya(7-12)/IMG_20260130_163546.jpg,papaya,rotten,128,semi_fresh,0.641,papaya,0.11656,0.64103,0.24241
+Rotten Papaya(7-12)/IMG_20260130_163546_1.jpg,papaya,rotten,128,semi_fresh,0.6755,papaya,0.13531,0.67552,0.18918
+Rotten Papaya(7-12)/IMG_20260130_163548.jpg,papaya,rotten,128,semi_fresh,0.6154,papaya,0.16382,0.61544,0.22073
+Rotten Papaya(7-12)/IMG_20260130_163549.jpg,papaya,rotten,128,semi_fresh,0.6169,papaya,0.17312,0.61695,0.20993
+Rotten Papaya(7-12)/IMG_20260130_163549_1.jpg,papaya,rotten,128,semi_fresh,0.6021,papaya,0.19974,0.60211,0.19815
+Rotten Papaya(7-12)/IMG_20260130_163550.jpg,papaya,rotten,128,semi_fresh,0.561,papaya,0.24674,0.56105,0.19222
+Rotten Papaya(7-12)/IMG_20260130_163551.jpg,papaya,rotten,128,semi_fresh,0.6707,papaya,0.13838,0.67065,0.19097
+Rotten Papaya(7-12)/IMG_20260130_163551_1.jpg,papaya,rotten,128,semi_fresh,0.5279,papaya,0.31958,0.52788,0.15254
+Rotten Papaya(7-12)/IMG_20260130_163552.jpg,papaya,rotten,128,semi_fresh,0.5597,papaya,0.29305,0.55971,0.14724
+Rotten Papaya(7-12)/IMG_20260130_163553.jpg,papaya,rotten,128,semi_fresh,0.6416,papaya,0.1844,0.6416,0.17401
+Rotten Papaya(7-12)/IMG_20260130_163554.jpg,papaya,rotten,128,semi_fresh,0.6157,papaya,0.27557,0.61574,0.10869
+Rotten Papaya(7-12)/IMG_20260130_163557.jpg,papaya,rotten,128,fresh,0.4595,papaya,0.45946,0.39128,0.14926
+Rotten Papaya(7-12)/IMG_20260130_163557_1.jpg,papaya,rotten,128,fresh,0.5292,papaya,0.52916,0.31978,0.15107
+Rotten Pineapple(25-35)/IMG-20260130-WA0105.jpg,pineapple,rotten,135,rotten,0.8143,pineapple,0.06145,0.12425,0.8143
+Rotten Pineapple(25-35)/IMG-20260130-WA0106.jpg,pineapple,rotten,135,rotten,0.798,pineapple,0.05728,0.14468,0.79803
+Rotten Pineapple(25-35)/IMG-20260130-WA0107.jpg,pineapple,rotten,135,rotten,0.9301,pineapple,0.03362,0.03631,0.93007
+Rotten Pineapple(25-35)/IMG-20260130-WA0108.jpg,pineapple,rotten,135,rotten,0.83,pineapple,0.05846,0.11154,0.83
+Rotten Pineapple(25-35)/IMG-20260130-WA0109.jpg,pineapple,rotten,135,rotten,0.8884,pineapple,0.03774,0.07383,0.88842
+Rotten Pineapple(25-35)/IMG-20260130-WA0110.jpg,pineapple,rotten,135,rotten,0.9333,pineapple,0.03227,0.03446,0.93328
+Rotten Pineapple(25-35)/IMG-20260130-WA0111.jpg,pineapple,rotten,135,rotten,0.8857,pineapple,0.0271,0.08722,0.88568
+Rotten Pineapple(25-35)/IMG-20260130-WA0112.jpg,pineapple,rotten,135,rotten,0.875,pineapple,0.04631,0.07865,0.87504
+Rotten Pineapple(25-35)/IMG-20260130-WA0113.jpg,pineapple,rotten,135,rotten,0.9174,pineapple,0.0252,0.05739,0.9174
+Rotten Pineapple(25-35)/IMG-20260130-WA0114.jpg,pineapple,rotten,135,rotten,0.8399,pineapple,0.0488,0.11133,0.83986
+Rotten Pineapple(25-35)/IMG-20260130-WA0115.jpg,pineapple,rotten,135,rotten,0.8055,pineapple,0.07352,0.12098,0.80549
+Rotten Pineapple(25-35)/IMG-20260130-WA0116.jpg,pineapple,rotten,135,rotten,0.8689,pineapple,0.05484,0.07627,0.8689
+Rotten Pineapple(25-35)/IMG-20260130-WA0117.jpg,pineapple,rotten,135,rotten,0.755,pineapple,0.08062,0.16438,0.755
+Rotten Pineapple(25-35)/IMG-20260130-WA0118.jpg,pineapple,rotten,135,rotten,0.9535,pineapple,0.02475,0.02175,0.95349
+Rotten Pineapple(25-35)/IMG-20260130-WA0119.jpg,pineapple,rotten,135,rotten,0.9396,pineapple,0.03003,0.03037,0.9396
+Rotten Pineapple(25-35)/IMG-20260130-WA0120.jpg,pineapple,rotten,135,rotten,0.9299,pineapple,0.03653,0.03357,0.9299
+Rotten Pineapple(25-35)/IMG-20260130-WA0121.jpg,pineapple,rotten,135,rotten,0.9341,pineapple,0.0277,0.0382,0.93411
+Rotten Pineapple(25-35)/IMG-20260130-WA0122.jpg,pineapple,rotten,135,rotten,0.8582,pineapple,0.04729,0.09446,0.85824
+Rotten Pineapple(25-35)/IMG-20260130-WA0123.jpg,pineapple,rotten,135,rotten,0.886,pineapple,0.06497,0.049,0.88602
+Rotten Pineapple(25-35)/IMG-20260130-WA0124.jpg,pineapple,rotten,135,rotten,0.7787,pineapple,0.05664,0.16462,0.77874
+Rotten Pineapple(25-35)/IMG-20260130-WA0125.jpg,pineapple,rotten,135,rotten,0.8383,pineapple,0.05148,0.11017,0.83834
+Rotten Pineapple(25-35)/IMG-20260130-WA0126.jpg,pineapple,rotten,135,rotten,0.8444,pineapple,0.07134,0.08424,0.84442
+Rotten Pineapple(25-35)/IMG-20260130-WA0127.jpg,pineapple,rotten,135,rotten,0.9216,pineapple,0.03768,0.04072,0.9216
+Rotten Pineapple(25-35)/IMG-20260130-WA0128.jpg,pineapple,rotten,135,rotten,0.8157,pineapple,0.06086,0.12341,0.81573
+Rotten Pineapple(25-35)/IMG-20260130-WA0129.jpg,pineapple,rotten,135,rotten,0.9076,pineapple,0.03319,0.05917,0.90765
+Rotten Pineapple(25-35)/IMG-20260130-WA0130.jpg,pineapple,rotten,135,rotten,0.8354,pineapple,0.05137,0.11322,0.83541
+Rotten Pineapple(25-35)/IMG-20260130-WA0131.jpg,pineapple,rotten,135,rotten,0.9099,pineapple,0.03062,0.05945,0.90993
+Rotten Pineapple(25-35)/IMG-20260130-WA0132.jpg,pineapple,rotten,135,rotten,0.6298,pineapple,0.12825,0.24193,0.62983
+Rotten Pineapple(25-35)/IMG-20260130-WA0133.jpg,pineapple,rotten,135,rotten,0.9421,pineapple,0.02574,0.03212,0.94214
+Rotten Pineapple(25-35)/IMG-20260130-WA0134.jpg,pineapple,rotten,135,rotten,0.8928,pineapple,0.04808,0.05916,0.89276
+Rotten Pineapple(25-35)/IMG-20260130-WA0135.jpg,pineapple,rotten,135,rotten,0.7769,pineapple,0.07504,0.14801,0.77694
+Rotten Pineapple(25-35)/IMG-20260130-WA0137.jpg,pineapple,rotten,135,rotten,0.8636,pineapple,0.04373,0.09265,0.86362
+Rotten Pineapple(25-35)/IMG-20260130-WA0138.jpg,pineapple,rotten,135,rotten,0.7862,pineapple,0.10658,0.10719,0.78622
+Rotten Pineapple(25-35)/IMG_20251127_193342841_HDR.jpg,pineapple,rotten,83,rotten,0.5249,pineapple,0.084,0.39109,0.52492
+Rotten Pineapple(25-35)/IMG_20251127_193348000_HDR.jpg,pineapple,rotten,83,semi_fresh,0.5093,pineapple,0.08816,0.50931,0.40252
+Rotten Pineapple(25-35)/IMG_20251127_193353040_HDR.jpg,pineapple,rotten,83,semi_fresh,0.4608,pineapple,0.09034,0.46077,0.44889
+Rotten Pineapple(25-35)/IMG_20251127_193357476_HDR.jpg,pineapple,rotten,83,rotten,0.5405,pineapple,0.09434,0.36516,0.5405
+Rotten Pineapple(25-35)/IMG_20251127_193402349_HDR.jpg,pineapple,rotten,83,rotten,0.628,pineapple,0.08025,0.29176,0.62798
+Rotten Pineapple(25-35)/IMG_20251127_193407261_HDR.jpg,pineapple,rotten,83,rotten,0.5154,pineapple,0.08801,0.3966,0.51539
+Rotten Pineapple(25-35)/IMG_20251127_193411955_HDR.jpg,pineapple,rotten,83,semi_fresh,0.503,pineapple,0.1045,0.50299,0.39251
+Rotten Tomato(24-35)/IMG_20251119_200902355_HDR.jpg,tomato,rotten,58,rotten,0.8222,tomato,0.00811,0.16972,0.82217
+Rotten Tomato(24-35)/IMG_20251119_200909058_HDR.jpg,tomato,rotten,58,rotten,0.692,tomato,0.04537,0.26263,0.69201
+Rotten Tomato(24-35)/IMG_20251119_200915022_HDR.jpg,tomato,rotten,58,rotten,0.8675,tomato,0.01166,0.12083,0.86751
+Rotten Tomato(24-35)/IMG_20251119_200929299_HDR.jpg,tomato,rotten,58,rotten,0.8902,tomato,0.00562,0.10413,0.89025
+Rotten Tomato(24-35)/IMG_20251119_200939139_HDR.jpg,tomato,rotten,58,rotten,0.4304,tomato,0.22471,0.34493,0.43036
+Rotten Tomato(24-35)/IMG_20251204_101504935_HDR_AE.jpg,tomato,rotten,146,rotten,0.7533,tomato,0.01194,0.23478,0.75328
+Rotten Tomato(24-35)/IMG_20251204_101511127_HDR_AE.jpg,tomato,rotten,146,rotten,0.8917,tomato,0.00599,0.10227,0.89173
+Rotten Tomato(24-35)/IMG_20251204_101521163_HDR_AE.jpg,tomato,rotten,146,rotten,0.7028,tomato,0.01189,0.28533,0.70278
+Rotten Tomato(24-35)/IMG_20251204_101530756_HDR_AE.jpg,tomato,rotten,146,rotten,0.8148,tomato,0.01156,0.17365,0.81479
+Rotten Tomato(24-35)/IMG_20251204_101540585_HDR_AE.jpg,tomato,rotten,146,rotten,0.7944,tomato,0.01352,0.19213,0.79435
+Rotten Tomato(24-35)/IMG_20251204_101547808_HDR_AE.jpg,tomato,rotten,146,rotten,0.612,tomato,0.05703,0.33096,0.61201
+Rotten Tomato(24-35)/IMG_20251204_101555231_HDR_AE.jpg,tomato,rotten,146,rotten,0.7997,tomato,0.01253,0.18776,0.79972
+Rotten Tomato(24-35)/IMG_20260124_112714395_HDR_AE.jpg,tomato,rotten,149,rotten,0.6078,tomato,0.03757,0.35459,0.60784
+Rotten Tomato(24-35)/IMG_20260124_112729509_HDR_AE.jpg,tomato,rotten,149,rotten,0.6743,tomato,0.07607,0.24958,0.67435
+Rotten Tomato(24-35)/IMG_20260124_112734631_HDR_AE.jpg,tomato,rotten,149,rotten,0.5715,tomato,0.11085,0.31762,0.57153
+Rotten Tomato(24-35)/IMG_20260124_112745862_HDR_AE.jpg,tomato,rotten,149,rotten,0.5287,tomato,0.14924,0.32211,0.52865
+Rotten Tomato(24-35)/IMG_20260124_112752911_HDR_AE.jpg,tomato,rotten,149,rotten,0.4506,tomato,0.16884,0.38059,0.45057
+Rotten Tomato(24-35)/IMG_20260124_112759186_HDR_AE.jpg,tomato,rotten,149,rotten,0.5088,tomato,0.11976,0.37144,0.5088
+Rotten Tomato(24-35)/IMG_20260124_112805632_HDR_AE.jpg,tomato,rotten,149,rotten,0.5002,tomato,0.11351,0.38625,0.50024
+Rotten Tomato(24-35)/IMG_20260124_112811855_HDR_AE.jpg,tomato,rotten,149,rotten,0.6658,tomato,0.06632,0.26785,0.66583
+Rotten Tomato(24-35)/IMG_20260124_112819344_HDR_AE.jpg,tomato,rotten,149,rotten,0.6398,tomato,0.04947,0.31078,0.63975
+Rotten Tomato(24-35)/IMG_20260124_112833386_HDR_AE.jpg,tomato,rotten,149,rotten,0.7347,tomato,0.03117,0.23409,0.73474
+Rotten Tomato(24-35)/IMG_20260124_112839307_HDR_AE.jpg,tomato,rotten,149,rotten,0.6306,tomato,0.04738,0.322,0.63062
+Rotten Tomato(24-35)/IMG_20260124_112843830_HDR_AE.jpg,tomato,rotten,149,rotten,0.5482,tomato,0.06676,0.38505,0.54819
+Rotten Tomato(24-35)/IMG_20260124_112848259_HDR_AE.jpg,tomato,rotten,149,rotten,0.6511,tomato,0.04015,0.30872,0.65113
+Rotten Tomato(24-35)/IMG_20260124_112852459_HDR_AE.jpg,tomato,rotten,149,rotten,0.6561,tomato,0.0272,0.31675,0.65606
+Rotten Tomato(24-35)/IMG_20260124_112856824_HDR_AE.jpg,tomato,rotten,149,rotten,0.5974,tomato,0.07978,0.3228,0.59742
+Rotten Tomato(24-35)/IMG_20260124_112901434_HDR_AE.jpg,tomato,rotten,149,rotten,0.515,tomato,0.05918,0.42582,0.515
+Rotten Tomato(24-35)/IMG_20260124_112906214_HDR_AE.jpg,tomato,rotten,149,rotten,0.6458,tomato,0.03586,0.31836,0.64578
+Rotten Tomato(24-35)/IMG_20260124_112928403_HDR_AE.jpg,tomato,rotten,149,rotten,0.6195,tomato,0.10626,0.27419,0.61955
+Rotten Tomato(24-35)/IMG_20260124_112934459_HDR_AE.jpg,tomato,rotten,149,rotten,0.3555,tomato,0.30774,0.33671,0.35555
+Rotten Tomato(24-35)/IMG_20260124_112940751_HDR_AE.jpg,tomato,rotten,149,semi_fresh,0.3615,tomato,0.28685,0.36145,0.3517
+Rotten Tomato(24-35)/IMG_20260124_112946389_HDR_AE.jpg,tomato,rotten,149,rotten,0.3759,tomato,0.27222,0.35191,0.37587
+Rotten Tomato(24-35)/IMG_20260124_112951549_HDR_AE.jpg,tomato,rotten,149,fresh,0.3599,tomato,0.35992,0.34379,0.29629
+Rotten Tomato(24-35)/IMG_20260124_112957862_HDR_AE.jpg,tomato,rotten,149,semi_fresh,0.3968,tomato,0.23032,0.39678,0.3729
+Rotten Tomato(24-35)/IMG_20260124_113005332_HDR_AE.jpg,tomato,rotten,149,rotten,0.4743,tomato,0.09552,0.43022,0.47426
+Rotten Tomato(24-35)/IMG_20260124_113018149_HDR_AE.jpg,tomato,rotten,149,semi_fresh,0.5613,tomato,0.13884,0.56127,0.29989
+Rotten Tomato(24-35)/IMG_20260124_113025455_HDR_AE.jpg,tomato,rotten,149,semi_fresh,0.4027,tomato,0.32821,0.40274,0.26905
+Rotten Tomato(24-35)/IMG_20260124_113033564_HDR_AE.jpg,tomato,rotten,149,semi_fresh,0.4658,tomato,0.10971,0.46578,0.42452
+Rotten Tomato(24-35)/IMG_20260124_113040022_HDR_AE.jpg,tomato,rotten,149,rotten,0.4729,tomato,0.08342,0.4437,0.47288
+Rotten Tomato(24-35)/IMG_20260124_113045335_HDR_AE.jpg,tomato,rotten,149,semi_fresh,0.4666,tomato,0.16378,0.4666,0.36962
+Rotten Tomato(24-35)/IMG_20260124_113104236_HDR_AE.jpg,tomato,rotten,149,semi_fresh,0.5585,tomato,0.09352,0.55851,0.34797
+Rotten banana(7-13)/IMG_20251126_190320232_HDR.jpg,banana,rotten,161,rotten,0.8058,banana,0.05204,0.14217,0.80579
+Rotten banana(7-13)/IMG_20251126_190327968_HDR.jpg,banana,rotten,161,rotten,0.6727,banana,0.05022,0.27711,0.67267
+Rotten banana(7-13)/IMG_20251126_190334631_HDR.jpg,banana,rotten,161,rotten,0.8137,banana,0.03913,0.14716,0.81371
+Rotten banana(7-13)/IMG_20251126_190348843_HDR.jpg,banana,rotten,161,rotten,0.843,banana,0.03711,0.11985,0.84303
+Rotten banana(7-13)/IMG_20251126_190419187_HDR.jpg,banana,rotten,161,rotten,0.8818,banana,0.03309,0.08507,0.88184
+Rotten banana(7-13)/IMG_20251126_190424660_HDR.jpg,banana,rotten,161,rotten,0.9217,banana,0.01909,0.05916,0.92175
+Rotten banana(7-13)/IMG_20251126_190434752_HDR.jpg,banana,rotten,161,rotten,0.5721,banana,0.07361,0.35424,0.57214
+Rotten banana(7-13)/IMG_20251126_190449426_HDR.jpg,banana,rotten,161,rotten,0.6717,banana,0.06878,0.25956,0.67166
+Rotten banana(7-13)/IMG_20251126_190456033_HDR.jpg,banana,rotten,161,rotten,0.7585,banana,0.0939,0.14757,0.75853
+Rotten banana(7-13)/IMG_20251126_190503304_HDR.jpg,banana,rotten,161,rotten,0.7626,banana,0.06508,0.17228,0.76265
+Rotten banana(7-13)/IMG_20251126_190509373_HDR.jpg,banana,rotten,161,rotten,0.5948,banana,0.0803,0.32492,0.59477
+Rotten banana(7-13)/IMG_20251126_190516591_HDR.jpg,banana,rotten,161,rotten,0.684,banana,0.06204,0.25399,0.68397
+Rotten banana(7-13)/IMG_20251126_190522656_HDR.jpg,banana,rotten,161,rotten,0.8748,banana,0.0432,0.082,0.8748
+Rotten banana(7-13)/IMG_20251126_190528816_HDR.jpg,banana,rotten,161,rotten,0.879,banana,0.02514,0.09582,0.87904
+Rotten banana(7-13)/IMG_20251126_190538387_HDR.jpg,banana,rotten,161,rotten,0.8731,banana,0.02766,0.09925,0.87309
+Rotten banana(7-13)/IMG_20251126_190544645_HDR.jpg,banana,rotten,161,rotten,0.6579,banana,0.07063,0.27142,0.65795
+Rotten banana(7-13)/IMG_20251126_190550607_HDR.jpg,banana,rotten,161,rotten,0.7518,banana,0.0366,0.21163,0.75177
+Rotten banana(7-13)/IMG_20251126_190556288_HDR.jpg,banana,rotten,161,rotten,0.7484,banana,0.05407,0.19751,0.74842
+Rotten banana(7-13)/IMG_20251126_190602386_HDR.jpg,banana,rotten,161,rotten,0.8438,banana,0.03374,0.12242,0.84384
+Rotten banana(7-13)/IMG_20251126_190608107_HDR.jpg,banana,rotten,161,rotten,0.8524,banana,0.03922,0.10842,0.85236
+Rotten banana(7-13)/IMG_20251126_190613695_HDR.jpg,banana,rotten,161,rotten,0.8325,banana,0.01958,0.14795,0.83248
+Rotten banana(7-13)/IMG_20251126_190624986_HDR.jpg,banana,rotten,161,rotten,0.7789,banana,0.06827,0.15282,0.77891
+Rotten banana(7-13)/IMG_20251126_190634659_HDR.jpg,banana,rotten,161,rotten,0.7,banana,0.08263,0.21735,0.70002
+Rotten banana(7-13)/IMG_20251126_190640971_HDR.jpg,banana,rotten,161,rotten,0.765,banana,0.07138,0.16365,0.76497
+Rotten banana(7-13)/IMG_20251126_190653833_HDR.jpg,banana,rotten,161,rotten,0.7946,banana,0.05709,0.14834,0.79457
+Rotten banana(7-13)/IMG_20251126_190700098_HDR.jpg,banana,rotten,161,rotten,0.802,banana,0.05874,0.13929,0.80197
+Rotten banana(7-13)/IMG_20251126_190709823_HDR.jpg,banana,rotten,161,rotten,0.8908,banana,0.04268,0.06655,0.89077
+Rotten banana(7-13)/IMG_20251126_190715596_HDR.jpg,banana,rotten,161,rotten,0.7816,banana,0.04292,0.17551,0.78157
+Rotten banana(7-13)/IMG_20260124_113111469_HDR_AE.jpg,banana,rotten,165,rotten,0.62,banana,0.08621,0.2938,0.61999
+Rotten banana(7-13)/IMG_20260124_113119102_HDR_AE.jpg,banana,rotten,165,rotten,0.4977,banana,0.12841,0.37388,0.49771
+Rotten banana(7-13)/IMG_20260124_113124665_HDR_AE.jpg,banana,rotten,165,rotten,0.6099,banana,0.07801,0.31213,0.60986
+Rotten banana(7-13)/IMG_20260124_113129884_HDR_AE.jpg,banana,rotten,165,rotten,0.6396,banana,0.0631,0.29732,0.63958
+Rotten banana(7-13)/IMG_20260124_113135066_HDR_AE.jpg,banana,rotten,165,semi_fresh,0.5346,banana,0.15205,0.5346,0.31335
+Rotten banana(7-13)/IMG_20260124_113141294_HDR_AE.jpg,banana,rotten,165,rotten,0.6639,banana,0.06997,0.26616,0.66387
+Rotten banana(7-13)/IMG_20260124_113146551_HDR_AE.jpg,banana,rotten,165,semi_fresh,0.4351,banana,0.14408,0.43506,0.42086
+Rotten banana(7-13)/IMG_20260124_113154720_HDR_AE.jpg,banana,rotten,165,rotten,0.7455,banana,0.04338,0.2111,0.74551
+Rotten banana(7-13)/IMG_20260124_113201605_HDR_AE.jpg,banana,rotten,165,rotten,0.5143,banana,0.10542,0.38029,0.51429
+Rotten banana(7-13)/IMG_20260124_113207851_HDR_AE.jpg,banana,rotten,165,rotten,0.8545,banana,0.02258,0.12289,0.85453
+Rotten banana(7-13)/IMG_20260124_113215412_HDR_AE.jpg,banana,rotten,165,semi_fresh,0.4496,banana,0.13383,0.44962,0.41655
+Rotten banana(7-13)/IMG_20260124_113224134_HDR_AE.jpg,banana,rotten,165,rotten,0.4534,banana,0.16253,0.38412,0.45335
+Rotten banana(7-13)/IMG_20260124_113235979_HDR_AE.jpg,banana,rotten,165,semi_fresh,0.4802,banana,0.18731,0.48018,0.3325
+Rotten banana(7-13)/IMG_20260124_113250718_HDR_AE.jpg,banana,rotten,165,semi_fresh,0.5647,banana,0.23674,0.56472,0.19854
+Rotten banana(7-13)/IMG_20260124_113256403_HDR_AE.jpg,banana,rotten,165,semi_fresh,0.5281,banana,0.27866,0.52807,0.19327
+Rotten banana(7-13)/IMG_20260124_113304483_HDR_AE.jpg,banana,rotten,165,semi_fresh,0.5807,banana,0.23354,0.58067,0.18579
+Rotten banana(7-13)/IMG_20260124_113310747_HDR_AE.jpg,banana,rotten,165,semi_fresh,0.6112,banana,0.2837,0.6112,0.1051
+Rotten banana(7-13)/IMG_20260124_113323542_HDR_AE.jpg,banana,rotten,165,semi_fresh,0.499,banana,0.34159,0.49897,0.15944
+Rotten eggplant(8-15)/IMG_20251105_103206945_HDR_AE.jpg,eggplant,rotten,169,rotten,0.4836,eggplant,0.15381,0.36255,0.48363
+Rotten eggplant(8-15)/IMG_20251105_103213975_HDR_AE.jpg,eggplant,rotten,169,rotten,0.5589,eggplant,0.09253,0.34857,0.55891
+Rotten eggplant(8-15)/IMG_20251105_103223094_HDR_AE.jpg,eggplant,rotten,169,rotten,0.5006,eggplant,0.14783,0.35162,0.50055
+Rotten eggplant(8-15)/IMG_20251105_103232507_HDR_AE.jpg,eggplant,rotten,169,rotten,0.5278,eggplant,0.15529,0.31692,0.52779
+Rotten eggplant(8-15)/IMG_20251105_103240230_HDR_AE.jpg,eggplant,rotten,169,rotten,0.4194,eggplant,0.19911,0.38152,0.41938
+Rotten eggplant(8-15)/IMG_20251121_145910933_HDR_AE.jpg,eggplant,rotten,75,rotten,0.7529,eggplant,0.05904,0.18809,0.75287
+Rotten eggplant(8-15)/IMG_20251121_145916039_HDR_AE.jpg,eggplant,rotten,75,rotten,0.7398,eggplant,0.07448,0.18574,0.73978
+Rotten eggplant(8-15)/IMG_20251121_145921857_HDR_AE.jpg,eggplant,rotten,75,rotten,0.6668,eggplant,0.09882,0.23442,0.66676
+Rotten eggplant(8-15)/IMG_20251121_145929025_HDR_AE.jpg,eggplant,rotten,75,rotten,0.6245,eggplant,0.11047,0.26504,0.62449
+Rotten eggplant(8-15)/IMG_20251121_145935596_HDR_AE.jpg,eggplant,rotten,75,rotten,0.6717,eggplant,0.06288,0.26539,0.67173
+Rotten eggplant(8-15)/IMG_20251121_145940916_HDR_AE.jpg,eggplant,rotten,75,rotten,0.4525,eggplant,0.18412,0.36338,0.4525
+Rotten eggplant(8-15)/IMG_20251121_145948283_HDR_AE.jpg,eggplant,rotten,75,rotten,0.5612,eggplant,0.14928,0.28952,0.56119
+Rotten eggplant(8-15)/IMG_20251126_194033049_HDR.jpg,eggplant,rotten,177,semi_fresh,0.4302,eggplant,0.21666,0.43015,0.35319
+Rotten eggplant(8-15)/IMG_20251126_194046190_HDR.jpg,eggplant,rotten,177,rotten,0.8794,eggplant,0.026,0.09458,0.87942
+Rotten eggplant(8-15)/IMG_20251126_194051670_HDR.jpg,eggplant,rotten,177,rotten,0.9385,eggplant,0.013,0.04853,0.93847
+Rotten eggplant(8-15)/IMG_20251126_194057190_HDR.jpg,eggplant,rotten,177,rotten,0.9373,eggplant,0.01152,0.05113,0.93735
+Rotten eggplant(8-15)/IMG_20251126_194101869_HDR.jpg,eggplant,rotten,177,rotten,0.9501,eggplant,0.00935,0.04053,0.95012
+Rotten eggplant(8-15)/IMG_20251126_194106823_HDR.jpg,eggplant,rotten,177,rotten,0.9225,eggplant,0.01527,0.06222,0.92251
+Rotten eggplant(8-15)/IMG_20251126_194111802_HDR.jpg,eggplant,rotten,177,rotten,0.9004,eggplant,0.02005,0.07951,0.90045
+Rotten eggplant(8-15)/IMG_20251126_194116624_HDR.jpg,eggplant,rotten,177,rotten,0.5905,eggplant,0.09838,0.3111,0.59052
+Rotten eggplant(8-15)/IMG_20251201_133259035_HDR.jpg,eggplant,rotten,179,rotten,0.6552,eggplant,0.08466,0.26016,0.65518
+Rotten eggplant(8-15)/IMG_20251201_133305082_HDR.jpg,eggplant,rotten,179,rotten,0.5686,eggplant,0.12027,0.31109,0.56864
+Rotten eggplant(8-15)/IMG_20251201_133310722_HDR.jpg,eggplant,rotten,179,rotten,0.4915,eggplant,0.16449,0.34399,0.49153
+Rotten eggplant(8-15)/IMG_20251201_133315949_HDR.jpg,eggplant,rotten,179,rotten,0.4595,eggplant,0.17216,0.36835,0.45949
+Rotten eggplant(8-15)/IMG_20251201_133322354_HDR.jpg,eggplant,rotten,179,rotten,0.6118,eggplant,0.1135,0.27475,0.61176
+Rotten eggplant(8-15)/IMG_20251201_133327070_HDR.jpg,eggplant,rotten,179,rotten,0.6031,eggplant,0.09578,0.3011,0.60311
+Rotten eggplant(8-15)/IMG_20251201_133332980_HDR.jpg,eggplant,rotten,179,semi_fresh,0.3659,eggplant,0.35028,0.36588,0.28385
+Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004721.jpg,bittermelon,semi_fresh,17,semi_fresh,0.5171,bittermelon,0.15748,0.51706,0.32546
+Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004723.jpg,bittermelon,semi_fresh,17,semi_fresh,0.4764,bittermelon,0.19582,0.47637,0.32781
+Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004725.jpg,bittermelon,semi_fresh,17,rotten,0.6105,bittermelon,0.07183,0.31771,0.61045
+Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004728.jpg,bittermelon,semi_fresh,17,semi_fresh,0.4562,bittermelon,0.15674,0.45625,0.38701
+Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004732.jpg,bittermelon,semi_fresh,17,semi_fresh,0.396,bittermelon,0.33124,0.39596,0.27281
+Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004739.jpg,bittermelon,semi_fresh,17,rotten,0.4547,bittermelon,0.17711,0.36821,0.45467
+Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004745.jpg,bittermelon,semi_fresh,17,semi_fresh,0.4656,bittermelon,0.45842,0.46561,0.07597
+Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004749.jpg,bittermelon,semi_fresh,17,fresh,0.4478,bittermelon,0.44783,0.43205,0.12011
+Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004752.jpg,bittermelon,semi_fresh,17,semi_fresh,0.569,bittermelon,0.24711,0.56898,0.18391
+Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004756.jpg,bittermelon,semi_fresh,17,semi_fresh,0.4469,bittermelon,0.44487,0.44694,0.1082
+Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004758.jpg,bittermelon,semi_fresh,17,semi_fresh,0.5438,bittermelon,0.27941,0.54385,0.17674
+Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004800.jpg,bittermelon,semi_fresh,17,semi_fresh,0.5041,bittermelon,0.18089,0.50413,0.31498
+Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004804.jpg,bittermelon,semi_fresh,17,rotten,0.5863,bittermelon,0.03878,0.37493,0.58629
+Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004811.jpg,bittermelon,semi_fresh,17,rotten,0.6314,bittermelon,0.05367,0.31491,0.63143
+Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004814.jpg,bittermelon,semi_fresh,17,rotten,0.5194,bittermelon,0.10112,0.37952,0.51936
+Semi Fresh Bittermelon ( 3-5)/IMG_20260120_004817.jpg,bittermelon,semi_fresh,17,rotten,0.4889,bittermelon,0.07862,0.43244,0.48894
+Semi Fresh Cucumber(6-12)/IMG_20260120_004339.jpg,cucumber,semi_fresh,185,rotten,0.8285,papaya,0.08028,0.09124,0.82848
+Semi Fresh Cucumber(6-12)/IMG_20260120_004341.jpg,cucumber,semi_fresh,185,rotten,0.9161,cucumber,0.02198,0.06193,0.91608
+Semi Fresh Cucumber(6-12)/IMG_20260120_004342.jpg,cucumber,semi_fresh,185,rotten,0.9402,cucumber,0.01611,0.04368,0.9402
+Semi Fresh Cucumber(6-12)/IMG_20260120_004344.jpg,cucumber,semi_fresh,185,rotten,0.8837,cucumber,0.02976,0.0865,0.88374
+Semi Fresh Cucumber(6-12)/IMG_20260120_004346.jpg,cucumber,semi_fresh,185,rotten,0.9119,cucumber,0.01536,0.07278,0.91186
+Semi Fresh Cucumber(6-12)/IMG_20260120_004349.jpg,cucumber,semi_fresh,185,rotten,0.9395,papaya,0.00852,0.05198,0.93951
+Semi Fresh Cucumber(6-12)/IMG_20260120_004350.jpg,cucumber,semi_fresh,185,rotten,0.8923,cucumber,0.01201,0.09565,0.89233
+Semi Fresh Cucumber(6-12)/IMG_20260120_004352.jpg,cucumber,semi_fresh,185,rotten,0.8766,cucumber,0.02366,0.09977,0.87656
+Semi Fresh Cucumber(6-12)/IMG_20260120_004353.jpg,cucumber,semi_fresh,185,rotten,0.9468,cucumber,0.00539,0.04778,0.94683
+Semi Fresh Cucumber(6-12)/IMG_20260120_004355.jpg,cucumber,semi_fresh,185,rotten,0.9433,cucumber,0.00536,0.05138,0.94326
+Semi Fresh Cucumber(6-12)/IMG_20260120_004358.jpg,cucumber,semi_fresh,185,rotten,0.9332,papaya,0.01795,0.04883,0.93322
+Semi Fresh Cucumber(6-12)/IMG_20260120_004400.jpg,cucumber,semi_fresh,185,rotten,0.9599,papaya,0.00869,0.03138,0.95993
+Semi Fresh Cucumber(6-12)/IMG_20260120_004402.jpg,cucumber,semi_fresh,185,rotten,0.9232,cucumber,0.01057,0.06621,0.92322
+Semi Fresh Cucumber(6-12)/IMG_20260120_004404.jpg,cucumber,semi_fresh,185,rotten,0.92,cucumber,0.01165,0.06836,0.91998
+Semi Fresh Cucumber(6-12)/IMG_20260120_004407.jpg,cucumber,semi_fresh,185,rotten,0.9302,cucumber,0.01851,0.05132,0.93017
+Semi Fresh Cucumber(6-12)/IMG_20260120_004409.jpg,cucumber,semi_fresh,185,rotten,0.8905,cucumber,0.02827,0.08127,0.89045
+Semi Fresh Cucumber(6-12)/IMG_20260120_004413.jpg,cucumber,semi_fresh,185,rotten,0.8679,cucumber,0.02877,0.10333,0.8679
+Semi Fresh Cucumber(6-12)/IMG_20260120_004416.jpg,cucumber,semi_fresh,185,rotten,0.932,cucumber,0.01462,0.05341,0.93197
+Semi Fresh Cucumber(6-12)/IMG_20260120_004419.jpg,cucumber,semi_fresh,185,rotten,0.9036,cucumber,0.01482,0.08159,0.90359
+Semi Fresh Cucumber(6-12)/IMG_20260120_004423.jpg,cucumber,semi_fresh,185,rotten,0.9217,papaya,0.02021,0.05813,0.92166
+Semi Fresh Cucumber(6-12)/IMG_20260120_005034.jpg,cucumber,semi_fresh,185,rotten,0.7673,cucumber,0.02779,0.20493,0.76728
+Semi Fresh Cucumber(6-12)/IMG_20260120_005035.jpg,cucumber,semi_fresh,185,rotten,0.8497,papaya,0.0229,0.12741,0.84968
+Semi Fresh Cucumber(6-12)/IMG_20260120_005038.jpg,cucumber,semi_fresh,185,rotten,0.8922,cucumber,0.0191,0.08873,0.89216
+Semi Fresh Cucumber(6-12)/IMG_20260120_005040.jpg,cucumber,semi_fresh,185,rotten,0.8189,cucumber,0.0146,0.16646,0.81894
+Semi Fresh Cucumber(6-12)/IMG_20260120_005043.jpg,cucumber,semi_fresh,185,rotten,0.7247,cucumber,0.03699,0.23833,0.72468
+Semi Fresh Cucumber(6-12)/IMG_20260120_005047.jpg,cucumber,semi_fresh,185,rotten,0.817,cucumber,0.0342,0.1488,0.81701
+Semi Fresh Cucumber(6-12)/IMG_20260120_005049.jpg,cucumber,semi_fresh,185,rotten,0.8312,cucumber,0.01389,0.15493,0.83118
+Semi Fresh Cucumber(6-12)/IMG_20260120_005054.jpg,cucumber,semi_fresh,185,rotten,0.8536,cucumber,0.02424,0.12218,0.85358
+Semi Fresh Cucumber(6-12)/IMG_20260120_005057.jpg,cucumber,semi_fresh,185,rotten,0.7725,cucumber,0.04302,0.18444,0.77254
+Semi Fresh Cucumber(6-12)/IMG_20260120_005059.jpg,cucumber,semi_fresh,185,rotten,0.8306,papaya,0.02629,0.14311,0.8306
+Semi Fresh Cucumber(6-12)/IMG_20260120_005103.jpg,cucumber,semi_fresh,185,rotten,0.8195,papaya,0.02175,0.15878,0.81948
+Semi Fresh Cucumber(6-12)/IMG_20260120_005105.jpg,cucumber,semi_fresh,185,rotten,0.8406,papaya,0.01947,0.13989,0.84064
+Semi Fresh Cucumber(6-12)/IMG_20260120_005114.jpg,cucumber,semi_fresh,185,rotten,0.7818,cucumber,0.03748,0.18074,0.78178
+Semi Fresh Cucumber(6-12)/IMG_20260120_005119.jpg,cucumber,semi_fresh,185,rotten,0.7765,cucumber,0.0235,0.19995,0.77655
+Semi Fresh Cucumber(6-12)/IMG_20260120_005125.jpg,cucumber,semi_fresh,185,rotten,0.7764,cucumber,0.02164,0.20197,0.77639
+Semi Fresh Cucumber(6-12)/IMG_20260120_005132.jpg,cucumber,semi_fresh,185,rotten,0.7666,cucumber,0.03383,0.19961,0.76656
+Semi Fresh Papaya(4-7)/IMG_20260214_025206.jpg,papaya,semi_fresh,190,fresh,0.8848,papaya,0.88481,0.05233,0.06286
+Semi Fresh Papaya(4-7)/IMG_20260214_025209.jpg,papaya,semi_fresh,190,fresh,0.9109,cucumber,0.91085,0.03598,0.05317
+Semi Fresh Papaya(4-7)/IMG_20260214_025210.jpg,papaya,semi_fresh,190,fresh,0.9598,cucumber,0.95977,0.01825,0.02198
+Semi Fresh Papaya(4-7)/IMG_20260214_025211.jpg,papaya,semi_fresh,190,fresh,0.9642,cucumber,0.96422,0.01814,0.01764
+Semi Fresh Papaya(4-7)/IMG_20260214_025241.jpg,papaya,semi_fresh,190,fresh,0.9012,cucumber,0.9012,0.04008,0.05872
+Semi Fresh Papaya(4-7)/IMG_20260214_025243.jpg,papaya,semi_fresh,190,fresh,0.9081,cucumber,0.90805,0.04629,0.04565
+Semi Fresh Papaya(4-7)/IMG_20260214_025244.jpg,papaya,semi_fresh,190,fresh,0.8303,cucumber,0.83033,0.06047,0.1092
+Semi Fresh Papaya(4-7)/IMG_20260214_025253.jpg,papaya,semi_fresh,190,fresh,0.6055,papaya,0.60548,0.15104,0.24348
+Semi Fresh Papaya(4-7)/IMG_20260214_025258.jpg,papaya,semi_fresh,190,fresh,0.8616,cucumber,0.86165,0.06628,0.07207
+Semi Fresh Papaya(4-7)/IMG_20260214_025259.jpg,papaya,semi_fresh,190,fresh,0.8482,papaya,0.84818,0.06346,0.08836
+Semi Fresh Papaya(4-7)/IMG_20260214_025301.jpg,papaya,semi_fresh,190,fresh,0.891,cucumber,0.89098,0.05326,0.05576
+Semi fresh Orange(9-20)/IMG-20251130-WA0031.jpg,orange,semi_fresh,195,semi_fresh,0.7402,orange,0.14066,0.7402,0.11914
+Semi fresh Orange(9-20)/IMG-20251130-WA0033.jpg,orange,semi_fresh,195,semi_fresh,0.7203,orange,0.20481,0.72027,0.07493
+Semi fresh Orange(9-20)/IMG-20251130-WA0034.jpg,orange,semi_fresh,195,semi_fresh,0.7689,orange,0.1009,0.76894,0.13016
+Semi fresh Orange(9-20)/IMG-20251130-WA0035.jpg,orange,semi_fresh,195,semi_fresh,0.752,orange,0.06142,0.75199,0.1866
+Semi fresh Orange(9-20)/IMG-20251130-WA0036.jpg,orange,semi_fresh,195,semi_fresh,0.7038,orange,0.18229,0.7038,0.11391
+Semi fresh Orange(9-20)/IMG-20251130-WA0037.jpg,orange,semi_fresh,195,semi_fresh,0.7727,orange,0.11697,0.77269,0.11034
+Semi fresh Orange(9-20)/IMG-20251130-WA0038.jpg,orange,semi_fresh,195,semi_fresh,0.7518,orange,0.11446,0.75185,0.13369
+Semi fresh Orange(9-20)/IMG-20251130-WA0039.jpg,orange,semi_fresh,195,semi_fresh,0.7645,orange,0.11218,0.76455,0.12327
+Semi fresh Orange(9-20)/IMG-20251130-WA0040.jpg,orange,semi_fresh,195,semi_fresh,0.7847,orange,0.0986,0.78466,0.11674
+Semi fresh Orange(9-20)/IMG-20251130-WA0042.jpg,orange,semi_fresh,195,semi_fresh,0.6925,orange,0.12434,0.69254,0.18312
+Semi fresh Orange(9-20)/IMG-20251130-WA0043.jpg,orange,semi_fresh,195,semi_fresh,0.685,orange,0.16456,0.68502,0.15043
+Semi fresh Orange(9-20)/IMG-20251130-WA0044.jpg,orange,semi_fresh,195,semi_fresh,0.6107,orange,0.2446,0.61074,0.14466
+Semi fresh Orange(9-20)/IMG-20251130-WA0045.jpg,orange,semi_fresh,195,semi_fresh,0.6786,orange,0.13948,0.67861,0.18191
+Semi fresh Orange(9-20)/IMG_20251116_220550252_HDR.jpg,orange,semi_fresh,197,semi_fresh,0.6599,orange,0.31764,0.65989,0.02247
+Semi fresh Orange(9-20)/IMG_20251116_220556117_HDR.jpg,orange,semi_fresh,197,semi_fresh,0.5466,orange,0.41987,0.54661,0.03352
+Semi fresh Orange(9-20)/IMG_20251116_220601087_HDR.jpg,orange,semi_fresh,197,fresh,0.6855,orange,0.68553,0.29074,0.02373
+Semi fresh Orange(9-20)/IMG_20251116_220606453_HDR.jpg,orange,semi_fresh,197,fresh,0.8437,orange,0.84369,0.14646,0.00985
+Semi fresh Orange(9-20)/IMG_20251116_220614650_HDR.jpg,orange,semi_fresh,197,semi_fresh,0.5957,orange,0.37718,0.59571,0.02711
+Semi fresh Orange(9-20)/IMG_20251116_220622765_HDR.jpg,orange,semi_fresh,197,fresh,0.8375,orange,0.8375,0.14754,0.01496
+Semi fresh Orange(9-20)/IMG_20251116_220631232_HDR.jpg,orange,semi_fresh,197,semi_fresh,0.7486,orange,0.23192,0.74858,0.0195
+Semi fresh Orange(9-20)/IMG_20251116_220637063_HDR.jpg,orange,semi_fresh,197,semi_fresh,0.6273,orange,0.34187,0.62731,0.03083
+Semi fresh Orange(9-20)/IMG_20251116_220642218_HDR.jpg,orange,semi_fresh,197,semi_fresh,0.6602,orange,0.31959,0.66021,0.02019
+Semi fresh Orange(9-20)/IMG_20251116_220647622_HDR.jpg,orange,semi_fresh,197,semi_fresh,0.5841,orange,0.3966,0.58408,0.01932
+Semi fresh Orange(9-20)/IMG_20251116_220652761_HDR.jpg,orange,semi_fresh,197,semi_fresh,0.6321,orange,0.33021,0.63208,0.03771
+Semi fresh Orange(9-20)/IMG_20251116_220658420_HDR.jpg,orange,semi_fresh,197,semi_fresh,0.5654,orange,0.39673,0.56536,0.03791
+Semi fresh Orange(9-20)/IMG_20251116_220703879_HDR.jpg,orange,semi_fresh,197,semi_fresh,0.6551,orange,0.30877,0.65505,0.03618
+Semi fresh Orange(9-20)/IMG_20251116_220709326_HDR.jpg,orange,semi_fresh,197,semi_fresh,0.6942,orange,0.28561,0.69419,0.0202
+Semi fresh Orange(9-20)/IMG_20251116_220715646_HDR.jpg,orange,semi_fresh,197,semi_fresh,0.7139,orange,0.2411,0.71395,0.04495
+Semi fresh Orange(9-20)/IMG_20251121_144425374_HDR_AE.jpg,orange,semi_fresh,32,semi_fresh,0.7731,orange,0.18362,0.77314,0.04324
+Semi fresh Orange(9-20)/IMG_20251121_144434752_HDR_AE.jpg,orange,semi_fresh,32,semi_fresh,0.5677,orange,0.39892,0.56769,0.03339
+Semi fresh Orange(9-20)/IMG_20251121_144441298_HDR_AE.jpg,orange,semi_fresh,32,semi_fresh,0.6916,orange,0.27591,0.69162,0.03247
+Semi fresh Orange(9-20)/IMG_20251121_144446117_HDR_AE.jpg,orange,semi_fresh,32,semi_fresh,0.5175,orange,0.45092,0.51752,0.03156
+Semi fresh Orange(9-20)/IMG_20251121_144451888_HDR_AE.jpg,orange,semi_fresh,32,semi_fresh,0.5004,orange,0.46173,0.50037,0.03789
+Semi fresh Orange(9-20)/IMG_20251121_144459393_HDR_AE.jpg,orange,semi_fresh,32,semi_fresh,0.6416,orange,0.31532,0.64163,0.04305
+Semi fresh Orange(9-20)/IMG_20251121_144505101_HDR_AE.jpg,orange,semi_fresh,32,fresh,0.562,orange,0.56196,0.40009,0.03795
+Semi fresh Orange(9-20)/IMG_20251121_144512048_HDR_AE.jpg,orange,semi_fresh,32,semi_fresh,0.6849,orange,0.25783,0.68494,0.05723
+Semi fresh Orange(9-20)/IMG_20251121_144528645_HDR_AE.jpg,orange,semi_fresh,32,semi_fresh,0.7417,orange,0.20658,0.74169,0.05173
+Semi fresh Orange(9-20)/IMG_20251121_144540365_HDR_AE.jpg,orange,semi_fresh,32,semi_fresh,0.5881,orange,0.37742,0.58812,0.03446
+Semi fresh Orange(9-20)/IMG_20251121_144546628_HDR_AE.jpg,orange,semi_fresh,32,semi_fresh,0.6551,orange,0.30477,0.65512,0.04011
+Semi fresh Orange(9-20)/IMG_20251121_144552457_HDR_AE.jpg,orange,semi_fresh,32,semi_fresh,0.6882,orange,0.25785,0.68818,0.05398
+Semi fresh Orange(9-20)/IMG_20251121_144558813_HDR_AE.jpg,orange,semi_fresh,32,semi_fresh,0.5298,orange,0.4262,0.52983,0.04396
+Semi fresh Orange(9-20)/IMG_20251121_144606292_HDR_AE.jpg,orange,semi_fresh,32,semi_fresh,0.5397,orange,0.40524,0.53967,0.05508
+Semi fresh Orange(9-20)/IMG_20251121_144613022_HDR_AE.jpg,orange,semi_fresh,32,semi_fresh,0.6384,orange,0.31746,0.63843,0.04411
+Semi fresh Orange(9-20)/IMG_20251121_144617922_HDR_AE.jpg,orange,semi_fresh,32,semi_fresh,0.674,orange,0.2858,0.67402,0.04018
+Semi fresh Orange(9-20)/IMG_20251121_144627169_HDR_AE.jpg,orange,semi_fresh,32,semi_fresh,0.8559,orange,0.09444,0.85591,0.04965
+Semi fresh Orange(9-20)/IMG_20251130_180304075_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.9146,orange,0.05191,0.91457,0.03352
+Semi fresh Orange(9-20)/IMG_20251130_180310684_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.9125,orange,0.05224,0.91249,0.03527
+Semi fresh Orange(9-20)/IMG_20251130_180315824_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.9012,orange,0.05945,0.9012,0.03935
+Semi fresh Orange(9-20)/IMG_20251130_180320370_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.9093,orange,0.05547,0.90928,0.03525
+Semi fresh Orange(9-20)/IMG_20251130_180324639_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.9098,orange,0.04967,0.90977,0.04056
+Semi fresh Orange(9-20)/IMG_20251130_180329563_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.875,orange,0.0855,0.87504,0.03946
+Semi fresh Orange(9-20)/IMG_20251130_180336135_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.872,orange,0.09648,0.87198,0.03154
+Semi fresh Orange(9-20)/IMG_20251130_180341019_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.909,orange,0.06767,0.90903,0.0233
+Semi fresh Orange(9-20)/IMG_20251130_180346401_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.8967,orange,0.06396,0.89665,0.03938
+Semi fresh Orange(9-20)/IMG_20251130_180352498_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.9137,orange,0.05094,0.91369,0.03537
+Semi fresh Orange(9-20)/IMG_20251130_180357481_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.9156,orange,0.04491,0.91561,0.03948
+Semi fresh Orange(9-20)/IMG_20251130_180404570_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.9134,orange,0.04625,0.91345,0.0403
+Semi fresh Orange(9-20)/IMG_20251130_180424624_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.9269,orange,0.03028,0.92689,0.04283
+Semi fresh Orange(9-20)/IMG_20251130_180429619_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.8914,orange,0.05624,0.89135,0.0524
+Semi fresh Orange(9-20)/IMG_20251130_180433923_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.8905,orange,0.06211,0.89049,0.04741
+Semi fresh Orange(9-20)/IMG_20251130_180438331_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.8168,orange,0.11545,0.81677,0.06778
+Semi fresh Orange(9-20)/IMG_20251130_180442418_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.8015,orange,0.14541,0.80148,0.0531
+Semi fresh Orange(9-20)/IMG_20251130_180446431_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.8387,orange,0.10517,0.8387,0.05613
+Semi fresh Orange(9-20)/IMG_20251130_180450528_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.9053,orange,0.04707,0.9053,0.04763
+Semi fresh Orange(9-20)/IMG_20251130_180456544_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.8697,orange,0.07518,0.86971,0.0551
+Semi fresh Orange(9-20)/IMG_20251130_180503849_HDR.jpg,orange,semi_fresh,195,semi_fresh,0.8547,orange,0.08558,0.85471,0.05972
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0012.jpg,pineapple,semi_fresh,203,rotten,0.8202,pineapple,0.10152,0.07824,0.82025
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0013.jpg,pineapple,semi_fresh,203,rotten,0.6409,pineapple,0.21626,0.14281,0.64093
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0014.jpg,pineapple,semi_fresh,203,rotten,0.4207,pineapple,0.31447,0.26481,0.42072
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0015.jpg,pineapple,semi_fresh,203,rotten,0.6963,pineapple,0.20798,0.09575,0.69627
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0016.jpg,pineapple,semi_fresh,203,rotten,0.5331,pineapple,0.28564,0.18124,0.53312
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0017.jpg,pineapple,semi_fresh,203,rotten,0.7748,pineapple,0.13928,0.08588,0.77485
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0018.jpg,pineapple,semi_fresh,203,rotten,0.5193,pineapple,0.20019,0.28046,0.51935
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0019.jpg,pineapple,semi_fresh,203,fresh,0.367,pineapple,0.36701,0.2864,0.34658
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0021.jpg,pineapple,semi_fresh,203,fresh,0.442,pineapple,0.44195,0.13866,0.41938
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0023.jpg,pineapple,semi_fresh,203,rotten,0.4095,pineapple,0.34426,0.24628,0.40946
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0024.jpg,pineapple,semi_fresh,203,rotten,0.5757,pineapple,0.24015,0.18416,0.57569
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0025.jpg,pineapple,semi_fresh,203,rotten,0.6202,pineapple,0.2766,0.10325,0.62015
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0026.jpg,pineapple,semi_fresh,203,rotten,0.4349,pineapple,0.42241,0.14269,0.43491
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0028.jpg,pineapple,semi_fresh,203,rotten,0.7117,pineapple,0.1555,0.13282,0.71167
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0029.jpg,pineapple,semi_fresh,203,rotten,0.5624,pineapple,0.32149,0.1161,0.56241
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0030.jpg,pineapple,semi_fresh,203,rotten,0.4839,pineapple,0.34277,0.17332,0.48391
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0031.jpg,pineapple,semi_fresh,203,fresh,0.4593,pineapple,0.45925,0.09094,0.44981
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0032.jpg,pineapple,semi_fresh,203,rotten,0.6087,pineapple,0.22588,0.16546,0.60866
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0033.jpg,pineapple,semi_fresh,203,rotten,0.674,pineapple,0.16885,0.1572,0.67395
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0034.jpg,pineapple,semi_fresh,203,rotten,0.5482,pineapple,0.33708,0.11473,0.54819
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0035.jpg,pineapple,semi_fresh,203,rotten,0.7192,pineapple,0.18633,0.09449,0.71917
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0036.jpg,pineapple,semi_fresh,203,rotten,0.6088,pineapple,0.16426,0.2269,0.60884
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0037.jpg,pineapple,semi_fresh,203,rotten,0.6993,pineapple,0.19088,0.10984,0.69928
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0038.jpg,pineapple,semi_fresh,203,rotten,0.6975,pineapple,0.20093,0.10155,0.69751
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0039.jpg,pineapple,semi_fresh,203,rotten,0.6847,pineapple,0.14936,0.16593,0.68471
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0040.jpg,pineapple,semi_fresh,203,rotten,0.7686,pineapple,0.12555,0.10585,0.76861
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0041.jpg,pineapple,semi_fresh,203,rotten,0.4529,pineapple,0.36131,0.18575,0.45293
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0043.jpg,pineapple,semi_fresh,203,fresh,0.4678,pineapple,0.46783,0.10509,0.42708
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0044.jpg,pineapple,semi_fresh,203,rotten,0.6326,pineapple,0.20516,0.16228,0.63256
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0045.jpg,pineapple,semi_fresh,203,rotten,0.5274,pineapple,0.25379,0.21882,0.52739
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0046.jpg,pineapple,semi_fresh,203,fresh,0.49,pineapple,0.49,0.12577,0.38424
+Semi fresh Pineapple (15-25)/IMG-20251205-WA0047.jpg,pineapple,semi_fresh,203,rotten,0.4512,pineapple,0.30351,0.24527,0.45122
+Semi fresh Tomato(10-24)/IMG_20251112_113508438_HDR_AE.jpg,tomato,semi_fresh,213,semi_fresh,0.5644,tomato,0.34389,0.56437,0.09174
+Semi fresh Tomato(10-24)/IMG_20251112_113519273_HDR_AE.jpg,tomato,semi_fresh,213,semi_fresh,0.5151,tomato,0.35959,0.51506,0.12535
+Semi fresh Tomato(10-24)/IMG_20251112_113526830_HDR_AE.jpg,tomato,semi_fresh,213,semi_fresh,0.5526,tomato,0.25927,0.55256,0.18818
+Semi fresh Tomato(10-24)/IMG_20251112_113536454_HDR_AE.jpg,tomato,semi_fresh,213,fresh,0.5999,tomato,0.59987,0.32389,0.07625
+Semi fresh Tomato(10-24)/IMG_20251112_113544907_HDR_AE.jpg,tomato,semi_fresh,213,fresh,0.49,tomato,0.48998,0.38956,0.12046
+Semi fresh Tomato(10-24)/IMG_20251112_113605802_HDR_AE.jpg,tomato,semi_fresh,213,fresh,0.639,tomato,0.63898,0.29437,0.06665
+Semi fresh Tomato(10-24)/IMG_20251112_113613775_HDR_AE.jpg,tomato,semi_fresh,213,semi_fresh,0.4154,tomato,0.38098,0.41539,0.20363
+Semi fresh Tomato(10-24)/IMG_20251112_113622358_HDR_AE.jpg,tomato,semi_fresh,213,fresh,0.4623,tomato,0.46231,0.39075,0.14694
+Semi fresh Tomato(10-24)/IMG_20251112_113628994_HDR_AE.jpg,tomato,semi_fresh,213,semi_fresh,0.4627,tomato,0.37402,0.46266,0.16331
+Semi fresh Tomato(10-24)/IMG_20251112_113637195_HDR_AE.jpg,tomato,semi_fresh,213,semi_fresh,0.7112,tomato,0.13635,0.71123,0.15242
+Semi fresh Tomato(10-24)/IMG_20251112_113725406_HDR_AE.jpg,tomato,semi_fresh,213,semi_fresh,0.6009,tomato,0.25337,0.60086,0.14577
+Semi fresh Tomato(10-24)/IMG_20251112_113735508_HDR_AE.jpg,tomato,semi_fresh,213,semi_fresh,0.6241,tomato,0.20493,0.62412,0.17096
+Semi fresh Tomato(10-24)/IMG_20251112_113745665_HDR_AE.jpg,tomato,semi_fresh,213,semi_fresh,0.429,tomato,0.36161,0.42895,0.20943
+Semi fresh Tomato(10-24)/IMG_20251112_113753011_HDR_AE.jpg,tomato,semi_fresh,213,semi_fresh,0.5212,tomato,0.30334,0.52117,0.17549
+Semi fresh Tomato(10-24)/IMG_20251112_113758983_HDR_AE.jpg,tomato,semi_fresh,213,rotten,0.3567,tomato,0.32935,0.3139,0.35674
+Semi fresh Tomato(10-24)/IMG_20251112_113810576_HDR_AE.jpg,tomato,semi_fresh,213,semi_fresh,0.5266,tomato,0.23974,0.52661,0.23365
+Semi fresh Tomato(10-24)/IMG_20251119_200632722_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.6262,tomato,0.0535,0.62624,0.32026
+Semi fresh Tomato(10-24)/IMG_20251119_200639355_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.5732,tomato,0.02145,0.57316,0.40539
+Semi fresh Tomato(10-24)/IMG_20251119_200645356_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.7159,tomato,0.04677,0.71594,0.23729
+Semi fresh Tomato(10-24)/IMG_20251119_200651678_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.6689,tomato,0.02929,0.66887,0.30184
+Semi fresh Tomato(10-24)/IMG_20251119_200657325_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.7185,tomato,0.03146,0.71845,0.25008
+Semi fresh Tomato(10-24)/IMG_20251119_200710288_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.7609,tomato,0.0942,0.76087,0.14492
+Semi fresh Tomato(10-24)/IMG_20251119_200719227_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.5707,tomato,0.27016,0.57072,0.15912
+Semi fresh Tomato(10-24)/IMG_20251119_200732009_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.5542,tomato,0.27322,0.55421,0.17257
+Semi fresh Tomato(10-24)/IMG_20251119_200738545_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.6738,tomato,0.07111,0.67376,0.25513
+Semi fresh Tomato(10-24)/IMG_20251119_200749242_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.5402,tomato,0.24893,0.54022,0.21085
+Semi fresh Tomato(10-24)/IMG_20251119_200808693_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.6072,tomato,0.10428,0.60718,0.28853
+Semi fresh Tomato(10-24)/IMG_20251119_200825531_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.5709,tomato,0.29695,0.57094,0.13211
+Semi fresh Tomato(10-24)/IMG_20251119_200831771_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.5683,tomato,0.31929,0.56834,0.11236
+Semi fresh Tomato(10-24)/IMG_20251119_200838937_HDR.jpg,tomato,semi_fresh,58,fresh,0.4048,tomato,0.40482,0.34246,0.25273
+Semi fresh Tomato(10-24)/IMG_20251201_185635197_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.5612,tomato,0.25949,0.56124,0.17926
+Semi fresh Tomato(10-24)/IMG_20251201_185643415_HDR.jpg,tomato,semi_fresh,58,fresh,0.4403,tomato,0.44031,0.33637,0.22332
+Semi fresh Tomato(10-24)/IMG_20251201_185648376_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.385,tomato,0.35439,0.385,0.2606
+Semi fresh Tomato(10-24)/IMG_20251201_185654280_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.4119,tomato,0.3604,0.41191,0.22768
+Semi fresh Tomato(10-24)/IMG_20251201_185705406_HDR(1).jpg,tomato,semi_fresh,58,fresh,0.4094,tomato,0.40935,0.39979,0.19086
+Semi fresh Tomato(10-24)/IMG_20251201_185711408_HDR.jpg,tomato,semi_fresh,58,fresh,0.6065,tomato,0.60653,0.24338,0.15009
+Semi fresh Tomato(10-24)/IMG_20251201_185729525_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.4988,tomato,0.27627,0.49883,0.2249
+Semi fresh Tomato(10-24)/IMG_20251201_185734875_HDR.jpg,tomato,semi_fresh,58,fresh,0.5368,tomato,0.53683,0.29359,0.16958
+Semi fresh Tomato(10-24)/IMG_20251201_185748777_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.429,tomato,0.26299,0.42904,0.30797
+Semi fresh Tomato(10-24)/IMG_20251201_185755067_HDR(1).jpg,tomato,semi_fresh,58,semi_fresh,0.5701,tomato,0.11803,0.57009,0.31188
+Semi fresh Tomato(10-24)/IMG_20251201_185803815_HDR.jpg,tomato,semi_fresh,58,fresh,0.6025,tomato,0.60247,0.19783,0.19971
+Semi fresh Tomato(10-24)/IMG_20251201_185809506_HDR.jpg,tomato,semi_fresh,58,fresh,0.5614,tomato,0.56143,0.27693,0.16164
+Semi fresh Tomato(10-24)/IMG_20251201_185816852_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.577,tomato,0.15058,0.57703,0.27239
+Semi fresh Tomato(10-24)/IMG_20251201_185847250_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.5546,tomato,0.0796,0.55458,0.36583
+Semi fresh Tomato(10-24)/IMG_20251201_185853770_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.6764,tomato,0.0722,0.6764,0.2514
+Semi fresh Tomato(10-24)/IMG_20251201_185859825_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.6043,tomato,0.1336,0.60432,0.26209
+Semi fresh Tomato(10-24)/IMG_20251201_185913795_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.5719,tomato,0.24203,0.57188,0.18609
+Semi fresh Tomato(10-24)/IMG_20251201_185919467_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.7996,tomato,0.06046,0.79963,0.13991
+Semi fresh Tomato(10-24)/IMG_20251201_185925132_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.6434,tomato,0.0419,0.64341,0.3147
+Semi fresh Tomato(10-24)/IMG_20251201_185944206_HDR.jpg,tomato,semi_fresh,58,semi_fresh,0.7895,tomato,0.0669,0.78946,0.14363
+Semi fresh banana(4-7)/IMG_20251123_105620846_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.6296,banana,0.21997,0.62961,0.15041
+Semi fresh banana(4-7)/IMG_20251123_105628924_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.7104,banana,0.1052,0.71036,0.18444
+Semi fresh banana(4-7)/IMG_20251123_105642229_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.6418,banana,0.21058,0.64183,0.14759
+Semi fresh banana(4-7)/IMG_20251123_105654611_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.6795,banana,0.09497,0.67951,0.22552
+Semi fresh banana(4-7)/IMG_20251123_105704434_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.7304,banana,0.15419,0.73042,0.11539
+Semi fresh banana(4-7)/IMG_20251123_105736251_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.713,banana,0.16124,0.71295,0.12581
+Semi fresh banana(4-7)/IMG_20251123_105743930_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.6124,banana,0.11812,0.61244,0.26944
+Semi fresh banana(4-7)/IMG_20251123_105801396_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.6494,banana,0.19033,0.6494,0.16027
+Semi fresh banana(4-7)/IMG_20251123_105816928_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.5706,banana,0.29618,0.57056,0.13326
+Semi fresh banana(4-7)/IMG_20251123_105829552_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.6735,banana,0.21016,0.67353,0.11631
+Semi fresh banana(4-7)/IMG_20251123_105835443_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.7315,banana,0.10701,0.7315,0.16149
+Semi fresh banana(4-7)/IMG_20251123_105856631_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.6873,banana,0.15151,0.6873,0.16119
+Semi fresh banana(4-7)/IMG_20251123_105906851_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.6804,banana,0.16366,0.68044,0.1559
+Semi fresh banana(4-7)/IMG_20251123_105926562_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.5917,banana,0.30044,0.59167,0.10789
+Semi fresh banana(4-7)/IMG_20251123_105941014_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.5625,banana,0.24474,0.56248,0.19278
+Semi fresh banana(4-7)/IMG_20251123_105946838_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.6546,banana,0.15498,0.65464,0.19038
+Semi fresh banana(4-7)/IMG_20251123_110003240_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.5913,banana,0.25235,0.59127,0.15637
+Semi fresh banana(4-7)/IMG_20251123_110010767_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.6531,banana,0.21222,0.65309,0.13468
+Semi fresh banana(4-7)/IMG_20251123_110017617_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.7762,banana,0.10198,0.77622,0.1218
+Semi fresh banana(4-7)/IMG_20251123_110023347_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.6284,banana,0.17366,0.62838,0.19796
+Semi fresh banana(4-7)/IMG_20251123_110038585_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.6835,banana,0.1042,0.68353,0.21227
+Semi fresh banana(4-7)/IMG_20251123_110053212_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.6154,banana,0.15257,0.6154,0.23203
+Semi fresh banana(4-7)/IMG_20251123_110059469_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.5974,banana,0.11764,0.59739,0.28497
+Semi fresh banana(4-7)/IMG_20251123_110115969_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.6583,banana,0.19576,0.65828,0.14597
+Semi fresh banana(4-7)/IMG_20251123_110126268_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.6826,banana,0.14097,0.68257,0.17646
+Semi fresh banana(4-7)/IMG_20251123_110136469_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.6804,banana,0.12704,0.6804,0.19256
+Semi fresh banana(4-7)/IMG_20251123_110148581_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.608,banana,0.1993,0.60802,0.19269
+Semi fresh banana(4-7)/IMG_20251123_110205484_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.6232,banana,0.1569,0.62315,0.21995
+Semi fresh banana(4-7)/IMG_20251123_110223392_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.563,banana,0.12879,0.56296,0.30825
+Semi fresh banana(4-7)/IMG_20251123_110229694_HDR_AE.jpg,banana,semi_fresh,223,semi_fresh,0.587,banana,0.20075,0.58697,0.21228
+Semi_Fresh eggplant(4-8)/IMG_20251121_142932809_HDR_AE.jpg,eggplant,semi_fresh,75,fresh,0.829,eggplant,0.82904,0.15357,0.0174
+Semi_Fresh eggplant(4-8)/IMG_20251121_142940567_HDR_AE.jpg,eggplant,semi_fresh,75,fresh,0.7337,eggplant,0.7337,0.23525,0.03105
+Semi_Fresh eggplant(4-8)/IMG_20251121_142948919_HDR_AE.jpg,eggplant,semi_fresh,75,fresh,0.8533,eggplant,0.85332,0.13066,0.01602
+Semi_Fresh eggplant(4-8)/IMG_20251121_142957227_HDR_AE.jpg,eggplant,semi_fresh,75,fresh,0.8868,eggplant,0.88681,0.10088,0.01231
+Semi_Fresh eggplant(4-8)/IMG_20251121_143015599_HDR_AE.jpg,eggplant,semi_fresh,75,fresh,0.8152,eggplant,0.81522,0.16442,0.02036
+Semi_Fresh eggplant(4-8)/IMG_20251121_143026261_HDR_AE.jpg,eggplant,semi_fresh,75,fresh,0.6216,orange,0.62157,0.35852,0.01992
+Semi_Fresh eggplant(4-8)/IMG_20251121_143032837_HDR_AE.jpg,eggplant,semi_fresh,75,semi_fresh,0.4646,banana,0.38507,0.46459,0.15034
+Semi_Fresh eggplant(4-8)/IMG_20251121_143136728_HDR_AE.jpg,eggplant,semi_fresh,75,fresh,0.5059,eggplant,0.50588,0.38102,0.1131
+Semi_Fresh eggplant(4-8)/IMG_20251121_143156231_HDR_AE.jpg,eggplant,semi_fresh,75,fresh,0.7014,eggplant,0.70141,0.23712,0.06147
+Semi_Fresh eggplant(4-8)/IMG_20251121_143202821_HDR_AE.jpg,eggplant,semi_fresh,75,fresh,0.7887,eggplant,0.78869,0.18014,0.03117
+Semi_Fresh eggplant(4-8)/IMG_20251121_143208810_HDR_AE.jpg,eggplant,semi_fresh,75,fresh,0.8219,eggplant,0.82191,0.15362,0.02448
+Semi_Fresh eggplant(4-8)/IMG_20251121_143214961_HDR_AE.jpg,eggplant,semi_fresh,75,fresh,0.5688,eggplant,0.56876,0.35115,0.08008
+Semi_Fresh eggplant(4-8)/IMG_20251121_143224119_HDR_AE.jpg,eggplant,semi_fresh,75,fresh,0.6445,eggplant,0.64448,0.27663,0.07888
+Semi_Fresh eggplant(4-8)/IMG_20251121_143232221_HDR_AE.jpg,eggplant,semi_fresh,75,semi_fresh,0.4695,banana,0.34103,0.46954,0.18943
+Semi_Fresh eggplant(4-8)/IMG_20251126_193206994_HDR.jpg,eggplant,semi_fresh,177,rotten,0.7584,eggplant,0.05316,0.18843,0.75841
+Semi_Fresh eggplant(4-8)/IMG_20251126_193212624_HDR.jpg,eggplant,semi_fresh,177,rotten,0.4407,eggplant,0.21125,0.34802,0.44073
+Semi_Fresh eggplant(4-8)/IMG_20251126_193218365_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.4311,eggplant,0.2358,0.43112,0.33308
+Semi_Fresh eggplant(4-8)/IMG_20251126_193236167_HDR.jpg,eggplant,semi_fresh,177,rotten,0.494,eggplant,0.17503,0.33096,0.49401
+Semi_Fresh eggplant(4-8)/IMG_20251126_193241454_HDR.jpg,eggplant,semi_fresh,177,rotten,0.4952,eggplant,0.12971,0.3751,0.49519
+Semi_Fresh eggplant(4-8)/IMG_20251126_193246978_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.3844,eggplant,0.24381,0.3844,0.37179
+Semi_Fresh eggplant(4-8)/IMG_20251126_193417609_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.4446,eggplant,0.19677,0.44465,0.35858
+Semi_Fresh eggplant(4-8)/IMG_20251126_193423372_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.4294,eggplant,0.21817,0.42939,0.35244
+Semi_Fresh eggplant(4-8)/IMG_20251126_193429154_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.512,eggplant,0.207,0.51195,0.28104
+Semi_Fresh eggplant(4-8)/IMG_20251126_193434892_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.5018,eggplant,0.31642,0.50177,0.18181
+Semi_Fresh eggplant(4-8)/IMG_20251126_193440924_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.4731,eggplant,0.28594,0.47307,0.241
+Semi_Fresh eggplant(4-8)/IMG_20251126_193446651_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.4396,eggplant,0.25089,0.43955,0.30956
+Semi_Fresh eggplant(4-8)/IMG_20251126_193452532_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.6181,eggplant,0.18557,0.61809,0.19634
+Semi_Fresh eggplant(4-8)/IMG_20251126_193458617_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.4017,eggplant,0.22592,0.40168,0.3724
+Semi_Fresh eggplant(4-8)/IMG_20251126_193539426_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.4663,eggplant,0.31886,0.46634,0.21481
+Semi_Fresh eggplant(4-8)/IMG_20251126_193545072_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.4436,eggplant,0.321,0.44364,0.23535
+Semi_Fresh eggplant(4-8)/IMG_20251126_193550737_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.4036,eggplant,0.38713,0.40356,0.2093
+Semi_Fresh eggplant(4-8)/IMG_20251126_193556107_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.4615,eggplant,0.26359,0.46147,0.27494
+Semi_Fresh eggplant(4-8)/IMG_20251126_193601001_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.4475,eggplant,0.30099,0.44746,0.25155
+Semi_Fresh eggplant(4-8)/IMG_20251126_193605919_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.4045,eggplant,0.24239,0.40454,0.35308
+Semi_Fresh eggplant(4-8)/IMG_20251126_193610543_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.4247,eggplant,0.3516,0.42467,0.22373
+Semi_Fresh eggplant(4-8)/IMG_20251126_193631945_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.6858,eggplant,0.179,0.68577,0.13523
+Semi_Fresh eggplant(4-8)/IMG_20251126_193639653_HDR.jpg,eggplant,semi_fresh,177,semi_fresh,0.4347,eggplant,0.31331,0.43473,0.25196
