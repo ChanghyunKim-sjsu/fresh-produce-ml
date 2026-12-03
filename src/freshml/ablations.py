@@ -1,7 +1,8 @@
-"""Table and chart for the one-factor-at-a-time ablations (validation split).
+"""Table and chart for one-factor-at-a-time studies (validation split).
 
 Usage:
-    python -m freshml.ablations
+    python -m freshml.ablations                  # ablations
+    python -m freshml.ablations --study tuning   # hyperparameter check
 """
 
 import argparse
@@ -29,6 +30,29 @@ LABELS = {
     "abl_scratch": "No pretraining *",
     LEAKY: "Random file split (leaky)",
 }
+TUNING_LABELS = {
+    REFERENCE: "Reference (lr 0.0003, wd 0.01, dropout 0.2, batch 32)",
+    "tune_lr1e-4": "Learning rate 0.0001",
+    "tune_lr1e-3": "Learning rate 0.001",
+    "tune_wd1e-3": "Weight decay 0.001",
+    "tune_wd5e-2": "Weight decay 0.05",
+    "tune_dropout0.5": "Dropout 0.5",
+    "tune_batch16": "Batch size 16",
+    "tune_class_weight": "Class-weighted freshness loss",
+}
+STUDIES = {
+    "ablations": {
+        "labels": LABELS,
+        "title": "One change at a time from the MobileNetV3 reference (one seed each)",
+        "note": "* learning rate 0.003 instead of 0.0003.   "
+                "The random split is scored on its own, leaky validation set.",
+    },
+    "tuning": {
+        "labels": TUNING_LABELS,
+        "title": "Hyperparameters, one change at a time (one seed each)",
+        "note": "The served model is the reference, fixed before these runs (decision #38).",
+    },
+}
 # Blue and orange were checked for colour-blind separation; grey marks the
 # reference. Each bar also carries its name and value.
 BLUE, ORANGE, GREY = "#2a78d6", "#eb6834", "#7a7a7a"
@@ -47,15 +71,15 @@ def markdown_table(rows: list) -> str:
         produce = "n/a" if row["run"] == "abl_single_task" else f"{row['produce_macro_f1']:.3f}"
         change = "–" if row["run"] == REFERENCE else f"{row['freshness_macro_f1'] - reference:+.3f}"
         lines.append(
-            f"| {LABELS[row['run']]} | {row['freshness_macro_f1']:.3f} | {change} | {recall} "
+            f"| {row['label']} | {row['freshness_macro_f1']:.3f} | {change} | {recall} "
             f"| {produce} | {row['best_epoch']} of {row['epochs_run']} | {row['minutes']} |"
         )
     return "\n".join(lines) + "\n"
 
 
-def plot_ablations(rows: list, output: Path) -> None:
+def plot_study(rows: list, output: Path, title: str, note: str) -> None:
     reference = next(r for r in rows if r["run"] == REFERENCE)["freshness_macro_f1"]
-    names = [LABELS[row["run"]] for row in rows]
+    names = [row["label"] for row in rows]
     values = [row["freshness_macro_f1"] for row in rows]
     colors = [
         GREY if row["run"] == REFERENCE else ORANGE if row["run"] == LEAKY else BLUE
@@ -71,14 +95,9 @@ def plot_ablations(rows: list, output: Path) -> None:
     axis.invert_yaxis()
     axis.set_xlim(0, 1.18)
     axis.set_xlabel("Validation freshness macro-F1")
-    axis.set_title("One change at a time from the MobileNetV3 reference (one seed each)")
+    axis.set_title(title)
     axis.spines[["top", "right"]].set_visible(False)
-    figure.text(
-        0.01, 0.015,
-        "* learning rate 0.003 instead of 0.0003.   "
-        "The random split is scored on its own, leaky validation set.",
-        fontsize=8, color="#555555",
-    )
+    figure.text(0.01, 0.015, note, fontsize=8, color="#555555")
     figure.tight_layout(rect=(0, 0.05, 1, 1))
     figure.savefig(output, dpi=160)
     plt.close(figure)
@@ -88,20 +107,24 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--runs-dir", type=Path, default=Path("runs"))
     parser.add_argument("--reports", type=Path, default=Path("reports"))
+    parser.add_argument("--study", choices=STUDIES, default="ablations")
     args = parser.parse_args()
 
-    finished = [run for run in LABELS if (args.runs_dir / run / "val_metrics.json").exists()]
-    missing = [run for run in LABELS if run not in finished]
+    study = STUDIES[args.study]
+    labels = study["labels"]
+    finished = [run for run in labels if (args.runs_dir / run / "val_metrics.json").exists()]
+    missing = [run for run in labels if run not in finished]
     if missing:
         print(f"WARNING: no results for {missing}")
-    rows = [collect_run(run, args.runs_dir, args.reports) for run in finished]
+    rows = [{**collect_run(run, args.runs_dir, args.reports), "label": labels[run]}
+            for run in finished]
     # Reference first, then by score, with the leaky split kept apart at the end.
     rows.sort(key=lambda r: (r["run"] == LEAKY, r["run"] != REFERENCE, -r["freshness_macro_f1"]))
 
     (args.reports / "figures").mkdir(parents=True, exist_ok=True)
-    (args.reports / "metrics" / "ablations.json").write_text(json.dumps(rows, indent=2) + "\n")
-    (args.reports / "metrics" / "ablations.md").write_text(markdown_table(rows))
-    plot_ablations(rows, args.reports / "figures" / "ablations.png")
+    (args.reports / "metrics" / f"{args.study}.json").write_text(json.dumps(rows, indent=2) + "\n")
+    (args.reports / "metrics" / f"{args.study}.md").write_text(markdown_table(rows))
+    plot_study(rows, args.reports / "figures" / f"{args.study}.png", study["title"], study["note"])
     print(markdown_table(rows))
 
 

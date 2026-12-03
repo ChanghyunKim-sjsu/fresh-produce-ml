@@ -41,11 +41,20 @@ def make_loader(config: dict, split: str) -> DataLoader:
     )
 
 
-def run_epoch(model, loader, device, config, optimizer=None, scheduler=None) -> dict:
+def class_weights(labels, classes: int) -> torch.Tensor:
+    """Inverse-frequency weights; they average 1 over the training images."""
+    counts = torch.bincount(torch.as_tensor(labels), minlength=classes).float()
+    return counts.sum() / (classes * counts.clamp(min=1))
+
+
+def run_epoch(model, loader, device, config, optimizer=None, scheduler=None,
+              stage_weights=None) -> dict:
     """One pass over ``loader``; trains when an optimizer is given."""
     training = optimizer is not None
     model.train(training)
-    criterion = nn.CrossEntropyLoss(label_smoothing=config["label_smoothing"])
+    smoothing = config["label_smoothing"]
+    criterion = nn.CrossEntropyLoss(label_smoothing=smoothing)
+    stage_criterion = nn.CrossEntropyLoss(weight=stage_weights, label_smoothing=smoothing)
 
     total_loss, seen = 0.0, 0
     truth = {"freshness": [], "produce": []}
@@ -55,7 +64,7 @@ def run_epoch(model, loader, device, config, optimizer=None, scheduler=None) -> 
         freshness, produce = freshness.to(device), produce.to(device)
         with torch.set_grad_enabled(training):
             freshness_logits, produce_logits = model(images)
-            loss = criterion(freshness_logits, freshness)
+            loss = stage_criterion(freshness_logits, freshness)
             loss = loss + config["produce_loss_weight"] * criterion(produce_logits, produce)
         if training:
             optimizer.zero_grad()
@@ -113,11 +122,19 @@ def train(config: dict, run_dir: Path) -> dict:
     )
     writer = SummaryWriter(run_dir / "tensorboard")
 
+    stage_weights = None
+    if config.get("class_weighting", False):
+        labels = [FRESHNESS.index(name) for name in train_loader.dataset.table["freshness"]]
+        stage_weights = class_weights(labels, len(FRESHNESS)).to(device)
+        print(f"freshness class weights: {[round(w, 3) for w in stage_weights.tolist()]}")
+
     best, history, stale = None, [], 0
     for epoch in range(1, config["epochs"] + 1):
         started = time.time()
-        train_result = run_epoch(model, train_loader, device, config, optimizer, scheduler)
-        val_result = run_epoch(model, val_loader, device, config)
+        train_result = run_epoch(model, train_loader, device, config, optimizer, scheduler,
+                                 stage_weights)
+        val_result = run_epoch(model, val_loader, device, config,
+                               stage_weights=stage_weights)
 
         row = {"epoch": epoch, "seconds": round(time.time() - started, 1)}
         for split, result in (("train", train_result), ("val", val_result)):
