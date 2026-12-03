@@ -21,13 +21,18 @@ dependencies = [
     "imagehash",
     "pyyaml",
     "tqdm",
+    "fastapi",
+    "uvicorn[standard]",
+    "python-multipart",
 ]
 
 [project.optional-dependencies]
-dev = ["pytest", "jupyterlab"]
+dev = ["pytest", "jupyterlab", "httpx"]
+docs = ["python-docx", "python-pptx"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]  # so tests can import the api folder
