@@ -437,8 +437,10 @@ def main() -> None:
           "this project has not yet tested.")
 
     doc.h1("Use of AI Tools")
-    doc.p("The code, the experiments and the draft of this report were produced with an AI assistant "
-          "(Claude, Anthropic) working under the author's direction.")
+    doc.p("The course permits AI tools. The code, the experiments and the draft of this report were "
+          "produced with an AI assistant (Claude, Anthropic) working under the author's direction. "
+          "The author chose the project, made the decisions recorded in the decision log, and "
+          "reviewed the results.")
 
     doc.h1("References")
     for index, reference_text in enumerate(REFERENCES, 1):

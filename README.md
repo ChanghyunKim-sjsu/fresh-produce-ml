@@ -62,6 +62,17 @@ The dataset ships with augmented copies and burst photos, so a random split lets
 | `infra/` | Dockerfiles, cloud job and scripts |
 | `tests/` | Tests that run without data or weights |
 
+## Quick start
+
+```bash
+git clone https://github.com/ChanghyunKim-sjsu/fresh-produce-ml && cd fresh-produce-ml
+python3.11 -m venv .venv && source .venv/bin/activate && pip install -e ".[dev]"
+mkdir -p models && curl -L https://github.com/ChanghyunKim-sjsu/fresh-produce-ml/releases/download/v1/freshness-model-v1.tar.gz | tar -xz -C models
+python -m freshml.inference photo.jpg --model models/v1     # any photo of one of the eight supported produce types
+```
+
+The web app, retraining and the cloud job are described below.
+
 ## Setup
 
 Requires Python 3.11. The web pages also need Node.js (developed with 23).
@@ -118,7 +129,16 @@ tensorboard --logdir docs/tensorboard    # then open http://localhost:6006
 
 ## Run the web app
 
-Weights are not stored in this repository, so train first (see above). Then package the model, build the pages and start the server:
+Weights are not stored in the repository, but the model the live app serves is attached to the [v1 release](https://github.com/ChanghyunKim-sjsu/fresh-produce-ml/releases/tag/v1). To skip training:
+
+```bash
+curl -L -o freshness-model-v1.tar.gz https://github.com/ChanghyunKim-sjsu/fresh-produce-ml/releases/download/v1/freshness-model-v1.tar.gz
+tar -xzf freshness-model-v1.tar.gz -C models     # creates models/v1/ (create models/ first if needed)
+cd web && npm ci && npm run build && cd ..
+uvicorn api.main:create_app --factory --port 8000  # open http://localhost:8000
+```
+
+To use your own training run instead, package it, build the pages and start the server:
 
 ```bash
 python -m freshml.registry runs/mobilenetv3 --version v1   # writes models/v1/
@@ -179,6 +199,10 @@ Images are not stored in this repository.
 
 - **AgriFreshNET Freshness and Shelf-Life Image Dataset** — Fouzia Risdin, Hafsha Salauddin, Tasniya Aziza Tufa, Md Jakir Hossain. Mendeley Data, v1. DOI: [10.17632/42m5tb7yv9.1](https://data.mendeley.com/datasets/42m5tb7yv9/1). License: CC BY 4.0.
 - **FruQ-DB** (cross-dataset test only) — [Zenodo record 7224690](https://zenodo.org/records/7224690). License: CC BY 4.0 (Abayomi-Alli and Damaševičius). The cross-dataset test uses `FruQ-multi.zip`.
+
+## Use of AI tools
+
+The course permits AI tools. The code, the experiments and the drafts of the report and slides were produced with an AI assistant (Claude, Anthropic) working under the author's direction; the author chose the project, made the decisions recorded in [docs/decisions.md](docs/decisions.md), and reviewed the results.
 
 ## License
 
