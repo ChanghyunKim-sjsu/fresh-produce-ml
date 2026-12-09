@@ -10,10 +10,25 @@ Classify a photo of a fruit or vegetable as **Fresh / Semi-Fresh / Rotten**, est
 |---|---|
 | Report and supplement | [docs/report/](docs/report/) |
 | Slides | [docs/slides/](docs/slides/) |
-| Demo video script | [docs/video/script.md](docs/video/script.md) |
+| Demo video (YouTube) | *Link added after upload* · script in [docs/video/script.md](docs/video/script.md) |
 | CRISP-DM documents | [docs/crisp-dm/](docs/crisp-dm/) |
 | Decisions and parameters | [docs/decisions.md](docs/decisions.md), [docs/why_these_parameters.md](docs/why_these_parameters.md) |
 | Containers and cloud | [infra/](infra/README.md), run records in [docs/cloud/](docs/cloud/) |
+
+## Where each requirement is met
+
+| Requirement | Where |
+|---|---|
+| Public repository with a detailed README | This page |
+| CRISP-DM artifacts | [docs/crisp-dm/](docs/crisp-dm/): business, data understanding, data preparation, modeling, evaluation, deployment |
+| Proper split and augmentation | [Data preparation](docs/crisp-dm/03_data_preparation.md); split files in `data/splits/` |
+| "Why these parameters?" | [docs/why_these_parameters.md](docs/why_these_parameters.md), [docs/decisions.md](docs/decisions.md), shown on the app's About page |
+| Runnable retrain and inference | [Train](#train), [Retrain](#retrain), [Predict from the command line](#predict-from-the-command-line) |
+| Production website that does inference | [Live app](https://freshness-web-500935390613.us-west1.run.app) and [Run the web app](#run-the-web-app) |
+| Cloud pipeline for training and evaluation | [infra/](infra/README.md); records and screenshots in [docs/cloud/](docs/cloud/) |
+| Evaluation dashboards (TensorBoard) | [TensorBoard logs](#tensorboard) in `docs/tensorboard/`; screenshots [scalars](docs/screenshots/tensorboard_scalars.png) and [evaluation figures](docs/screenshots/tensorboard_eval.png) |
+| Visualization of model metrics | The app's Results page; 17 figures in [reports/figures/](reports/figures/); numbers in `reports/metrics.json` |
+| Report, supplement, slides | [docs/report/](docs/report/), [docs/slides/presentation.pptx](docs/slides/presentation.pptx) |
 
 ## Main finding so far
 
@@ -78,6 +93,16 @@ python -m freshml.gallery runs/mobilenetv3           # Grad-CAM galleries
 tensorboard --logdir runs
 ```
 
+### TensorBoard
+
+The logs of every run (training curves, and the evaluation figures) are kept in [docs/tensorboard/](docs/tensorboard/), so a fresh clone can open them without training:
+
+```bash
+tensorboard --logdir docs/tensorboard    # then open http://localhost:6006
+```
+
+![TensorBoard training curves](docs/screenshots/tensorboard_scalars.png)
+
 ## Inputs, outputs and metrics
 
 **Input:** one photo of one fruit or vegetable. Supported: banana, bittermelon, cucumber, eggplant, orange, papaya, pineapple, tomato.
@@ -104,8 +129,8 @@ uvicorn api.main:create_app --factory --port 8000          # open http://localho
 | Page | What it shows |
 |---|---|
 | Predict | Upload a photo: stage and confidence, produce type, shelf life, Grad-CAM, or "uncertain" |
-| Results | Scores by split, confusion matrices, threshold explorer, model comparison, ablations, figures |
-| About | Method, limits, data credits and [why these parameters](docs/why_these_parameters.md) |
+| Results | Five tabs (Overview, Stages & produce, Uncertainty, Models & tuning, Figures). Each starts with a short answer in plain words; the technical numbers are behind "details" buttons |
+| About | Short version, limits, then folded groups: how it was built, data credits and [why these parameters](docs/why_these_parameters.md) |
 
 | Endpoint | Purpose |
 |---|---|
@@ -133,7 +158,7 @@ python -m freshml.registry runs/retrain --version v2
 
 Restart the server and it serves the newest package. For the same job in a container or on Google Cloud, see [infra/](infra/README.md).
 
- Temperature and the "uncertain" threshold are fitted on validation during packaging, so they always match the weights. There is no public retraining endpoint, on purpose.
+Temperature and the "uncertain" threshold are fitted on validation during packaging, so they always match the weights. There is no public retraining endpoint, on purpose.
 
 ## Hyperparameter check and documents
 
@@ -154,3 +179,7 @@ Images are not stored in this repository.
 
 - **AgriFreshNET Freshness and Shelf-Life Image Dataset** — Fouzia Risdin, Hafsha Salauddin, Tasniya Aziza Tufa, Md Jakir Hossain. Mendeley Data, v1. DOI: [10.17632/42m5tb7yv9.1](https://data.mendeley.com/datasets/42m5tb7yv9/1). License: CC BY 4.0.
 - **FruQ-DB** (cross-dataset test only) — [Zenodo record 7224690](https://zenodo.org/records/7224690). License: CC BY 4.0 (Abayomi-Alli and Damaševičius). The cross-dataset test uses `FruQ-multi.zip`.
+
+## License
+
+Code: [MIT](LICENSE). The datasets keep their own CC BY 4.0 licenses (see Data above).
