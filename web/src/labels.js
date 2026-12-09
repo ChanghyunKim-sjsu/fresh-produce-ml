@@ -1,8 +1,8 @@
 // Display names and the fixed colour of each freshness stage (same as the figures).
 export const STAGES = {
-  fresh: { name: 'Fresh', color: '#2a78d6' },
-  semi_fresh: { name: 'Semi-fresh', color: '#eb6834' },
-  rotten: { name: 'Rotten', color: '#1baf7a' },
+  fresh: { name: 'Fresh', color: '#2f9e5b' },
+  semi_fresh: { name: 'Semi-fresh', color: '#e8a317' },
+  rotten: { name: 'Rotten', color: '#d64545' },
 };
 
 export const PRODUCE = [

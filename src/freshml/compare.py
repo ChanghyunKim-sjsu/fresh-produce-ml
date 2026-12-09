@@ -22,7 +22,7 @@ from freshml.models import build_model
 
 # Checked for colour-blind separation; aqua is light on white, so every bar is
 # also labelled with its value and the numbers are written to a table.
-COLORS = ("#2a78d6", "#eb6834", "#1baf7a")
+COLORS = ("#2a78d6", "#8a5cd0", "#555555")
 NAMES = {
     "small_cnn": "Small CNN (scratch)",
     "mobilenetv3_large_100": "MobileNetV3-Large",

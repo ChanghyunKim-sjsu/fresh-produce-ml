@@ -9,9 +9,9 @@ const PAGES = {
   about: { title: 'About', component: About },
 };
 
-// Three pages do not need a routing library: the address after "#" picks one.
+// Three pages do not need a routing library: the address after "#" picks one (a page may add a tab: #/results/figures).
 const pageFromAddress = () => {
-  const name = window.location.hash.replace('#/', '');
+  const name = window.location.hash.replace('#/', '').split('/')[0];
   return name in PAGES ? name : 'predict';
 };
 
@@ -24,11 +24,20 @@ export default function App() {
     return () => window.removeEventListener('hashchange', follow);
   }, []);
 
+  // Braces matter: newer browsers return a promise from scrollTo, and an effect
+  // must return nothing or a clean-up function.
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [page]);
+  const position = Object.keys(PAGES).indexOf(page);
+
   return (
     <>
       <header>
         <a className="brand" href="#/predict">Fresh Produce Freshness</a>
         <nav>
+          {/* The dark pill slides under the current page. */}
+          <span className="pill" style={{ transform: `translateX(${position * 100}%)` }} />
           {Object.entries(PAGES).map(([name, { title }]) => (
             <a key={name} href={`#/${name}`} aria-current={name === page ? 'page' : undefined}>
               {title}
@@ -40,7 +49,7 @@ export default function App() {
         {/* Predict stays mounted so a result survives a visit to another page. */}
         {Object.entries(PAGES).map(([name, { component: Page }]) =>
           name === page || name === 'predict' ? (
-            <div key={name} hidden={name !== page}><Page /></div>
+            <div key={name} className="page" hidden={name !== page}><Page /></div>
           ) : null,
         )}
       </main>

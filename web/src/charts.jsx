@@ -1,29 +1,38 @@
 // Small charts written for this dashboard: stat tiles, bars, a confusion matrix
 // and a line chart. Every value can also be read as text, not only from colour.
 import { useState } from 'react';
-import { title } from './labels.js';
+import { score, title } from './labels.js';
+import { useCountUp, useSeen } from './motion.js';
 
 export const BLUE = '#2a78d6';
 
+/** A headline score that counts up when it first appears. */
 export function Tile({ label, value, note }) {
+  const [ref, seen] = useSeen();
+  const shown = useCountUp(value ?? 0, seen);
   return (
-    <div className="tile">
+    <div className="tile" ref={ref}>
       <span className="muted">{label}</span>
-      <strong>{value}</strong>
+      <strong>{value == null ? '–' : score(shown)}</strong>
       <span className="muted">{note}</span>
     </div>
   );
 }
 
-/** Horizontal bars on a 0 to 1 scale. rows: [{label, value, text?, color?}] */
+/** Horizontal bars on a 0 to 1 scale. rows: [{id?, label, value, text?, color?}] */
 export function Bars({ rows, wide = false }) {
+  const [ref, seen] = useSeen();
   return (
-    <ul className={`bars${wide ? ' wide' : ''}`}>
-      {rows.map(({ label, value, text, color = BLUE }) => (
-        <li key={label}>
+    <ul className={`bars${wide ? ' wide' : ''}`} ref={ref}>
+      {rows.map(({ id, label, value, text, color = BLUE }, i) => (
+        <li key={id ?? label}>
           <span>{label}</span>
           <span className="track">
-            <span style={{ width: `${value * 100}%`, background: color }} />
+            <span style={{
+              width: seen ? `${value * 100}%` : 0,
+              background: color,
+              transitionDelay: `${i * 60}ms`,
+            }} />
           </span>
           <span className="number">{text ?? value.toFixed(3)}</span>
         </li>
@@ -84,6 +93,7 @@ const EDGE = { left: 42, right: 14, top: 10, bottom: 38 };
  */
 export function Lines({ series, xLabel, ticks, formatX = String, mark, markLabel }) {
   const [hover, setHover] = useState(null);
+  const [ref, seen] = useSeen();
   const xs = [...new Set(series.flatMap((s) => s.points.map(([x]) => x)))].sort((a, b) => a - b);
   const [low, high] = [xs[0], xs[xs.length - 1]];
   const px = (x) => EDGE.left + ((x - low) / (high - low)) * (WIDTH - EDGE.left - EDGE.right);
@@ -97,7 +107,7 @@ export function Lines({ series, xLabel, ticks, formatX = String, mark, markLabel
   }
 
   return (
-    <div className="lines">
+    <div className={`lines${seen ? ' seen' : ''}`} ref={ref}>
       <div className="legend">
         {series.map((s) => (
           <span key={s.name}><span className="dot" style={{ background: s.color }} />{s.name}</span>
@@ -129,6 +139,8 @@ export function Lines({ series, xLabel, ticks, formatX = String, mark, markLabel
         {series.map((s) => (
           <polyline
             key={s.name}
+            className="series"
+            pathLength="1"
             fill="none"
             stroke={s.color}
             strokeWidth="2"

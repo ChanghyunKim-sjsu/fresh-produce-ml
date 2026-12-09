@@ -24,7 +24,7 @@ from freshml.metrics import probabilities
 
 # Fixed colour per freshness stage in every figure (checked for colour-blind
 # separation); legends and direct labels carry the identity too.
-STAGE_COLORS = {"fresh": "#2a78d6", "semi_fresh": "#eb6834", "rotten": "#1baf7a"}
+STAGE_COLORS = {"fresh": "#2f9e5b", "semi_fresh": "#e8a317", "rotten": "#d64545"}
 STAGE_LABELS = {"fresh": "Fresh", "semi_fresh": "Semi-fresh", "rotten": "Rotten"}
 BLUE, GREY = "#2a78d6", "#9a9a9a"
 BLUES = LinearSegmentedColormap.from_list("blues", ["#ffffff", "#9ec5f4", "#2a78d6", "#0d366b"])

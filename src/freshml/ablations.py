@@ -53,9 +53,9 @@ STUDIES = {
         "note": "The served model is the reference, fixed before these runs (decision #38).",
     },
 }
-# Blue and orange were checked for colour-blind separation; grey marks the
+# Blue and violet were checked for colour-blind separation; grey marks the
 # reference. Each bar also carries its name and value.
-BLUE, ORANGE, GREY = "#2a78d6", "#eb6834", "#7a7a7a"
+BLUE, ORANGE, GREY = "#2a78d6", "#8a5cd0", "#7a7a7a"
 
 
 def markdown_table(rows: list) -> str:

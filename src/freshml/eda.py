@@ -18,8 +18,8 @@ import pandas as pd
 
 STAGES = ["fresh", "semi_fresh", "rotten"]
 STAGE_LABELS = {"fresh": "Fresh", "semi_fresh": "Semi-fresh", "rotten": "Rotten"}
-# Blue and orange, checked for colour-blind separation and contrast on white.
-COLOR_ORIGINAL, COLOR_AUGMENTED = "#2a78d6", "#eb6834"
+# Blue and violet, checked for colour-blind separation and contrast on white.
+COLOR_ORIGINAL, COLOR_AUGMENTED = "#2a78d6", "#8a5cd0"
 CAMERA_NAME = r"^IMG_(\d{8}_\d{6})"
 
 
