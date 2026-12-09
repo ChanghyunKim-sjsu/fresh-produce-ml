@@ -83,5 +83,13 @@ Findings: [crisp-dm/02_data_understanding.md](crisp-dm/02_data_understanding.md)
 | 37 | Vary one setting at a time from the reference: learning rate, weight decay, dropout, batch size, class weighting; compare on validation only | Shows how sensitive the result is, within the time available | Full grid or Optuna |
 | 38 | The served model stays the reference whatever these runs show; the test split is not evaluated for them | The test split was already read, so choosing a new model now and testing it would make the test score optimistic | Switch to the best configuration and test again |
 
+## 2026-12-08 — Web app readability
+
+| # | Decision | Why | Alternative considered |
+|---|---|---|---|
+| 39 | Freshness stages are green, amber and red everywhere (app, figures, slides); every other emphasis uses violet and neutral bars stay blue | Matches what people expect from similar apps. The earlier fresh = blue, rotten = green read backwards. Stage colours are used for stages only | Keep the old colours |
+| 40 | Colour is never the only cue: every bar, table row, legend and verdict also carries the stage name | Red and green are hard to tell apart for some colour-blind readers | Colour alone |
+| 41 | Results is split into five tabs and About folds its long tables into groups; each starts with a short answer in everyday words and keeps the technical numbers behind "details" | The pages were 4 to 5 screens of equal-weight cards; first-time readers did not know where to start | Left-hand table of contents; two-column layout |
+
 ## Open
 - ConvNeXt-Tiny: not run
