@@ -90,6 +90,7 @@ Findings: [crisp-dm/02_data_understanding.md](crisp-dm/02_data_understanding.md)
 | 39 | Freshness stages are green, amber and red everywhere (app, figures, slides); every other emphasis uses violet and neutral bars stay blue | Matches what people expect from similar apps. The earlier fresh = blue, rotten = green read backwards. Stage colours are used for stages only | Keep the old colours |
 | 40 | Colour is never the only cue: every bar, table row, legend and verdict also carries the stage name | Red and green are hard to tell apart for some colour-blind readers | Colour alone |
 | 41 | Results is split into five tabs and About folds its long tables into groups; each starts with a short answer in everyday words and keeps the technical numbers behind "details" | The pages were 4 to 5 screens of equal-weight cards; first-time readers did not know where to start | Left-hand table of contents; two-column layout |
+| 42 | The Predict result puts the photo (with the heatmap slider) first, then one plain sentence, the days left, and the per-stage confidence and track record behind "details". A low track record stays visible as a warning | Same reason as 41: the answer should be readable at a glance. Honesty about weak produce types must not be hidden in a fold | Keep every number visible on one card |
 
 ## Open
 - ConvNeXt-Tiny: not run

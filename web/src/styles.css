@@ -172,6 +172,21 @@ h3 { margin: 20px 0 8px; font-size: 0.95rem; }
   border-top: 5px solid var(--stage);
   animation: rise 0.45s ease-out;
 }
+.result-photo { align-self: start; }
+.result-main { min-width: 0; }
+.said { margin: 4px 0 0; font-size: 1.05rem; }
+.steps { display: flex; flex-wrap: wrap; gap: 8px 20px; list-style: none; padding: 0; margin: 12px 0; font-size: 0.9rem; }
+.steps li { display: flex; align-items: center; gap: 8px; }
+.steps b {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #ffffff;
+  font-size: 0.8rem;
+}
 .summary { display: flex; align-items: center; gap: 16px; }
 .summary p { margin: 0; }
 .verdict { font-size: 1.6rem; margin-bottom: 0; line-height: 1.2; }
@@ -181,9 +196,10 @@ h3 { margin: 20px 0 8px; font-size: 0.95rem; }
 .ring .rail { stroke: #efefef; }
 .ring strong { position: absolute; top: 34px; inset-inline: 0; font-size: 1.45rem; }
 .ring span { color: var(--muted); font-size: 0.75rem; }
-.days { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.days { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
 .days div { display: flex; flex-direction: column; padding: 10px 14px; background: var(--plane); border-radius: 10px; }
-.days strong { font-size: 1.5rem; }
+.days strong { font-size: 1.7rem; }
+.days div:first-child { background: color-mix(in oklab, var(--stage) 14%, #ffffff); }
 .compare { position: relative; overflow: hidden; border-radius: 12px; user-select: none; }
 .compare img { display: block; width: 100%; height: auto; border-radius: 0; }
 .compare .heat { position: absolute; inset: 0; height: 100%; }

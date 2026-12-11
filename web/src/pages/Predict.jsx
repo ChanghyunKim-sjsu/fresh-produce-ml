@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Bars } from '../charts.jsx';
 import { PRODUCE, STAGES, percent, title } from '../labels.js';
 import { reducedMotion, useCountUp } from '../motion.js';
+import { More } from '../ui.jsx';
 
 const ACCEPTED = 'image/jpeg,image/png,image/webp';
 // A fast answer would only make the scan flicker, so it is shown at least this long.
@@ -64,9 +65,14 @@ export default function Predict() {
       <div className="hero">
         <h1>How <span>fresh</span> is it?</h1>
         <p className="lead">
-          Upload a photo of one fruit or vegetable. The model estimates the freshness stage and the
-          typical shelf life, and shows which part of the photo drove the answer.
+          Upload a photo of one fruit or vegetable. You get a plain answer (fresh, semi-fresh or
+          rotten), roughly how many days it may have left, and a heatmap of what the model looked at.
         </p>
+        <ol className="steps" aria-label="How it works">
+          <li><b>1</b> Take a photo on a plain background</li>
+          <li><b>2</b> Upload it below</li>
+          <li><b>3</b> Read the answer</li>
+        </ol>
         <ul className="chips" aria-label="Supported produce">
           {PRODUCE.map((name, i) => <li key={name} style={{ '--i': i }}>{title(name)}</li>)}
         </ul>
@@ -170,15 +176,37 @@ function Compare({ photo, heat }) {
   );
 }
 
+/** One sentence in everyday words for each outcome. */
+function sayIt({ sure, label, produce, days }) {
+  if (!sure) return 'The model is not sure about this one.';
+  const name = title(produce).toLowerCase();
+  const left = days ? `${days.join(' to ')} days` : null;
+  if (label === 'fresh') return `This ${name} looks fresh${left ? `, with about ${left} left.` : '.'}`;
+  if (label === 'semi_fresh') {
+    return `This ${name} is starting to age${left ? `. Plan to use it within ${days[1]} days.` : '.'}`;
+  }
+  return `This ${name} looks spoiled.`;
+}
+
 function Result({ result }) {
   const { status, freshness, produce, shelf_life: shelf, track_record: record } = result;
   const sure = status === 'ok';
   const stage = STAGES[freshness.label];
   const color = sure ? stage.color : GREY;
+  const rotten = freshness.label === 'rotten';
+  const days = shelf && !rotten ? shelf.days_remaining : null;
 
   return (
     <section className="card result" style={{ '--stage': color }}>
-      <div>
+      <figure className="result-photo">
+        <Compare photo={result.images.input} heat={result.images.gradcam} />
+        <figcaption>
+          Drag to compare. Warmer areas pushed towards “{stage.name}”
+          {!sure && ' (the best guess)'}.
+        </figcaption>
+      </figure>
+
+      <div className="result-main">
         <div className="summary">
           <Ring
             value={freshness.confidence}
@@ -189,11 +217,12 @@ function Result({ result }) {
             <h2 className="verdict">
               {sure ? `${stage.name} ${title(produce.label).toLowerCase()}` : 'Uncertain'}
             </h2>
-            <p className="muted">
-              Produce type: {title(produce.label)} ({percent(produce.confidence)})
+            <p className="said">
+              {sayIt({ sure, label: freshness.label, produce: produce.label, days })}
             </p>
           </div>
         </div>
+
         {!sure && (
           <p className="notice">
             {result.threshold == null
@@ -204,51 +233,54 @@ function Result({ result }) {
           </p>
         )}
 
-        <h3>Freshness stage</h3>
-        <Bars rows={Object.entries(STAGES).map(([key, { name, color: bar }]) => ({
-          label: name,
-          value: freshness.probabilities[key],
-          text: percent(freshness.probabilities[key]),
-          color: bar,
-        }))} />
-
         {shelf && (
-          <>
-            <h3>Shelf life (typical values for this type and stage)</h3>
-            <div className="days">
-              <div>
-                <span className="muted">Days since harvest</span>
-                <strong>{shelf.days_since_harvest.join(' to ')}</strong>
-              </div>
-              <div>
-                <span className="muted">Days left (our estimate)</span>
-                <strong>
-                  {freshness.label === 'rotten' ? 'None' : shelf.days_remaining.join(' to ')}
-                </strong>
-              </div>
+          <div className="days">
+            <div>
+              <span className="muted">Days left (our estimate)</span>
+              <strong>{rotten ? 'None' : shelf.days_remaining.join(' to ')}</strong>
             </div>
-          </>
+            <div>
+              <span className="muted">Typical days since harvest</span>
+              <strong>{shelf.days_since_harvest.join(' to ')}</strong>
+            </div>
+          </div>
         )}
 
-        {sure && record && (
-          <p className={record.freshness_accuracy < 0.6 ? 'notice' : 'muted'}>
-            Track record: on our test photos of {title(produce.label).toLowerCase()}, the freshness
-            stage was right {percent(record.freshness_accuracy)} of the time ({record.images} photos
-            from the same dataset as training; expect worse on yours).
+        {sure && record && record.freshness_accuracy < 0.6 && (
+          <p className="notice">
+            Be careful: on our test photos of {title(produce.label).toLowerCase()}, the freshness
+            stage was right only {percent(record.freshness_accuracy)} of the time.
           </p>
         )}
-      </div>
 
-      <figure>
-        <Compare photo={result.images.input} heat={result.images.gradcam} />
-        <figcaption>
-          Drag to compare. Warmer areas pushed towards “{stage.name}”
-          {!sure && ' (the best guess)'}.
-        </figcaption>
-        <p className="muted">
-          Model {result.model_version}, {Math.round(result.inference_ms)} ms on the server.
-        </p>
-      </figure>
+        <More summary="How sure is it about each stage?">
+          <Bars rows={Object.entries(STAGES).map(([key, { name, color: bar }]) => ({
+            label: name,
+            value: freshness.probabilities[key],
+            text: percent(freshness.probabilities[key]),
+            color: bar,
+          }))} />
+          <p className="muted">
+            Produce type: {title(produce.label)} ({percent(produce.confidence)} sure).
+          </p>
+        </More>
+
+        <More summary="How reliable is this model?">
+          {record ? (
+            <p>
+              On our test photos of {title(produce.label).toLowerCase()}, the freshness stage was
+              right {percent(record.freshness_accuracy)} of the time ({record.images} photos from
+              the same dataset as training; expect worse on yours).
+            </p>
+          ) : (
+            <p>No track record is available for this produce type.</p>
+          )}
+          <p className="muted">
+            Model {result.model_version}, {Math.round(result.inference_ms)} ms on the server. A
+            study project: never use it to decide whether food is safe to eat.
+          </p>
+        </More>
+      </div>
     </section>
   );
 }
