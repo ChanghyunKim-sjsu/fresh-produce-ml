@@ -358,20 +358,58 @@ def main() -> None:
 
 
 DEMO = [
-    "## Live demo (after this slide, about 3 minutes)", "",
-    "1. Show the repository: README, `docs/crisp-dm/`, `docs/decisions.md`.",
-    "2. Start training for one epoch and show the first lines of the log, then move on: "
-    "`python -m freshml.train configs/mobilenetv3.yaml --epochs 1 --run-dir runs/demo`.",
-    "3. Open TensorBoard (`tensorboard --logdir runs`): training curves and evaluation figures.",
-    "4. Predict page: a banana photo (stage, shelf life, Grad-CAM). Drag the slider, then open "
-    "'How sure is it about each stage?'.",
-    "5. Predict page: a photo that gives 'uncertain'. Read the sentence under the verdict.",
-    "6. Predict page: something that is not produce, and say what happens.",
-    "7. Results page: start on the Overview tab (the score depends on how you test), then the "
-    "Uncertainty tab and drag the threshold slider.",
-    "8. About page: open 'Why these parameters?' and fold out one group.",
-    "9. Cloud console: job execution and logs, bucket contents, and the live service at "
-    "https://freshness-web-500935390613.us-west1.run.app.", "",
+    "## Live demo (after this slide, about 4 to 5 minutes)", "",
+    "Each step: what is on screen, what you do, and what to say. Say it in your own words.", "",
+    "**Demo 1. GitHub repository** (browser).",
+    "Do: open the README, scroll to the table 'Where each requirement is met', then open "
+    "`docs/crisp-dm/`, then `docs/decisions.md`.",
+    "Say: \"Everything is in this public repository. This table maps each requirement to where it "
+    "is met. The CRISP-DM documents are here, one per phase, and every design choice is in the "
+    "decision log with the reason and the alternative I rejected.\"", "",
+    "**Demo 2. Retraining** (terminal).",
+    "Do: press Enter on `python -m freshml.train configs/mobilenetv3.yaml --epochs 1 --run-dir "
+    "runs/demo`. When the first log lines appear, press Ctrl+C.",
+    "Say: \"Anyone can retrain from the repository. This starts one epoch of the reference "
+    "configuration. A full run takes longer, so I stop after the first lines.\"", "",
+    "**Demo 3. TensorBoard** (browser, `tensorboard --logdir runs`).",
+    "Do: open the Scalars tab and show a training curve, then the Images tab with the `eval` run "
+    "(confusion matrices, reliability, ROC).",
+    "Say: \"These are the training curves for the runs. In Images are the evaluation figures: "
+    "confusion matrices, the calibration plot and the precision-recall curves.\"", "",
+    "**Demo 4. Predict, a clear case** (live web app).",
+    "Do: upload `1_banana_fresh_ok.jpg`. Read the verdict and the sentence under it. Drag the "
+    "slider. Open 'How sure is it about each stage?'.",
+    "Say: \"I upload a banana photo. The model says fresh, with about seventy percent confidence, "
+    "and gives the days left. The slider compares the photo with the Grad-CAM heatmap: the heat is "
+    "on the banana, not on the cloth. Under the fold are the probabilities of the three stages.\"", "",
+    "**Demo 5. Predict, an uncertain case**.",
+    "Do: upload `2_banana_uncertain.jpg`. Read the yellow notice.",
+    "Say: \"Here the best guess is just under the 57 percent threshold, so the app does not "
+    "answer. It says uncertain and shows the best guess. This is the abstention from the slides.\"",
+    "Optional: upload `3_banana_wrong_but_confident.jpg` and say: \"The model can also be wrong "
+    "and confident. That is why I call this a hint, not a verdict.\"", "",
+    "**Demo 6. Predict, not produce**.",
+    "Do: upload `SomethingElse.jpeg` (the drink bottle).",
+    "Say: \"This is not produce. The three stages come out almost equal, 33, 34 and 33 percent, "
+    "so the app says uncertain. This is one example. It does not prove that other objects are "
+    "rejected; the About page says so.\"", "",
+    "**Demo 7. Results page**.",
+    "Do: Overview tab: point at 'The score depends on how you test'. Then the Uncertainty tab "
+    "and drag the threshold slider.",
+    "Say: \"The same recipe scores 0.995 under a random split, 0.71 with whole sessions held out, "
+    "and 0.41 on another dataset. On the Uncertainty tab, a higher threshold means the app answers "
+    "fewer photos but is right more often.\"", "",
+    "**Demo 8. About page**.",
+    "Do: scroll to 'Why these parameters?' and open one group, for example Augmentation.",
+    "Say: \"Every setting is marked tested, reasoned or default, with the reason. For example, "
+    "I never shift hue, because colour is how freshness shows.\"", "",
+    "**Demo 9. Google Cloud console**.",
+    "Do: Cloud Run, Jobs, `freshness-train`, open an execution and its logs. Then Cloud Storage, "
+    "the bucket. Then the Cloud Run service and its address "
+    "https://freshness-web-500935390613.us-west1.run.app.",
+    "Say: \"This job trained and evaluated the model in the cloud and wrote the metrics, the "
+    "TensorBoard logs and a model package to this bucket. The web app you just used runs as this "
+    "Cloud Run service.\"", "",
 ]
 
 
