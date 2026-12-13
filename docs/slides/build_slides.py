@@ -360,14 +360,16 @@ def main() -> None:
 DEMO = [
     "## Live demo (after this slide, about 3 minutes)", "",
     "1. Show the repository: README, `docs/crisp-dm/`, `docs/decisions.md`.",
-    "2. Start training for one epoch and show the log: "
+    "2. Start training for one epoch and show the first lines of the log, then move on: "
     "`python -m freshml.train configs/mobilenetv3.yaml --epochs 1 --run-dir runs/demo`.",
     "3. Open TensorBoard (`tensorboard --logdir runs`): training curves and evaluation figures.",
-    "4. Predict page: a banana photo (stage, shelf life, Grad-CAM).",
-    "5. Predict page: a photo that gives 'uncertain'.",
+    "4. Predict page: a banana photo (stage, shelf life, Grad-CAM). Drag the slider, then open "
+    "'How sure is it about each stage?'.",
+    "5. Predict page: a photo that gives 'uncertain'. Read the sentence under the verdict.",
     "6. Predict page: something that is not produce, and say what happens.",
-    "7. Results page: split selector and threshold slider.",
-    "8. About page: 'Why these parameters?'.",
+    "7. Results page: start on the Overview tab (the score depends on how you test), then the "
+    "Uncertainty tab and drag the threshold slider.",
+    "8. About page: open 'Why these parameters?' and fold out one group.",
     "9. Cloud console: job execution and logs, bucket contents, and the live service at "
     "https://freshness-web-500935390613.us-west1.run.app.", "",
 ]
