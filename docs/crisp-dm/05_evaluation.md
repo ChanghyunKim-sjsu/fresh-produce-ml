@@ -115,5 +115,5 @@ Caution: FruQ frames come from time-lapse videos, so 4,106 frames show very few 
 Does the clean test score hold up under other conditions? **No.** Macro-F1 goes from 0.995 (random file split, validation) to about 0.71 (session split) to about 0.41 to 0.50 (another dataset). The three are measured on different data, so they show direction and size, not a like-for-like difference.
 
 ## Not done
-- Own smartphone photos and photos of non-produce objects.
+- A labelled set of the author's own smartphone photos, and a systematic test of non-produce objects. Informal checks only (2026-12-12): the live page uploads and shows a result from a phone browser, and one photo of a drink bottle (4284 x 5712 pixels) gave "uncertain" with the three stages at 33, 34 and 33 percent. One example does not show that other objects are rejected.
 - Failure analysis by lighting or background (no labels for either).

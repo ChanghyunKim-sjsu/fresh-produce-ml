@@ -83,7 +83,7 @@ export default function About() {
         <ul>
           <li>Trained mostly on photos against plain cloth; other settings are likely to do worse.</li>
           <li>On a second dataset the score fell sharply, and “uncertain” did not catch it.</li>
-          <li>Not tested on our own phone photos or on things that are not produce.</li>
+          <li>The page works in a phone browser, and one photo of something that is not produce gave “uncertain”. We have not measured accuracy on our own phone photos, so treat that as one example, not a guarantee.</li>
           <li>Never use it to decide whether food is safe to eat.</li>
         </ul>
       </section>
