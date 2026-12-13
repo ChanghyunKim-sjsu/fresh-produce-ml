@@ -10,7 +10,7 @@ Classify a photo of a fruit or vegetable as **Fresh / Semi-Fresh / Rotten**, est
 |---|---|
 | Report and supplement | [docs/report/](docs/report/) |
 | Slides | [docs/slides/](docs/slides/) |
-| Demo video (YouTube) | *Link added after upload* |
+| Demo video (YouTube) | [Watch the demo](https://youtu.be/uBI_RX5ZDlw) |
 | CRISP-DM documents | [docs/crisp-dm/](docs/crisp-dm/) |
 | Decisions and parameters | [docs/decisions.md](docs/decisions.md), [docs/why_these_parameters.md](docs/why_these_parameters.md) |
 | Containers and cloud | [infra/](infra/README.md), run records in [docs/cloud/](docs/cloud/) |
